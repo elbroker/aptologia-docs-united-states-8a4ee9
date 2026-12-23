@@ -1,81 +1,155 @@
-# US Housing & Demographic Data: United States — Aptologia (600 pages)
+# US Housing & Demographic Data: United States — Aptologia (1200 pages)
 
 Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4.0). Each page links directly to aptologia.com/us.
 
 - [03290 ZIP Code: Nottingham, NH Map, Rent and Income](us-zip-code-03290.md) — source: <https://www.aptologia.com/us/zip-code/03290>
+- [03785 ZIP Code: Woodsville, NH Map, Rent and Income](us-zip-code-03785.md) — source: <https://www.aptologia.com/us/zip-code/03785>
 - [04758 ZIP Code: Mars Hill, ME Map, Rent and Income](us-zip-code-04758.md) — source: <https://www.aptologia.com/us/zip-code/04758>
+- [05481 ZIP Code: Saint Albans Bay, VT Map, Rent and Income](us-zip-code-05481.md) — source: <https://www.aptologia.com/us/zip-code/05481>
+- [05905 ZIP Code: Guildhall, VT Map, Rent and Income](us-zip-code-05905.md) — source: <https://www.aptologia.com/us/zip-code/05905>
 - [07931 ZIP Code: Far Hills, NJ Map, Rent and Income](us-zip-code-07931.md) — source: <https://www.aptologia.com/us/zip-code/07931>
 - [1-Bedroom Apartments for Rent in Baltimore, MD Under $2,000](us-rent-baltimore-md-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/baltimore-md/1-bedroom-under-2000>
 - [1-Bedroom Apartments for Rent in Brinckerhoff, NY Under $2,500](us-rent-brinckerhoff-ny-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/brinckerhoff-ny/1-bedroom-under-2500>
+- [1-Bedroom Apartments for Rent in Civic Center, San Francisco, CA](us-rent-san-francisco-ca-civic-center-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/san-francisco-ca/civic-center/1-bedroom>
+- [1-Bedroom Apartments for Rent in Fremont East Entertainment…](us-rent-las-vegas-nv-fremont-east-entertainment-district-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/las-vegas-nv/fremont-east-entertainment-district/1-bedroom>
+- [1-Bedroom Apartments for Rent in James K. Polk, Alexandria, VA](us-rent-alexandria-va-james-k-polk-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/alexandria-va/james-k-polk/1-bedroom>
 - [1-Bedroom Apartments for Rent in Monterey Park, CA Under $2,000](us-rent-monterey-park-ca-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/monterey-park-ca/1-bedroom-under-2000>
+- [1-Bedroom Apartments for Rent in New Hampshire, NH Under $1,500](us-rent-new-hampshire-nh-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/new-hampshire-nh/1-bedroom-under-1500>
+- [1-Bedroom Apartments for Rent in Santa Clarita, CA Under $2,500](us-rent-santa-clarita-ca-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/santa-clarita-ca/1-bedroom-under-2500>
+- [1-Bedroom Apartments for Rent in ZIP 07304 (Jersey City area)](us-rent-jersey-city-nj-07304-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/jersey-city-nj/07304/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 15143 (Franklin Park area)](us-rent-franklin-park-pa-15143-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/franklin-park-pa/15143/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 78148 (Universal City area)](us-rent-universal-city-tx-78148-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/universal-city-tx/78148/1-bedroom>
+- [1-Bedroom Apartments for Rent in ZIP 91401 (Los Angeles area)](us-rent-los-angeles-ca-91401-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91401/1-bedroom>
+- [10 1-Bedroom Apartments for Rent in Ramona, CA (from $1,490)](us-rent-ramona-ca-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/ramona-ca/1-bedroom>
 - [10 3-Bedroom Apartments for Rent in Gahanna, OH Under $1,500](us-rent-gahanna-oh-3-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/gahanna-oh/3-bedrooms-under-1500>
 - [10 3-Bedroom Apartments for Rent in Syracuse, NY Under $1,000](us-rent-syracuse-ny-3-bedrooms-under-1000.md) — source: <https://www.aptologia.com/us/rent/syracuse-ny/3-bedrooms-under-1000>
 - [10 3-Bedroom Apartments for Rent in ZIP 02464 (Newton area)](us-rent-newton-ma-02464-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/newton-ma/02464/3-bedrooms>
 - [10 4+-Bedroom Apartments for Rent in Woodbury, MN Under $3,000](us-rent-woodbury-mn-4-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/woodbury-mn/4-bedrooms-under-3000>
 - [10 Apartments for Rent in Downtown Nashville, Nashville, TN Under $1,200](us-rent-nashville-tn-downtown-nashville-under-1200.md) — source: <https://www.aptologia.com/us/rent/nashville-tn/downtown-nashville/under-1200>
+- [10 Apartments for Rent in West Riverdale, Hyattsville, MD Under $1,800](us-rent-hyattsville-md-west-riverdale-under-1800.md) — source: <https://www.aptologia.com/us/rent/hyattsville-md/west-riverdale/under-1800>
 - [10 Apartments for Rent in ZIP 28327 (Carthage area) Under $1,500](us-rent-carthage-nc-28327-under-1500.md) — source: <https://www.aptologia.com/us/rent/carthage-nc/28327/under-1500>
 - [10 Apartments for Rent in ZIP 70710 (Addis area) Under $1,800](us-rent-addis-la-70710-under-1800.md) — source: <https://www.aptologia.com/us/rent/addis-la/70710/under-1800>
+- [10 Apartments for Rent in ZIP 77449 (Houston area) Under $1,800](us-rent-houston-tx-77449-under-1800.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77449/under-1800>
+- [10 Homes for Rent in Sugar House (from $1,359)](us-rent-emigration-canyon-metro-township-ut-sugar-house.md) — source: <https://www.aptologia.com/us/rent/emigration-canyon-metro-township-ut/sugar-house>
+- [10 Homes for Rent in ZIP 38019 (Covington area) (from $745)](us-rent-covington-tn-38019.md) — source: <https://www.aptologia.com/us/rent/covington-tn/38019>
 - [10 Houses for Rent in Morehead City, NC Under $2,500](us-rent-morehead-city-nc-houses-under-2500.md) — source: <https://www.aptologia.com/us/rent/morehead-city-nc/houses-under-2500>
+- [10 Houses for Rent in ZIP 36054 (Millbrook area) (from $1,067)](us-rent-millbrook-al-36054-houses.md) — source: <https://www.aptologia.com/us/rent/millbrook-al/36054/houses>
+- [10 Houses for Rent in ZIP 59922 (Lakeside area) (from $1,905)](us-rent-lakeside-mt-59922-houses.md) — source: <https://www.aptologia.com/us/rent/lakeside-mt/59922/houses>
+- [100 4+-Bedroom Apartments for Rent in Spokane, WA Under $3,000](us-rent-spokane-wa-4-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/spokane-wa/4-bedrooms-under-3000>
 - [100 Apartments for Rent in ZIP 77380 (The Woodlands area) Under $1,500](us-rent-the-woodlands-tx-77380-under-1500.md) — source: <https://www.aptologia.com/us/rent/the-woodlands-tx/77380/under-1500>
 - [10029 SW 49th Pl, Cooper City, FL 33328: Home Value & Facts](us-home-10029-sw-49th-pl-cooper-city-fl-33328.md) — source: <https://www.aptologia.com/us/home/10029-sw-49th-pl-cooper-city-fl-33328>
 - [101 2-Bedroom Apartments for Rent in Frederick, MD Under $3,000](us-rent-frederick-md-2-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/frederick-md/2-bedrooms-under-3000>
+- [102 Apartments for Rent in Haines City, FL Under $1,500](us-rent-haines-city-fl-under-1500.md) — source: <https://www.aptologia.com/us/rent/haines-city-fl/under-1500>
 - [103 2-Bedroom Apartments for Rent in Upland, CA (from $1,900)](us-rent-upland-ca-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/upland-ca/2-bedrooms>
 - [103 Apartments for Rent in ZIP 76053 (Hurst area) Under $1,800](us-rent-hurst-tx-76053-under-1800.md) — source: <https://www.aptologia.com/us/rent/hurst-tx/76053/under-1800>
+- [10484 NW 5th Ter #1-30, Doral, FL 33172: Value & Last Sale](us-home-10484-nw-5th-ter-unit-1-30-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/10484-nw-5th-ter-unit-1-30-doral-fl-33172>
+- [11 1-Bedroom Apartments for Rent in ZIP 44312 (Akron area)](us-rent-akron-oh-44312-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/akron-oh/44312/1-bedroom>
+- [11 3-Bedroom Apartments for Rent in North Kenwood, Chicago, IL](us-rent-chicago-il-north-kenwood-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/chicago-il/north-kenwood/3-bedrooms>
+- [11 3-Bedroom Apartments for Rent in ZIP 52807 (Davenport area)](us-rent-davenport-ia-52807-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/davenport-ia/52807/3-bedrooms>
+- [11 4+ Bedroom Apartments for Rent in ZIP 95128 (San Jose area)](us-rent-san-jose-ca-95128-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-jose-ca/95128/4-bedrooms>
+- [11 4+-Bedroom Houses for Rent in ZIP 33071 (Coral Springs area)](us-rent-coral-springs-fl-33071-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/coral-springs-fl/33071/4-bedroom-houses>
 - [11 Apartments for Rent in Clearfield, UT with a Pool](us-rent-clearfield-ut-with-pool.md) — source: <https://www.aptologia.com/us/rent/clearfield-ut/with-pool>
 - [11 Apartments for Rent in North Ridgeville, OH Under $1,500](us-rent-north-ridgeville-oh-under-1500.md) — source: <https://www.aptologia.com/us/rent/north-ridgeville-oh/under-1500>
 - [11 Apartments for Rent in Sheepshead Bay, Brooklyn, NY](us-rent-brooklyn-ny-sheepshead-bay.md) — source: <https://www.aptologia.com/us/rent/brooklyn-ny/sheepshead-bay>
+- [11 Cheap Apartments for Rent in Junction City, OR Under $1,200](us-rent-junction-city-or-cheap.md) — source: <https://www.aptologia.com/us/rent/junction-city-or/cheap>
 - [11 Cheap Apartments for Rent in Terra Linda, San Rafael, CA Under $2,600](us-rent-san-rafael-ca-terra-linda-cheap.md) — source: <https://www.aptologia.com/us/rent/san-rafael-ca/terra-linda/cheap>
+- [11 Homes for Rent in Highland Vicinity, Indianapolis, IN](us-rent-indianapolis-in-highland-vicinity.md) — source: <https://www.aptologia.com/us/rent/indianapolis-in/highland-vicinity>
 - [11 Houses for Rent in ZIP 83843 (Moscow area) (from $1,800)](us-rent-moscow-id-83843-houses.md) — source: <https://www.aptologia.com/us/rent/moscow-id/83843/houses>
 - [11 Luxury Apartments for Rent in Bemiss, GA (from $2,200)](us-rent-bemiss-ga-luxury.md) — source: <https://www.aptologia.com/us/rent/bemiss-ga/luxury>
+- [11 Townhomes for Rent in ZIP 28590 (Winterville area)](us-rent-winterville-nc-28590-townhomes.md) — source: <https://www.aptologia.com/us/rent/winterville-nc/28590/townhomes>
+- [11 Townhomes for Rent in ZIP 92802 (Anaheim area) (from $2,700)](us-rent-anaheim-ca-92802-townhomes.md) — source: <https://www.aptologia.com/us/rent/anaheim-ca/92802/townhomes>
+- [11 White Birch Ln, Palm Coast, FL 32164: Home Value & Facts](us-home-11-white-birch-ln-palm-coast-fl-32164.md) — source: <https://www.aptologia.com/us/home/11-white-birch-ln-palm-coast-fl-32164>
 - [110 Cheap Apartments for Rent in ZIP 33916 (Fort Myers area) Under $1,200](us-rent-fort-myers-fl-33916-cheap.md) — source: <https://www.aptologia.com/us/rent/fort-myers-fl/33916/cheap>
 - [111 1-Bedroom Apartments for Rent in Lakewood, OH Under $1,800](us-rent-lakewood-oh-1-bedroom-under-1800.md) — source: <https://www.aptologia.com/us/rent/lakewood-oh/1-bedroom-under-1800>
 - [113 Houses for Rent in Gary, IN Under $2,000](us-rent-gary-in-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/gary-in/houses-under-2000>
+- [114 Apartments for Rent in ZIP 33063 (Margate area) Under $2,000](us-rent-margate-fl-33063-under-2000.md) — source: <https://www.aptologia.com/us/rent/margate-fl/33063/under-2000>
+- [116 3-Bedroom Homes for Rent in ZIP 27520 (Clayton area)](us-rent-clayton-nc-27520-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/clayton-nc/27520/3-bedrooms>
 - [117 Armstrong Ave, Rochester, NY 14617: Home Value & Facts](us-home-117-armstrong-ave-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/117-armstrong-ave-rochester-ny-14617>
 - [12 1-Bedroom Apartments for Rent in Lake Grove, NY (from $2,412)](us-rent-lake-grove-ny-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/lake-grove-ny/1-bedroom>
+- [12 1-Bedroom Houses for Rent in South Miami Heights, FL](us-rent-south-miami-heights-fl-1-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/south-miami-heights-fl/1-bedroom-houses>
 - [12 2-Bedroom Apartments for Rent in ZIP 21619 (Chester area)](us-rent-chester-md-21619-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/chester-md/21619/2-bedrooms>
 - [12 2-Bedroom Apartments for Rent in ZIP 78023 (San Antonio area)](us-rent-san-antonio-tx-78023-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/78023/2-bedrooms>
+- [12 3-Bedroom Apartments for Rent in Beechwood, MI Under $2,500](us-rent-beechwood-mi-3-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/beechwood-mi/3-bedrooms-under-2500>
+- [12 3-Bedroom Apartments for Rent in Troutdale, OR (from $1,531)](us-rent-troutdale-or-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/troutdale-or/3-bedrooms>
+- [12 3-Bedroom Homes for Rent in Dillon, SC (from $800)](us-rent-dillon-sc-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/dillon-sc/3-bedrooms>
+- [12 Apartments for Rent in Adairsville, GA Under $1,800](us-rent-adairsville-ga-under-1800.md) — source: <https://www.aptologia.com/us/rent/adairsville-ga/under-1800>
 - [12 Apartments for Rent in ZIP 12590 (Myers Corner area) Under $2,000](us-rent-myers-corner-ny-12590-under-2000.md) — source: <https://www.aptologia.com/us/rent/myers-corner-ny/12590/under-2000>
+- [12 Apartments for Rent in ZIP 13214 (De Witt area) (from $1,325)](us-rent-de-witt-ny-13214.md) — source: <https://www.aptologia.com/us/rent/de-witt-ny/13214>
 - [12 Apartments for Rent in ZIP 16802 (State College area) Under $1,500](us-rent-state-college-pa-16802-under-1500.md) — source: <https://www.aptologia.com/us/rent/state-college-pa/16802/under-1500>
 - [12 Apartments for Rent in ZIP 96744 (Waiahole-Waikane area) Under $2,500](us-rent-waiahole-waikane-hi-96744-under-2500.md) — source: <https://www.aptologia.com/us/rent/waiahole-waikane-hi/96744/under-2500>
+- [12 Cheap Apartments for Rent in ZIP 33331 (Weston area) Under $3,200](us-rent-weston-fl-33331-cheap.md) — source: <https://www.aptologia.com/us/rent/weston-fl/33331/cheap>
+- [12 Cheap Apartments for Rent in ZIP 49930 (Hancock area) Under $1,200](us-rent-hancock-mi-49930-cheap.md) — source: <https://www.aptologia.com/us/rent/hancock-mi/49930/cheap>
+- [12 Cheap Apartments for Rent in ZIP 53051 (Menomonee Falls area) Under $1,300](us-rent-menomonee-falls-wi-53051-cheap.md) — source: <https://www.aptologia.com/us/rent/menomonee-falls-wi/53051/cheap>
+- [12 Houses for Rent in Hartselle, AL Under $1,800](us-rent-hartselle-al-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/hartselle-al/houses-under-1800>
 - [12 Houses for Rent in Santa Maria, CA Under $2,000](us-rent-santa-maria-ca-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/santa-maria-ca/houses-under-2000>
+- [12 Houses for Rent in ZIP 25419 (Falling Waters area)](us-rent-falling-waters-wv-25419-houses.md) — source: <https://www.aptologia.com/us/rent/falling-waters-wv/25419/houses>
+- [12 Houses for Rent in ZIP 42220 (Elkton area) (from $900)](us-rent-elkton-ky-42220-houses.md) — source: <https://www.aptologia.com/us/rent/elkton-ky/42220/houses>
 - [12 Houses for Rent in ZIP 50309 (Des Moines area) (from $815)](us-rent-des-moines-ia-50309-houses.md) — source: <https://www.aptologia.com/us/rent/des-moines-ia/50309/houses>
+- [12147 ZIP Code: Rensselaerville, NY Map, Rent and Income](us-zip-code-12147.md) — source: <https://www.aptologia.com/us/zip-code/12147>
+- [124 Houses for Rent in ZIP 77365 (Porter Heights area)](us-rent-porter-heights-tx-77365-houses.md) — source: <https://www.aptologia.com/us/rent/porter-heights-tx/77365/houses>
 - [1250 S Denning Dr #230, Winter Park, FL 32789](us-home-1250-s-denning-dr-unit-230-winter-park-fl-32789.md) — source: <https://www.aptologia.com/us/home/1250-s-denning-dr-unit-230-winter-park-fl-32789>
 - [12508 ZIP Code: Beacon, NY Map, Rent and Income](us-zip-code-12508.md) — source: <https://www.aptologia.com/us/zip-code/12508>
 - [12871 ZIP Code: Schuylerville, NY Map, Rent and Income](us-zip-code-12871.md) — source: <https://www.aptologia.com/us/zip-code/12871>
 - [13 1-Bedroom Apartments for Rent in Highlands, NJ (from $2,100)](us-rent-highlands-nj-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/highlands-nj/1-bedroom>
+- [13 1-Bedroom Apartments for Rent in Suquamish, WA Under $2,500](us-rent-suquamish-wa-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/suquamish-wa/1-bedroom-under-2500>
 - [13 2-Bedroom Apartments for Rent in Collegedale, TN Under $1,500](us-rent-collegedale-tn-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/collegedale-tn/2-bedrooms-under-1500>
 - [13 2-Bedroom Apartments for Rent in Naples, Long Beach, CA](us-rent-long-beach-ca-naples-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/long-beach-ca/naples/2-bedrooms>
 - [13 2-Bedroom Apartments for Rent in North Ridgeville, OH](us-rent-north-ridgeville-oh-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/north-ridgeville-oh/2-bedrooms>
 - [13 2-Bedroom Apartments for Rent in Shillington, PA](us-rent-shillington-pa-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/shillington-pa/2-bedrooms>
+- [13 2-Bedroom Apartments for Rent in ZIP 34235 (The Meadows area)](us-rent-the-meadows-fl-34235-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/the-meadows-fl/34235/2-bedrooms>
+- [13 3-Bedroom Apartments for Rent in Ocean Acres, NJ Under $3,000](us-rent-ocean-acres-nj-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/ocean-acres-nj/3-bedrooms-under-3000>
+- [13 4+-Bedroom Houses for Rent in Horace, ND (from $2,495)](us-rent-horace-nd-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/horace-nd/4-bedroom-houses>
 - [13 Apartments for Rent in Fisher's Landing East, Vancouver, WA](us-rent-vancouver-wa-fishers-landing-east.md) — source: <https://www.aptologia.com/us/rent/vancouver-wa/fishers-landing-east>
 - [13 Apartments for Rent in Pill Hill, Cincinnati, OH Under $1,200](us-rent-cincinnati-oh-pill-hill-under-1200.md) — source: <https://www.aptologia.com/us/rent/cincinnati-oh/pill-hill/under-1200>
+- [13 Apartments for Rent in Raub Park, Allentown, PA (from $1,287)](us-rent-allentown-pa-raub-park.md) — source: <https://www.aptologia.com/us/rent/allentown-pa/raub-park>
+- [13 Apartments for Rent in Stayton, OR Under $1,800](us-rent-stayton-or-under-1800.md) — source: <https://www.aptologia.com/us/rent/stayton-or/under-1800>
 - [13 Cheap Apartments for Rent in ZIP 90304 (Inglewood area) Under $1,600](us-rent-inglewood-ca-90304-cheap.md) — source: <https://www.aptologia.com/us/rent/inglewood-ca/90304/cheap>
 - [13 Houses for Rent in ZIP 06450 (Meriden area) (from $1,480)](us-rent-meriden-ct-06450-houses.md) — source: <https://www.aptologia.com/us/rent/meriden-ct/06450/houses>
+- [13 Luxury Apartments for Rent in ZIP 27527 (Clayton area)](us-rent-clayton-nc-27527-luxury.md) — source: <https://www.aptologia.com/us/rent/clayton-nc/27527/luxury>
+- [13 Studio Apartments for Rent in Old City, Philadelphia, PA](us-rent-philadelphia-pa-old-city-studios.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/old-city/studios>
 - [130 Apartments for Rent in ZIP 37087 (Lebanon area) Under $2,500](us-rent-lebanon-tn-37087-under-2500.md) — source: <https://www.aptologia.com/us/rent/lebanon-tn/37087/under-2500>
 - [134 Apartments for Rent in Farmington Hills, MI Under $2,000](us-rent-farmington-hills-mi-under-2000.md) — source: <https://www.aptologia.com/us/rent/farmington-hills-mi/under-2000>
+- [13469 ZIP Code: Stittville, NY Map, Rent and Income](us-zip-code-13469.md) — source: <https://www.aptologia.com/us/zip-code/13469>
+- [136 Apartments for Rent in South Side Flats, Pittsburgh, PA](us-rent-pittsburgh-pa-south-side-flats.md) — source: <https://www.aptologia.com/us/rent/pittsburgh-pa/south-side-flats>
 - [138 Hardenburgh Rd, Pine Bush, NY 12566: Home Value & Facts](us-home-138-hardenburgh-rd-pine-bush-ny-12566.md) — source: <https://www.aptologia.com/us/home/138-hardenburgh-rd-pine-bush-ny-12566>
 - [1389 Lenora Dr, Merritt Island, FL 32952: Home Value & Facts](us-home-1389-lenora-dr-merritt-island-fl-32952.md) — source: <https://www.aptologia.com/us/home/1389-lenora-dr-merritt-island-fl-32952>
+- [13th St, Niceville, FL 32578: Homes & Values](us-home-fl-32578-13th-st.md) — source: <https://www.aptologia.com/us/home/fl/32578/13th-st>
+- [14 1-Bedroom Apartments for Rent in Knightdale, NC Under $1,500](us-rent-knightdale-nc-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/knightdale-nc/1-bedroom-under-1500>
 - [14 1-Bedroom Apartments for Rent in Niantic, CT (from $1,643)](us-rent-niantic-ct-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/niantic-ct/1-bedroom>
+- [14 2-Bedroom Apartments for Rent in ZIP 91020 (La Crescenta-Montrose area)](us-rent-la-crescenta-montrose-ca-91020-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/la-crescenta-montrose-ca/91020/2-bedrooms>
 - [14 3-Bedroom Houses for Rent in Peachtree City, GA (from $2,062)](us-rent-peachtree-city-ga-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/peachtree-city-ga/3-bedroom-houses>
+- [14 4+-Bedroom Houses for Rent in ZIP 83714 (Garden City area)](us-rent-garden-city-id-83714-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/garden-city-id/83714/4-bedroom-houses>
 - [14 Apartments for Rent in Boaz, AL Under $1,500](us-rent-boaz-al-under-1500.md) — source: <https://www.aptologia.com/us/rent/boaz-al/under-1500>
 - [14 Apartments for Rent in Lima, OH Under $800](us-rent-lima-oh-under-800.md) — source: <https://www.aptologia.com/us/rent/lima-oh/under-800>
 - [14 Apartments for Rent in Staples, CT Under $3,000](us-rent-staples-ct-under-3000.md) — source: <https://www.aptologia.com/us/rent/staples-ct/under-3000>
 - [14 Apartments for Rent in ZIP 07505 (Paterson area)](us-rent-paterson-nj-07505.md) — source: <https://www.aptologia.com/us/rent/paterson-nj/07505>
+- [14 Houses for Rent in Cañon City, CO (from $1,250)](us-rent-canon-city-co-houses.md) — source: <https://www.aptologia.com/us/rent/canon-city-co/houses>
 - [14 Houses for Rent in ZIP 99701 (Wiseman area) (from $1,672)](us-rent-wiseman-ak-99701-houses.md) — source: <https://www.aptologia.com/us/rent/wiseman-ak/99701/houses>
 - [14 Luxury Apartments for Rent in Florence, AL (from $1,608)](us-rent-florence-al-luxury.md) — source: <https://www.aptologia.com/us/rent/florence-al/luxury>
 - [14 Townhomes for Rent in Buenaventura Lakes, FL (from $1,650)](us-rent-buenaventura-lakes-fl-townhomes.md) — source: <https://www.aptologia.com/us/rent/buenaventura-lakes-fl/townhomes>
+- [142 Colin St, Rochester, NY 14615: Home Value & Facts](us-home-142-colin-st-rochester-ny-14615.md) — source: <https://www.aptologia.com/us/home/142-colin-st-rochester-ny-14615>
+- [14941 Norfolk Ln, Davie, FL 33331: Home Value & Facts](us-home-14941-norfolk-ln-davie-fl-33331.md) — source: <https://www.aptologia.com/us/home/14941-norfolk-ln-davie-fl-33331>
 - [15 1-Bedroom Apartments for Rent in Preakness, NJ (from $1,772)](us-rent-preakness-nj-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/preakness-nj/1-bedroom>
 - [15 1-Bedroom Apartments for Rent in Vero Beach, FL Under $1,200](us-rent-vero-beach-fl-1-bedroom-under-1200.md) — source: <https://www.aptologia.com/us/rent/vero-beach-fl/1-bedroom-under-1200>
+- [15 2-Bedroom Apartments for Rent in ZIP 46530 (Granger area)](us-rent-granger-in-46530-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/granger-in/46530/2-bedrooms>
 - [15 Apartments for Rent in East Syracuse, NY Under $2,500](us-rent-east-syracuse-ny-under-2500.md) — source: <https://www.aptologia.com/us/rent/east-syracuse-ny/under-2500>
+- [15 Apartments for Rent in Gilbert, SC Under $2,000](us-rent-gilbert-sc-under-2000.md) — source: <https://www.aptologia.com/us/rent/gilbert-sc/under-2000>
+- [15 Apartments for Rent in Rhode Island, MA Under $2,000](us-rent-rhode-island-ma-under-2000.md) — source: <https://www.aptologia.com/us/rent/rhode-island-ma/under-2000>
+- [15 Apartments for Rent in Victor, ID Under $1,800](us-rent-victor-id-under-1800.md) — source: <https://www.aptologia.com/us/rent/victor-id/under-1800>
 - [15 Cheap Apartments for Rent in ZIP 60517 (Woodridge area) Under $1,700](us-rent-woodridge-il-60517-cheap.md) — source: <https://www.aptologia.com/us/rent/woodridge-il/60517/cheap>
+- [15 Condos for Rent in ZIP 33326 (Weston area) (from $2,120)](us-rent-weston-fl-33326-condos.md) — source: <https://www.aptologia.com/us/rent/weston-fl/33326/condos>
+- [15 Forge Rd, Hewitt, NJ 07421: Value & Last Sale](us-home-15-forge-rd-hewitt-nj-07421.md) — source: <https://www.aptologia.com/us/home/15-forge-rd-hewitt-nj-07421>
 - [15 Homes for Rent in Paradise Hills, Henderson, NV (from $1,915)](us-rent-henderson-nv-paradise-hills.md) — source: <https://www.aptologia.com/us/rent/henderson-nv/paradise-hills>
 - [15 Houses for Rent in Union Beach, NJ Under $4,000](us-rent-union-beach-nj-houses-under-4000.md) — source: <https://www.aptologia.com/us/rent/union-beach-nj/houses-under-4000>
 - [15 Houses for Rent in ZIP 60630 (Chicago area) (from $1,615)](us-rent-chicago-il-60630-houses.md) — source: <https://www.aptologia.com/us/rent/chicago-il/60630/houses>
 - [15 Luxury Apartments for Rent in Turlock, CA (from $2,580)](us-rent-turlock-ca-luxury.md) — source: <https://www.aptologia.com/us/rent/turlock-ca/luxury>
 - [155 Delaware Ave, Freeport, NY 11520: Home Value & Facts](us-home-155-delaware-ave-freeport-ny-11520.md) — source: <https://www.aptologia.com/us/home/155-delaware-ave-freeport-ny-11520>
 - [159 Apartments for Rent in Sterling, VA Under $3,000](us-rent-sterling-va-under-3000.md) — source: <https://www.aptologia.com/us/rent/sterling-va/under-3000>
+- [16 1-Bedroom Apartments for Rent in Livonia, MI Under $1,500](us-rent-livonia-mi-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/livonia-mi/1-bedroom-under-1500>
 - [16 1-Bedroom Apartments for Rent in San Lorenzo, CA](us-rent-san-lorenzo-ca-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/san-lorenzo-ca/1-bedroom>
+- [16 1-Bedroom Apartments for Rent in San Pedro, Los Angeles, CA](us-rent-los-angeles-ca-san-pedro-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/san-pedro/1-bedroom>
 - [16 2-Bedroom Apartments for Rent in Pike Creek, DE Under $1,800](us-rent-pike-creek-de-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/pike-creek-de/2-bedrooms-under-1800>
+- [16 3-Bedroom Apartments for Rent in Beckett Ridge, OH](us-rent-beckett-ridge-oh-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/beckett-ridge-oh/3-bedrooms>
 - [16 3-Bedroom Homes for Rent in Hueytown, AL (from $1,035)](us-rent-hueytown-al-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hueytown-al/3-bedrooms>
 - [16 4+-Bedroom Houses for Rent in Daphne, AL (from $2,000)](us-rent-daphne-al-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/daphne-al/4-bedroom-houses>
 - [16 Apartments for Rent in ZIP 04530 (Bath area) Under $2,000](us-rent-bath-me-04530-under-2000.md) — source: <https://www.aptologia.com/us/rent/bath-me/04530/under-2000>
@@ -83,21 +157,47 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [16 Apartments for Rent in ZIP 46322 (Highland area) Under $1,800](us-rent-highland-in-46322-under-1800.md) — source: <https://www.aptologia.com/us/rent/highland-in/46322/under-1800>
 - [16 Apartments for Rent in ZIP 78013 (Comfort area) Under $1,800](us-rent-comfort-tx-78013-under-1800.md) — source: <https://www.aptologia.com/us/rent/comfort-tx/78013/under-1800>
 - [16 Apartments for Rent in ZIP 78648 (Luling area) Under $1,200](us-rent-luling-tx-78648-under-1200.md) — source: <https://www.aptologia.com/us/rent/luling-tx/78648/under-1200>
+- [16 Houses for Rent in Burbank, CA Under $3,000](us-rent-burbank-ca-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/burbank-ca/houses-under-3000>
+- [16 Luxury Apartments for Rent in ZIP 37917 (Knoxville area)](us-rent-knoxville-tn-37917-luxury.md) — source: <https://www.aptologia.com/us/rent/knoxville-tn/37917/luxury>
+- [160 Apartments for Rent in Ypsilanti, MI Under $1,200](us-rent-ypsilanti-mi-under-1200.md) — source: <https://www.aptologia.com/us/rent/ypsilanti-mi/under-1200>
 - [1626 Peregrine Cir #202, Rockledge, FL 32955](us-home-1626-peregrine-cir-unit-202-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/1626-peregrine-cir-unit-202-rockledge-fl-32955>
+- [167 2-Bedroom Apartments for Rent in ZIP 02169 (Quincy area)](us-rent-quincy-ma-02169-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/quincy-ma/02169/2-bedrooms>
+- [167 Apartments for Rent in ZIP 78749 (Austin area) Under $2,000](us-rent-austin-tx-78749-under-2000.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78749/under-2000>
+- [169 Apartments for Rent in Terre Haute, IN Under $1,000](us-rent-terre-haute-in-under-1000.md) — source: <https://www.aptologia.com/us/rent/terre-haute-in/under-1000>
 - [1690 NW 193rd St, Miami Gardens, FL 33169: Value & Last Sale](us-home-1690-nw-193rd-st-miami-gardens-fl-33169.md) — source: <https://www.aptologia.com/us/home/1690-nw-193rd-st-miami-gardens-fl-33169>
 - [17 1-Bedroom Apartments for Rent in Uniontown, PA (from $550)](us-rent-uniontown-pa-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/uniontown-pa/1-bedroom>
 - [17 1-Bedroom Apartments for Rent in Wickenburg, AZ Under $1,800](us-rent-wickenburg-az-1-bedroom-under-1800.md) — source: <https://www.aptologia.com/us/rent/wickenburg-az/1-bedroom-under-1800>
+- [17 1-Bedroom Apartments for Rent in ZIP 11563 (Lynbrook area)](us-rent-lynbrook-ny-11563-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/lynbrook-ny/11563/1-bedroom>
+- [17 3-Bedroom Apartments for Rent in ZIP 50309 (Des Moines area)](us-rent-des-moines-ia-50309-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/des-moines-ia/50309/3-bedrooms>
+- [17 3-Bedroom Homes for Rent in Hilton Head Island, SC](us-rent-hilton-head-island-sc-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hilton-head-island-sc/3-bedrooms>
+- [17 3-Bedroom Homes for Rent in ZIP 71103 (Shreveport area)](us-rent-shreveport-la-71103-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/shreveport-la/71103/3-bedrooms>
+- [17 Apartments for Rent in Downtown Akron, Akron, OH Under $1,000](us-rent-akron-oh-downtown-akron-under-1000.md) — source: <https://www.aptologia.com/us/rent/akron-oh/downtown-akron/under-1000>
 - [17 Apartments for Rent in East Rutherford, NJ Under $2,500](us-rent-east-rutherford-nj-under-2500.md) — source: <https://www.aptologia.com/us/rent/east-rutherford-nj/under-2500>
+- [17 Apartments for Rent in ZIP 11220 (Brooklyn area) Under $3,000](us-rent-brooklyn-ny-11220-under-3000.md) — source: <https://www.aptologia.com/us/rent/brooklyn-ny/11220/under-3000>
 - [17 Apartments for Rent in ZIP 44641 (Louisville area)](us-rent-louisville-oh-44641.md) — source: <https://www.aptologia.com/us/rent/louisville-oh/44641>
+- [17 Apartments for Rent in ZIP 46041 (Frankfort area) (from $765)](us-rent-frankfort-in-46041.md) — source: <https://www.aptologia.com/us/rent/frankfort-in/46041>
+- [17 Houses for Rent in ZIP 78412 (Corpus Christi area)](us-rent-corpus-christi-tx-78412-houses.md) — source: <https://www.aptologia.com/us/rent/corpus-christi-tx/78412/houses>
 - [17040 SW 48th St, Southwest Ranches, FL 33331](us-home-17040-sw-48th-st-southwest-ranches-fl-33331.md) — source: <https://www.aptologia.com/us/home/17040-sw-48th-st-southwest-ranches-fl-33331>
+- [172 Apartments for Rent in ZIP 30030 (Decatur area) Under $3,000](us-rent-decatur-ga-30030-under-3000.md) — source: <https://www.aptologia.com/us/rent/decatur-ga/30030/under-3000>
+- [172 Quarterdeck Pl, Rochester, NY 14612: Home Value & Facts](us-home-172-quarterdeck-pl-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/172-quarterdeck-pl-rochester-ny-14612>
 - [174 1-Bedroom Apartments for Rent in Bradenton, FL Under $2,000](us-rent-bradenton-fl-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/bradenton-fl/1-bedroom-under-2000>
+- [18 1-Bedroom Apartments for Rent in ZIP 30165 (Rome area)](us-rent-rome-ga-30165-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/rome-ga/30165/1-bedroom>
 - [18 1-Bedroom Homes for Rent in Somerset, WI (from $1,410)](us-rent-somerset-wi-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/somerset-wi/1-bedroom>
+- [18 3-Bedroom Houses for Rent in ZIP 32757 (Mount Dora area)](us-rent-mount-dora-fl-32757-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/mount-dora-fl/32757/3-bedroom-houses>
 - [18 Apartments for Rent in ZIP 32091 (Starke area) (from $935)](us-rent-starke-fl-32091.md) — source: <https://www.aptologia.com/us/rent/starke-fl/32091>
 - [18 Cheap Apartments for Rent in ZIP 19004 (Bala Cynwyd area) Under $1,900](us-rent-bala-cynwyd-pa-19004-cheap.md) — source: <https://www.aptologia.com/us/rent/bala-cynwyd-pa/19004/cheap>
+- [18 Condos for Rent in ZIP 91423 (Los Angeles area) (from $2,575)](us-rent-los-angeles-ca-91423-condos.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91423/condos>
+- [18 Houses for Rent in Alexandria, LA (from $650)](us-rent-alexandria-la-houses.md) — source: <https://www.aptologia.com/us/rent/alexandria-la/houses>
 - [18 Luxury Apartments for Rent in Athens, OH (from $1,984)](us-rent-athens-oh-luxury.md) — source: <https://www.aptologia.com/us/rent/athens-oh/luxury>
+- [18 Luxury Apartments for Rent in ZIP 31093 (Warner Robins area)](us-rent-warner-robins-ga-31093-luxury.md) — source: <https://www.aptologia.com/us/rent/warner-robins-ga/31093/luxury>
 - [18 Luxury Apartments for Rent in ZIP 35801 (Huntsville area)](us-rent-huntsville-al-35801-luxury.md) — source: <https://www.aptologia.com/us/rent/huntsville-al/35801/luxury>
+- [18 Luxury Apartments for Rent in ZIP 93065 (Simi Valley area)](us-rent-simi-valley-ca-93065-luxury.md) — source: <https://www.aptologia.com/us/rent/simi-valley-ca/93065/luxury>
+- [1802 E Park Cir, Tampa, FL 33610: Value & Last Sale](us-home-1802-e-park-cir-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/1802-e-park-cir-tampa-fl-33610>
 - [18414 Briggs Cir, Port Charlotte, FL 33948: Home Value & Facts](us-home-18414-briggs-cir-port-charlotte-fl-33948.md) — source: <https://www.aptologia.com/us/home/18414-briggs-cir-port-charlotte-fl-33948>
+- [1847 Sun-Gazer Dr, Rockledge, FL 32955: Home Value & Facts](us-home-1847-sun-gazer-dr-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/1847-sun-gazer-dr-rockledge-fl-32955>
+- [185 Apartments for Rent in Minnetonka, MN Under $1,500](us-rent-minnetonka-mn-under-1500.md) — source: <https://www.aptologia.com/us/rent/minnetonka-mn/under-1500>
 - [18643 ZIP Code: Pittston, PA Map, Rent and Income](us-zip-code-18643.md) — source: <https://www.aptologia.com/us/zip-code/18643>
+- [188 Apartments for Rent in Pinellas Park, FL Under $2,500](us-rent-pinellas-park-fl-under-2500.md) — source: <https://www.aptologia.com/us/rent/pinellas-park-fl/under-2500>
 - [189 3-Bedroom Apartments for Rent in Salt Lake City, UT](us-rent-salt-lake-city-ut-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/salt-lake-city-ut/3-bedrooms>
 - [19 3-Bedroom Apartments for Rent in Beloit, WI Under $2,000](us-rent-beloit-wi-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/beloit-wi/3-bedrooms-under-2000>
 - [19 3-Bedroom Apartments for Rent in Walker, LA Under $1,800](us-rent-walker-la-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/walker-la/3-bedrooms-under-1800>
@@ -105,86 +205,189 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [19 4+-Bedroom Houses for Rent in ZIP 13210 (Syracuse area)](us-rent-syracuse-ny-13210-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/syracuse-ny/13210/4-bedroom-houses>
 - [19 Apartments for Rent in Cutler Bay, FL with a Garage](us-rent-cutler-bay-fl-with-garage.md) — source: <https://www.aptologia.com/us/rent/cutler-bay-fl/with-garage>
 - [19 Apartments for Rent in Hamnett Place, Pittsburgh, PA](us-rent-pittsburgh-pa-hamnett-place.md) — source: <https://www.aptologia.com/us/rent/pittsburgh-pa/hamnett-place>
+- [19 Apartments for Rent in MacDonald Ranch, Henderson, NV with a Garage](us-rent-henderson-nv-macdonald-ranch-with-garage.md) — source: <https://www.aptologia.com/us/rent/henderson-nv/macdonald-ranch/with-garage>
 - [19 Apartments for Rent in Wolfe Park, St. Louis Park, MN Under $1,800](us-rent-st-louis-park-mn-wolfe-park-under-1800.md) — source: <https://www.aptologia.com/us/rent/st-louis-park-mn/wolfe-park/under-1800>
+- [19 Apartments for Rent in Yankee Hill, NE Under $1,800](us-rent-yankee-hill-ne-under-1800.md) — source: <https://www.aptologia.com/us/rent/yankee-hill-ne/under-1800>
+- [19 Apartments for Rent in ZIP 39531 (Biloxi area) Under $1,000](us-rent-biloxi-ms-39531-under-1000.md) — source: <https://www.aptologia.com/us/rent/biloxi-ms/39531/under-1000>
 - [19 Fox Hill Dr, Franklin, NJ 07416: Value & Last Sale](us-home-19-fox-hill-dr-franklin-nj-07416.md) — source: <https://www.aptologia.com/us/home/19-fox-hill-dr-franklin-nj-07416>
+- [19 Houses for Rent in Coconut Creek, FL Under $4,000](us-rent-coconut-creek-fl-houses-under-4000.md) — source: <https://www.aptologia.com/us/rent/coconut-creek-fl/houses-under-4000>
 - [19 Houses for Rent in Lenexa, KS Under $3,000](us-rent-lenexa-ks-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/lenexa-ks/houses-under-3000>
 - [19 Houses for Rent in Youngsville, LA Under $2,000](us-rent-youngsville-la-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/youngsville-la/houses-under-2000>
+- [19 Houses for Rent in ZIP 40219 (Louisville area) (from $1,167)](us-rent-louisville-ky-40219-houses.md) — source: <https://www.aptologia.com/us/rent/louisville-ky/40219/houses>
+- [19 Low-Income Apartments for Rent in ZIP 94568 (Dublin area)](us-rent-dublin-ca-94568-low-income.md) — source: <https://www.aptologia.com/us/rent/dublin-ca/94568/low-income>
 - [19 Pet-Friendly Apartments for Rent in ZIP 94010 (Hillsborough area)](us-rent-hillsborough-ca-94010-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/hillsborough-ca/94010/pet-friendly>
 - [1900 S Ocean Blvd #3C, Lauderdale By The Sea, FL 33062](us-home-1900-s-ocean-blvd-unit-3c-lauderdale-by-the-sea-fl-33062.md) — source: <https://www.aptologia.com/us/home/1900-s-ocean-blvd-unit-3c-lauderdale-by-the-sea-fl-33062>
 - [1902 Michigan Way, Poinciana, FL 34759: Home Value & Facts](us-home-1902-michigan-way-poinciana-fl-34759.md) — source: <https://www.aptologia.com/us/home/1902-michigan-way-poinciana-fl-34759>
+- [194 Crowell Ave, Staten Island, NY 10314](us-home-194-crowell-ave-staten-island-ny-10314.md) — source: <https://www.aptologia.com/us/home/194-crowell-ave-staten-island-ny-10314>
+- [195 Apartments for Rent in ZIP 91950 (National City area) Under $3,000](us-rent-national-city-ca-91950-under-3000.md) — source: <https://www.aptologia.com/us/rent/national-city-ca/91950/under-3000>
+- [2,036 2-Bedroom Apartments for Rent in Dallas, TX Under $1,800](us-rent-dallas-tx-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/dallas-tx/2-bedrooms-under-1800>
+- [2-Bedroom Apartments for Rent in Fredericksburg, VA Under $1,500](us-rent-fredericksburg-va-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/fredericksburg-va/2-bedrooms-under-1500>
 - [2-Bedroom Apartments for Rent in Lake Eola Heights, Orlando, FL](us-rent-orlando-fl-lake-eola-heights-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/orlando-fl/lake-eola-heights/2-bedrooms>
+- [2-Bedroom Apartments for Rent in Mountain View, CA Under $4,000](us-rent-mountain-view-ca-2-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/mountain-view-ca/2-bedrooms-under-4000>
+- [2-Bedroom Apartments for Rent in River Wards, Philadelphia, PA](us-rent-philadelphia-pa-river-wards-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/philadelphia-pa/river-wards/2-bedrooms>
+- [2-Bedroom Apartments for Rent in ZIP 73102 (Oklahoma City area)](us-rent-oklahoma-city-ok-73102-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/oklahoma-city-ok/73102/2-bedrooms>
+- [2-Bedroom Apartments for Rent in ZIP 99001 (Airway Heights area)](us-rent-airway-heights-wa-99001-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/airway-heights-wa/99001/2-bedrooms>
+- [20 1-Bedroom Apartments for Rent in Punta Gorda, FL Under $2,000](us-rent-punta-gorda-fl-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/punta-gorda-fl/1-bedroom-under-2000>
 - [20 2-Bedroom Apartments for Rent in Uniontown, PA (from $727)](us-rent-uniontown-pa-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/uniontown-pa/2-bedrooms>
 - [20 Apartments for Rent in Hedrick Acres, Tucson, AZ Under $1,000](us-rent-tucson-az-hedrick-acres-under-1000.md) — source: <https://www.aptologia.com/us/rent/tucson-az/hedrick-acres/under-1000>
+- [20 Apartments for Rent in Sugar Land, TX Under $1,000](us-rent-sugar-land-tx-under-1000.md) — source: <https://www.aptologia.com/us/rent/sugar-land-tx/under-1000>
 - [20 Houses for Rent in ZIP 92557 (Moreno Valley area)](us-rent-moreno-valley-ca-92557-houses.md) — source: <https://www.aptologia.com/us/rent/moreno-valley-ca/92557/houses>
 - [20 Houses for Rent in ZIP 98102 (Seattle area) (from $966)](us-rent-seattle-wa-98102-houses.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/98102/houses>
+- [200 Hicks St, Brooklyn, NY 11201](us-home-200-hicks-st-brooklyn-ny-11201.md) — source: <https://www.aptologia.com/us/home/200-hicks-st-brooklyn-ny-11201>
 - [201 Houses for Rent in Georgetown, TX (from $1,317)](us-rent-georgetown-tx-houses.md) — source: <https://www.aptologia.com/us/rent/georgetown-tx/houses>
 - [202 Eagle St, Medina, NY 14103: Home Value & Facts](us-home-202-eagle-st-medina-ny-14103.md) — source: <https://www.aptologia.com/us/home/202-eagle-st-medina-ny-14103>
+- [205 Oaklawn Dr, Rochester, NY 14617: Home Value & Facts](us-home-205-oaklawn-dr-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/205-oaklawn-dr-rochester-ny-14617>
 - [21 2-Bedroom Apartments for Rent in ZIP 03264 (Plymouth area)](us-rent-plymouth-nh-03264-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/plymouth-nh/03264/2-bedrooms>
 - [21 3-Bedroom Houses for Rent in Hilo, HI (from $1,850)](us-rent-hilo-hi-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/hilo-hi/3-bedroom-houses>
+- [21 Pet-Friendly Apartments for Rent in ZIP 94928 (Rohnert Park area)](us-rent-rohnert-park-ca-94928-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/rohnert-park-ca/94928/pet-friendly>
 - [21 Whalers Dr, Sag Harbor, NY 11963](us-home-21-whalers-dr-sag-harbor-ny-11963.md) — source: <https://www.aptologia.com/us/home/21-whalers-dr-sag-harbor-ny-11963>
+- [210 Cornwall Ln, Rochester, NY 14617: Home Value & Facts](us-home-210-cornwall-ln-rochester-ny-14617.md) — source: <https://www.aptologia.com/us/home/210-cornwall-ln-rochester-ny-14617>
+- [2190 SE 5th St #7-A, Pompano Beach, FL 33062](us-home-2190-se-5th-st-unit-7-a-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/2190-se-5th-st-unit-7-a-pompano-beach-fl-33062>
+- [22 1-Bedroom Apartments for Rent in Tuttle Park, Columbus, OH](us-rent-columbus-oh-tuttle-park-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/tuttle-park/1-bedroom>
 - [22 3-Bedroom Apartments for Rent in High Point, NC Under $1,200](us-rent-high-point-nc-3-bedrooms-under-1200.md) — source: <https://www.aptologia.com/us/rent/high-point-nc/3-bedrooms-under-1200>
+- [22 Apartments for Rent in Shiloh, PA Under $1,800](us-rent-shiloh-pa-under-1800.md) — source: <https://www.aptologia.com/us/rent/shiloh-pa/under-1800>
+- [22 Homes for Rent in ZIP 22205 (Arlington area) (from $1,500)](us-rent-arlington-va-22205.md) — source: <https://www.aptologia.com/us/rent/arlington-va/22205>
 - [22 Houses for Rent in Missoula, MT Under $1,500](us-rent-missoula-mt-houses-under-1500.md) — source: <https://www.aptologia.com/us/rent/missoula-mt/houses-under-1500>
+- [221 Houses for Rent in Columbus, GA Under $2,000](us-rent-columbus-ga-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/columbus-ga/houses-under-2000>
 - [223 Wedderspoon Hollow Rd, Cooperstown, NY 13326](us-home-223-wedderspoon-hollow-rd-cooperstown-ny-13326.md) — source: <https://www.aptologia.com/us/home/223-wedderspoon-hollow-rd-cooperstown-ny-13326>
 - [2242 NW 78th Ave, Margate, FL 33063: Home Value & Facts](us-home-2242-nw-78th-ave-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/2242-nw-78th-ave-margate-fl-33063>
 - [225 Candee Ave, Syracuse, NY 13224: Home Value & Facts](us-home-225-candee-ave-syracuse-ny-13224.md) — source: <https://www.aptologia.com/us/home/225-candee-ave-syracuse-ny-13224>
+- [23 3-Bedroom Apartments for Rent in Pearl, MS Under $3,000](us-rent-pearl-ms-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/pearl-ms/3-bedrooms-under-3000>
+- [23 3-Bedroom Apartments for Rent in ZIP 60634 (Chicago area)](us-rent-chicago-il-60634-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/chicago-il/60634/3-bedrooms>
+- [23 Apartments for Rent in Broomfield, CO with Washer and Dryer](us-rent-broomfield-co-washer-dryer.md) — source: <https://www.aptologia.com/us/rent/broomfield-co/washer-dryer>
 - [23 Apartments for Rent in Russett, Laurel, MD (from $1,800)](us-rent-laurel-md-russett.md) — source: <https://www.aptologia.com/us/rent/laurel-md/russett>
+- [23 Cheap Apartments for Rent in ZIP 02458 (Newton area) Under $2,300](us-rent-newton-ma-02458-cheap.md) — source: <https://www.aptologia.com/us/rent/newton-ma/02458/cheap>
+- [23 Houses for Rent in ZIP 34684 (Palm Harbor area) (from $1,365)](us-rent-palm-harbor-fl-34684-houses.md) — source: <https://www.aptologia.com/us/rent/palm-harbor-fl/34684/houses>
 - [2340 Hamlet Cir, Lakeland, FL 33810: Home Value & Facts](us-home-2340-hamlet-cir-lakeland-fl-33810.md) — source: <https://www.aptologia.com/us/home/2340-hamlet-cir-lakeland-fl-33810>
+- [23836 Homes for Rent, Chester, VA: 18 from $1,543](us-rent-chester-va-23836.md) — source: <https://www.aptologia.com/us/rent/chester-va/23836>
 - [24 3-Bedroom Apartments for Rent in Rio Rico, AZ Under $1,800](us-rent-rio-rico-az-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/rio-rico-az/3-bedrooms-under-1800>
+- [24 4+ Bedroom Homes for Rent in Oswego, NY (from $527)](us-rent-oswego-ny-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/oswego-ny/4-bedrooms>
 - [24 4+-Bedroom Houses for Rent in Casas Adobes, AZ (from $1,528)](us-rent-casas-adobes-az-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/casas-adobes-az/4-bedroom-houses>
 - [24 Apartments for Rent in Stevens Square, Minneapolis, MN Under $1,000](us-rent-minneapolis-mn-stevens-square-under-1000.md) — source: <https://www.aptologia.com/us/rent/minneapolis-mn/stevens-square/under-1000>
 - [24 Apartments for Rent in ZIP 48304 (Bloomfield Hills area)](us-rent-bloomfield-hills-mi-48304.md) — source: <https://www.aptologia.com/us/rent/bloomfield-hills-mi/48304>
 - [24 Apartments for Rent in ZIP 70634 (DeRidder area) Under $1,500](us-rent-deridder-la-70634-under-1500.md) — source: <https://www.aptologia.com/us/rent/deridder-la/70634/under-1500>
+- [24 Homes for Rent in ZIP 35043 (Chelsea area) (from $1,695)](us-rent-chelsea-al-35043.md) — source: <https://www.aptologia.com/us/rent/chelsea-al/35043>
 - [24 Houses for Rent in Swissvale, PA Under $2,000](us-rent-swissvale-pa-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/swissvale-pa/houses-under-2000>
+- [24 Shady Pine Ln, Rochester, NY 14612: Home Value & Facts](us-home-24-shady-pine-ln-rochester-ny-14612.md) — source: <https://www.aptologia.com/us/home/24-shady-pine-ln-rochester-ny-14612>
 - [240 Apartments for Rent in Lynchburg, VA Under $1,000](us-rent-lynchburg-va-under-1000.md) — source: <https://www.aptologia.com/us/rent/lynchburg-va/under-1000>
 - [243 1-Bedroom Apartments for Rent in Richardson, TX (from $995)](us-rent-richardson-tx-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/richardson-tx/1-bedroom>
+- [24442 ZIP Code: Head Waters, VA Map, Rent and Income](us-zip-code-24442.md) — source: <https://www.aptologia.com/us/zip-code/24442>
+- [25 1-Bedroom Apartments for Rent in Jackson, TN Under $1,000](us-rent-jackson-tn-1-bedroom-under-1000.md) — source: <https://www.aptologia.com/us/rent/jackson-tn/1-bedroom-under-1000>
 - [25 Apartments for Rent in Reisterstown, MD Under $1,800](us-rent-reisterstown-md-under-1800.md) — source: <https://www.aptologia.com/us/rent/reisterstown-md/under-1800>
 - [25 Apartments for Rent in ZIP 64056 (Independence area) Under $1,200](us-rent-independence-mo-64056-under-1200.md) — source: <https://www.aptologia.com/us/rent/independence-mo/64056/under-1200>
+- [25049 ZIP Code: Comfort, WV Map, Rent and Income](us-zip-code-25049.md) — source: <https://www.aptologia.com/us/zip-code/25049>
+- [251 Apartments for Rent in East Highland Park, VA Under $2,000](us-rent-east-highland-park-va-under-2000.md) — source: <https://www.aptologia.com/us/rent/east-highland-park-va/under-2000>
 - [2525 W Genesee St, Syracuse, NY 13219: Home Value & Facts](us-home-2525-w-genesee-st-syracuse-ny-13219.md) — source: <https://www.aptologia.com/us/home/2525-w-genesee-st-syracuse-ny-13219>
+- [256 Apartments for Rent in Longmont, CO Under $1,800](us-rent-longmont-co-under-1800.md) — source: <https://www.aptologia.com/us/rent/longmont-co/under-1800>
+- [257 Nelson Ave, Staten Island, NY 10308](us-home-257-nelson-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/257-nelson-ave-staten-island-ny-10308>
 - [25880 ZIP Code: Mount Hope, WV Map, Rent and Income](us-zip-code-25880.md) — source: <https://www.aptologia.com/us/zip-code/25880>
 - [26 1-Bedroom Apartments for Rent in South Eola, Orlando, FL](us-rent-orlando-fl-south-eola-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/orlando-fl/south-eola/1-bedroom>
 - [26 1-Bedroom Houses for Rent in Omaha, NE (from $775)](us-rent-omaha-ne-1-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/omaha-ne/1-bedroom-houses>
+- [26 2-Bedroom Apartments for Rent in Lakewood, NJ (from $1,725)](us-rent-lakewood-nj-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lakewood-nj/2-bedrooms>
+- [26 3-Bedroom Apartments for Rent in Nampa, ID Under $1,800](us-rent-nampa-id-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/nampa-id/3-bedrooms-under-1800>
 - [26 4+ Bedroom Apartments for Rent in ZIP 12180 (Troy area)](us-rent-troy-ny-12180-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/troy-ny/12180/4-bedrooms>
+- [26 Apartments for Rent in ZIP 50324 (Windsor Heights area) Under $1,800](us-rent-windsor-heights-ia-50324-under-1800.md) — source: <https://www.aptologia.com/us/rent/windsor-heights-ia/50324/under-1800>
 - [26 Luxury Apartments for Rent in Fair Oaks, VA (from $3,696)](us-rent-fair-oaks-va-luxury.md) — source: <https://www.aptologia.com/us/rent/fair-oaks-va/luxury>
+- [2629 SE 10th St, Pompano Beach, FL 33062: Home Value & Facts](us-home-2629-se-10th-st-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/2629-se-10th-st-pompano-beach-fl-33062>
 - [26521 ZIP Code: Blacksville, WV Map, Rent and Income](us-zip-code-26521.md) — source: <https://www.aptologia.com/us/zip-code/26521>
+- [27 Apartments for Rent in Eggertsville, NY Under $1,800](us-rent-eggertsville-ny-under-1800.md) — source: <https://www.aptologia.com/us/rent/eggertsville-ny/under-1800>
+- [27 Cheap Apartments for Rent in ZIP 35811 (Huntsville area) Under $1,100](us-rent-huntsville-al-35811-cheap.md) — source: <https://www.aptologia.com/us/rent/huntsville-al/35811/cheap>
 - [27 Pet-Friendly Apartments for Rent in Arvada, CO (from $1,612)](us-rent-arvada-co-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/arvada-co/pet-friendly>
+- [28 1-Bedroom Apartments for Rent in Draper, UT (from $1,156)](us-rent-draper-ut-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/draper-ut/1-bedroom>
 - [28 4+-Bedroom Houses for Rent in ZIP 56001 (Mankato area)](us-rent-mankato-mn-56001-4-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/mankato-mn/56001/4-bedroom-houses>
+- [28 Apartments for Rent in ZIP 49014 (Battle Creek area) Under $1,000](us-rent-battle-creek-mi-49014-under-1000.md) — source: <https://www.aptologia.com/us/rent/battle-creek-mi/49014/under-1000>
 - [28 Apartments for Rent in ZIP 77441 (Fulshear area) Under $1,800](us-rent-fulshear-tx-77441-under-1800.md) — source: <https://www.aptologia.com/us/rent/fulshear-tx/77441/under-1800>
+- [28 Houses for Rent in Maryville, TN Under $1,800](us-rent-maryville-tn-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/maryville-tn/houses-under-1800>
+- [28 Houses for Rent in ZIP 06360 (Norwich area) (from $1,385)](us-rent-norwich-ct-06360-houses.md) — source: <https://www.aptologia.com/us/rent/norwich-ct/06360/houses>
+- [28 Luxury Apartments for Rent in ZIP 75454 (Melissa area)](us-rent-melissa-tx-75454-luxury.md) — source: <https://www.aptologia.com/us/rent/melissa-tx/75454/luxury>
+- [28-34 37th St, Astoria, NY 11103](us-home-28-34-37th-st-astoria-ny-11103.md) — source: <https://www.aptologia.com/us/home/28-34-37th-st-astoria-ny-11103>
 - [28312 ZIP Code: Fayetteville, NC Map, Rent and Income](us-zip-code-28312.md) — source: <https://www.aptologia.com/us/zip-code/28312>
 - [29 3-Bedroom Houses for Rent in Herriman, UT (from $1,545)](us-rent-herriman-ut-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/herriman-ut/3-bedroom-houses>
+- [29 Apartments for Rent in Clearwater, FL Under $1,000](us-rent-clearwater-fl-under-1000.md) — source: <https://www.aptologia.com/us/rent/clearwater-fl/under-1000>
 - [29 Apartments for Rent in ZIP 66506 (Manhattan area) (from $675)](us-rent-manhattan-ks-66506.md) — source: <https://www.aptologia.com/us/rent/manhattan-ks/66506>
+- [29 Houses for Rent in Gretna, LA Under $1,500](us-rent-gretna-la-houses-under-1500.md) — source: <https://www.aptologia.com/us/rent/gretna-la/houses-under-1500>
+- [29047 ZIP Code: Elloree, SC Map, Rent and Income](us-zip-code-29047.md) — source: <https://www.aptologia.com/us/zip-code/29047>
+- [3-Bedroom Apartments for Rent in Annapolis Neck, MD Under $4,000](us-rent-annapolis-neck-md-3-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/annapolis-neck-md/3-bedrooms-under-4000>
+- [3-Bedroom Apartments for Rent in Charlotte, NC Under $2,000](us-rent-charlotte-nc-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/3-bedrooms-under-2000>
 - [3-Bedroom Apartments for Rent in Ives Estates, FL Under $3,000](us-rent-ives-estates-fl-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/ives-estates-fl/3-bedrooms-under-3000>
+- [3-Bedroom Apartments for Rent in ZIP 78240 (San Antonio area)](us-rent-san-antonio-tx-78240-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-antonio-tx/78240/3-bedrooms>
+- [30 1-Bedroom Apartments for Rent in Oswego, NY Under $1,500](us-rent-oswego-ny-1-bedroom-under-1500.md) — source: <https://www.aptologia.com/us/rent/oswego-ny/1-bedroom-under-1500>
 - [30 2-Bedroom Apartments for Rent in Biloxi, MS Under $1,200](us-rent-biloxi-ms-2-bedrooms-under-1200.md) — source: <https://www.aptologia.com/us/rent/biloxi-ms/2-bedrooms-under-1200>
 - [30 3-Bedroom Apartments for Rent in Hyde Park, Austin, TX](us-rent-austin-tx-hyde-park-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/austin-tx/hyde-park/3-bedrooms>
 - [30 3-Bedroom Houses for Rent in ZIP 65714 (Nixa area)](us-rent-nixa-mo-65714-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/nixa-mo/65714/3-bedroom-houses>
+- [30 Pet-Friendly Apartments for Rent in Buford, GA (from $1,370)](us-rent-buford-ga-pet-friendly.md) — source: <https://www.aptologia.com/us/rent/buford-ga/pet-friendly>
+- [31 2-Bedroom Apartments for Rent in ZIP 30736 (Ringgold area)](us-rent-ringgold-ga-30736-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/ringgold-ga/30736/2-bedrooms>
+- [31 2-Bedroom Homes for Rent in Morristown, TN (from $1,099)](us-rent-morristown-tn-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/morristown-tn/2-bedrooms>
 - [31 3-Bedroom Homes for Rent in ZIP 36609 (Mobile area)](us-rent-mobile-al-36609-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/mobile-al/36609/3-bedrooms>
 - [31 Apartments for Rent in Parkwood, Shoreline, WA Under $2,500](us-rent-shoreline-wa-parkwood-under-2500.md) — source: <https://www.aptologia.com/us/rent/shoreline-wa/parkwood/under-2500>
+- [31 Apartments for Rent in ZIP 52405 (Cedar Rapids area) Under $1,200](us-rent-cedar-rapids-ia-52405-under-1200.md) — source: <https://www.aptologia.com/us/rent/cedar-rapids-ia/52405/under-1200>
 - [31 Apartments for Rent in ZIP 78255 (Cross Mountain area) Under $2,000](us-rent-cross-mountain-tx-78255-under-2000.md) — source: <https://www.aptologia.com/us/rent/cross-mountain-tx/78255/under-2000>
+- [31 Houses for Rent in ZIP 33034 (Homestead area) (from $1,800)](us-rent-homestead-fl-33034-houses.md) — source: <https://www.aptologia.com/us/rent/homestead-fl/33034/houses>
 - [31 Luxury Apartments for Rent in Denison, TX (from $1,895)](us-rent-denison-tx-luxury.md) — source: <https://www.aptologia.com/us/rent/denison-tx/luxury>
 - [313 Apartments for Rent in ZIP 30324 (Atlanta area) Under $2,000](us-rent-atlanta-ga-30324-under-2000.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30324/under-2000>
+- [3180 Westland Dr, Bouckville, NY 13310: Home Value & Facts](us-home-3180-westland-dr-bouckville-ny-13310.md) — source: <https://www.aptologia.com/us/home/3180-westland-dr-bouckville-ny-13310>
 - [32 3-Bedroom Houses for Rent in Lealman, FL (from $1,097)](us-rent-lealman-fl-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/lealman-fl/3-bedroom-houses>
+- [32 4+ Bedroom Apartments for Rent in ZIP 85705 (Tucson area)](us-rent-tucson-az-85705-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/tucson-az/85705/4-bedrooms>
+- [32 Houses for Rent in ZIP 23220 (Richmond area) (from $1,262)](us-rent-richmond-va-23220-houses.md) — source: <https://www.aptologia.com/us/rent/richmond-va/23220/houses>
 - [32 Luxury Apartments for Rent in Willis, TX (from $2,500)](us-rent-willis-tx-luxury.md) — source: <https://www.aptologia.com/us/rent/willis-tx/luxury>
 - [3201 W Saint Conrad St, Tampa, FL 33607: Home Value & Facts](us-home-3201-w-saint-conrad-st-tampa-fl-33607.md) — source: <https://www.aptologia.com/us/home/3201-w-saint-conrad-st-tampa-fl-33607>
+- [32092 ZIP Code: Saint Augustine, FL Map, Rent and Income](us-zip-code-32092.md) — source: <https://www.aptologia.com/us/zip-code/32092>
+- [325 Homes for Rent in ZIP 30314 (Atlanta area) (from $700)](us-rent-atlanta-ga-30314.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30314>
 - [3271 NW 96th Ave, Sunrise, FL 33351: Home Value & Facts](us-home-3271-nw-96th-ave-sunrise-fl-33351.md) — source: <https://www.aptologia.com/us/home/3271-nw-96th-ave-sunrise-fl-33351>
+- [33 2-Bedroom Homes for Rent in ZIP 70126 (New Orleans area)](us-rent-new-orleans-la-70126-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/new-orleans-la/70126/2-bedrooms>
+- [33 3-Bedroom Apartments for Rent in Middletown, OH Under $3,000](us-rent-middletown-oh-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/middletown-oh/3-bedrooms-under-3000>
+- [3321 Dorian Ave, Spring Hill, FL 34606: Home Value & Facts](us-home-3321-dorian-ave-spring-hill-fl-34606.md) — source: <https://www.aptologia.com/us/home/3321-dorian-ave-spring-hill-fl-34606>
 - [33411 ZIP Code: West Palm Beach, FL Map, Rent and Income](us-zip-code-33411.md) — source: <https://www.aptologia.com/us/zip-code/33411>
+- [33432 ZIP Code: Boca Raton, FL Map, Rent and Income](us-zip-code-33432.md) — source: <https://www.aptologia.com/us/zip-code/33432>
+- [33441 ZIP Code: Deerfield Beach, FL Map, Rent and Income](us-zip-code-33441.md) — source: <https://www.aptologia.com/us/zip-code/33441>
 - [33761 ZIP Code: Clearwater, FL Map, Rent and Income](us-zip-code-33761.md) — source: <https://www.aptologia.com/us/zip-code/33761>
 - [34 1-Bedroom Apartments for Rent in Brownsville, TX Under $1,200](us-rent-brownsville-tx-1-bedroom-under-1200.md) — source: <https://www.aptologia.com/us/rent/brownsville-tx/1-bedroom-under-1200>
+- [34 1-Bedroom Apartments for Rent in Fox Hills, Culver City, CA](us-rent-culver-city-ca-fox-hills-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/culver-city-ca/fox-hills/1-bedroom>
 - [34 2-Bedroom Apartments for Rent in Plainfield, IN Under $1,800](us-rent-plainfield-in-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/plainfield-in/2-bedrooms-under-1800>
+- [34 3-Bedroom Apartments for Rent in Plainfield, IL Under $3,000](us-rent-plainfield-il-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/plainfield-il/3-bedrooms-under-3000>
+- [34 3-Bedroom Homes for Rent in ZIP 47302 (Muncie area)](us-rent-muncie-in-47302-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/muncie-in/47302/3-bedrooms>
+- [34 Furnished Apartments for Rent in Fort Lauderdale, FL](us-rent-fort-lauderdale-fl-furnished.md) — source: <https://www.aptologia.com/us/rent/fort-lauderdale-fl/furnished>
+- [3440 Pinewalk Dr N #527, Margate, FL 33063: Home Value & Facts](us-home-3440-pinewalk-dr-n-unit-527-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/3440-pinewalk-dr-n-unit-527-margate-fl-33063>
 - [35 3-Bedroom Homes for Rent in Florin, CA (from $621)](us-rent-florin-ca-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/florin-ca/3-bedrooms>
 - [35 3-Bedroom Homes for Rent in ZIP 97601 (Klamath Falls area)](us-rent-klamath-falls-or-97601-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/klamath-falls-or/97601/3-bedrooms>
 - [35249 ZIP Code: Birmingham, AL Map, Rent and Income](us-zip-code-35249.md) — source: <https://www.aptologia.com/us/zip-code/35249>
+- [35987 ZIP Code: Steele, AL Map, Rent and Income](us-zip-code-35987.md) — source: <https://www.aptologia.com/us/zip-code/35987>
+- [35th St, Astoria, NY 11106: Homes & Values](us-home-ny-11106-35th-st.md) — source: <https://www.aptologia.com/us/home/ny/11106/35th-st>
+- [36 2-Bedroom Homes for Rent in ZIP 62040 (Granite City area)](us-rent-granite-city-il-62040-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/granite-city-il/62040/2-bedrooms>
 - [36 3-Bedroom Apartments for Rent in Marana, AZ (from $1,771)](us-rent-marana-az-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/marana-az/3-bedrooms>
 - [36585 ZIP Code: Wagarville, AL Map, Rent and Income](us-zip-code-36585.md) — source: <https://www.aptologia.com/us/zip-code/36585>
+- [368 Scott Rd, Franklin, NJ 07416: Value & Last Sale](us-home-368-scott-rd-franklin-nj-07416.md) — source: <https://www.aptologia.com/us/home/368-scott-rd-franklin-nj-07416>
 - [37 3-Bedroom Apartments for Rent in Perry, GA Under $2,000](us-rent-perry-ga-3-bedrooms-under-2000.md) — source: <https://www.aptologia.com/us/rent/perry-ga/3-bedrooms-under-2000>
 - [37 3-Bedroom Homes for Rent in ZIP 03842 (Hampton area)](us-rent-hampton-nh-03842-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/hampton-nh/03842/3-bedrooms>
 - [37 Apartments for Rent in ZIP 48108 (Ann Arbor area) with a Pool](us-rent-ann-arbor-mi-48108-with-pool.md) — source: <https://www.aptologia.com/us/rent/ann-arbor-mi/48108/with-pool>
+- [38 2-Bedroom Apartments for Rent in Canton, GA (from $1,249)](us-rent-canton-ga-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/canton-ga/2-bedrooms>
 - [38 3-Bedroom Houses for Rent in Sebring, FL (from $1,243)](us-rent-sebring-fl-3-bedroom-houses.md) — source: <https://www.aptologia.com/us/rent/sebring-fl/3-bedroom-houses>
 - [38 Apartments for Rent in ZIP 32223 (Jacksonville area) Under $3,000](us-rent-jacksonville-fl-32223-under-3000.md) — source: <https://www.aptologia.com/us/rent/jacksonville-fl/32223/under-3000>
+- [38 Apartments for Rent in ZIP 68901 (Hastings area) Under $1,200](us-rent-hastings-ne-68901-under-1200.md) — source: <https://www.aptologia.com/us/rent/hastings-ne/68901/under-1200>
+- [38 Apartments for Rent in ZIP 97402 (Eugene area) Under $1,000](us-rent-eugene-or-97402-under-1000.md) — source: <https://www.aptologia.com/us/rent/eugene-or/97402/under-1000>
+- [38 Cheap Apartments for Rent in ZIP 12203 (Albany area) Under $1,400](us-rent-albany-ny-12203-cheap.md) — source: <https://www.aptologia.com/us/rent/albany-ny/12203/cheap>
 - [38 Houses for Rent in Blue Springs, MO Under $1,800](us-rent-blue-springs-mo-houses-under-1800.md) — source: <https://www.aptologia.com/us/rent/blue-springs-mo/houses-under-1800>
+- [39 2-Bedroom Apartments for Rent in Noblesville, IN Under $1,800](us-rent-noblesville-in-2-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/noblesville-in/2-bedrooms-under-1800>
+- [39 Apartments for Rent in Imperial Beach, CA Under $1,800](us-rent-imperial-beach-ca-under-1800.md) — source: <https://www.aptologia.com/us/rent/imperial-beach-ca/under-1800>
+- [39 Apartments for Rent in Parkdale, Charlotte, NC Under $1,800](us-rent-charlotte-nc-parkdale-under-1800.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/parkdale/under-1800>
+- [39 Apartments for Rent in South Pasadena, CA Under $2,500](us-rent-south-pasadena-ca-under-2500.md) — source: <https://www.aptologia.com/us/rent/south-pasadena-ca/under-2500>
 - [39-89 48th St, Sunnyside, NY 11104](us-home-39-89-48th-st-sunnyside-ny-11104.md) — source: <https://www.aptologia.com/us/home/39-89-48th-st-sunnyside-ny-11104>
+- [39054 ZIP Code: Cary, MS Map, Rent and Income](us-zip-code-39054.md) — source: <https://www.aptologia.com/us/zip-code/39054>
+- [39421 ZIP Code: Bassfield, MS Map, Rent and Income](us-zip-code-39421.md) — source: <https://www.aptologia.com/us/zip-code/39421>
 - [4+-Bedroom Apartments for Rent in Snellville, GA Under $2,500](us-rent-snellville-ga-4-bedrooms-under-2500.md) — source: <https://www.aptologia.com/us/rent/snellville-ga/4-bedrooms-under-2500>
+- [40 2-Bedroom Apartments for Rent in Westminster, CO Under $1,500](us-rent-westminster-co-2-bedrooms-under-1500.md) — source: <https://www.aptologia.com/us/rent/westminster-co/2-bedrooms-under-1500>
+- [403 Apartments for Rent in ZIP 76109 (Fort Worth area)](us-rent-fort-worth-tx-76109.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/76109>
+- [41 4+ Bedroom Homes for Rent in Lauderhill, FL (from $2,171)](us-rent-lauderhill-fl-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lauderhill-fl/4-bedrooms>
+- [41 Cheap Apartments for Rent in ZIP 46220 (Indianapolis area) Under $1,100](us-rent-indianapolis-in-46220-cheap.md) — source: <https://www.aptologia.com/us/rent/indianapolis-in/46220/cheap>
 - [42 2-Bedroom Apartments for Rent in ZIP 79423 (Lubbock area)](us-rent-lubbock-tx-79423-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/lubbock-tx/79423/2-bedrooms>
 - [43 Cheap Apartments for Rent in ZIP 35215 (Birmingham area) Under $900](us-rent-birmingham-al-35215-cheap.md) — source: <https://www.aptologia.com/us/rent/birmingham-al/35215/cheap>
+- [4359 Lake Ashby Rd, New Smyrna Beach, FL 32168](us-home-4359-lake-ashby-rd-new-smyrna-beach-fl-32168.md) — source: <https://www.aptologia.com/us/home/4359-lake-ashby-rd-new-smyrna-beach-fl-32168>
+- [4360 NE 13th Ave, Oakland Park, FL 33334: Home Value & Facts](us-home-4360-ne-13th-ave-oakland-park-fl-33334.md) — source: <https://www.aptologia.com/us/home/4360-ne-13th-ave-oakland-park-fl-33334>
 - [44 Cheap Apartments for Rent in Haverhill, MA Under $1,800](us-rent-haverhill-ma-cheap.md) — source: <https://www.aptologia.com/us/rent/haverhill-ma/cheap>
+- [45 1-Bedroom Apartments for Rent in Copperas Cove, TX Under $800](us-rent-copperas-cove-tx-1-bedroom-under-800.md) — source: <https://www.aptologia.com/us/rent/copperas-cove-tx/1-bedroom-under-800>
+- [45 1-Bedroom Apartments for Rent in Watford City, ND (from $895)](us-rent-watford-city-nd-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/watford-city-nd/1-bedroom>
+- [45 3-Bedroom Homes for Rent in Rincon, GA (from $1,596)](us-rent-rincon-ga-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/rincon-ga/3-bedrooms>
+- [453 3-Bedroom Apartments for Rent in Naples, FL Under $4,000](us-rent-naples-fl-3-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/naples-fl/3-bedrooms-under-4000>
 - [46 Apartments for Rent in Waycross, GA Under $1,500](us-rent-waycross-ga-under-1500.md) — source: <https://www.aptologia.com/us/rent/waycross-ga/under-1500>
 - [46 Apartments for Rent in ZIP 20904 (Silver Spring area) Under $1,800](us-rent-silver-spring-md-20904-under-1800.md) — source: <https://www.aptologia.com/us/rent/silver-spring-md/20904/under-1800>
 - [46 Furnished Apartments for Rent in Honolulu, HI (from $1,550)](us-rent-honolulu-hi-furnished.md) — source: <https://www.aptologia.com/us/rent/honolulu-hi/furnished>
@@ -193,63 +396,116 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [47 Apartments for Rent in ZIP 23221 (Richmond area) Under $1,800](us-rent-richmond-va-23221-under-1800.md) — source: <https://www.aptologia.com/us/rent/richmond-va/23221/under-1800>
 - [47 Apartments for Rent in ZIP 60123 (Elgin area) Under $2,000](us-rent-elgin-il-60123-under-2000.md) — source: <https://www.aptologia.com/us/rent/elgin-il/60123/under-2000>
 - [48206 Homes for Rent, Detroit, MI: 134 from $750](us-rent-detroit-mi-48206.md) — source: <https://www.aptologia.com/us/rent/detroit-mi/48206>
+- [4821 Saxon Dr #204-A, New Smyrna Beach, FL 32169](us-home-4821-saxon-dr-unit-204-a-new-smyrna-beach-fl-32169.md) — source: <https://www.aptologia.com/us/home/4821-saxon-dr-unit-204-a-new-smyrna-beach-fl-32169>
+- [48505 ZIP Code: Flint, MI Map, Rent and Income](us-zip-code-48505.md) — source: <https://www.aptologia.com/us/zip-code/48505>
 - [4865 S Atlantic Ave #3070, New Smyrna Beach, FL 32169](us-home-4865-s-atlantic-ave-unit-3070-new-smyrna-beach-fl-32169.md) — source: <https://www.aptologia.com/us/home/4865-s-atlantic-ave-unit-3070-new-smyrna-beach-fl-32169>
+- [48728 ZIP Code: Curran, MI Map, Rent and Income](us-zip-code-48728.md) — source: <https://www.aptologia.com/us/zip-code/48728>
 - [49 3-Bedroom Apartments for Rent in Union City, GA Under $1,800](us-rent-union-city-ga-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/union-city-ga/3-bedrooms-under-1800>
+- [492 Apartments for Rent in ZIP 72701 (Fayetteville area) Under $3,000](us-rent-fayetteville-ar-72701-under-3000.md) — source: <https://www.aptologia.com/us/rent/fayetteville-ar/72701/under-3000>
+- [4931 NW 86th Ter, Lauderhill, FL 33351: Home Value & Facts](us-home-4931-nw-86th-ter-lauderhill-fl-33351.md) — source: <https://www.aptologia.com/us/home/4931-nw-86th-ter-lauderhill-fl-33351>
 - [49781 ZIP Code: Saint Ignace, MI Map, Rent and Income](us-zip-code-49781.md) — source: <https://www.aptologia.com/us/zip-code/49781>
+- [5 Richest ZIP Codes in Grant County, NM (2026)](us-richest-zip-codes-grant-county-nm.md) — source: <https://www.aptologia.com/us/richest-zip-codes/grant-county-nm>
 - [5 Richest ZIP Codes in Montrose County, CO (2026)](us-richest-zip-codes-montrose-county-co.md) — source: <https://www.aptologia.com/us/richest-zip-codes/montrose-county-co>
 - [51 Apartments for Rent in Grogan's Mill, Spring, TX Under $2,500](us-rent-spring-tx-grogans-mill-under-2500.md) — source: <https://www.aptologia.com/us/rent/spring-tx/grogans-mill/under-2500>
 - [51 Houses for Rent in Hawaiian Paradise Park, HI (from $1,313)](us-rent-hawaiian-paradise-park-hi-houses.md) — source: <https://www.aptologia.com/us/rent/hawaiian-paradise-park-hi/houses>
+- [516 4+ Bedroom Homes for Rent in Memphis, TN (from $1,094)](us-rent-memphis-tn-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/memphis-tn/4-bedrooms>
 - [52210 ZIP Code: Brandon, IA Map, Rent and Income](us-zip-code-52210.md) — source: <https://www.aptologia.com/us/zip-code/52210>
 - [528 Ward Rd, North Tonawanda, NY 14120: Home Value & Facts](us-home-528-ward-rd-north-tonawanda-ny-14120.md) — source: <https://www.aptologia.com/us/home/528-ward-rd-north-tonawanda-ny-14120>
+- [53 1-Bedroom Apartments for Rent in Saratoga Springs, NY Under $2,500](us-rent-saratoga-springs-ny-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/saratoga-springs-ny/1-bedroom-under-2500>
+- [53 Apartments for Rent in Snelling - Hamline, St. Paul, MN Under $4,000](us-rent-st-paul-mn-snelling-hamline-under-4000.md) — source: <https://www.aptologia.com/us/rent/st-paul-mn/snelling-hamline/under-4000>
 - [53 Apartments for Rent in ZIP 38117 (Memphis area) Under $1,800](us-rent-memphis-tn-38117-under-1800.md) — source: <https://www.aptologia.com/us/rent/memphis-tn/38117/under-1800>
 - [53 Houses for Rent in Conway, AR Under $2,500](us-rent-conway-ar-houses-under-2500.md) — source: <https://www.aptologia.com/us/rent/conway-ar/houses-under-2500>
 - [5346 Berrien Ave, Spring Hill, FL 34608: Home Value & Facts](us-home-5346-berrien-ave-spring-hill-fl-34608.md) — source: <https://www.aptologia.com/us/home/5346-berrien-ave-spring-hill-fl-34608>
+- [53516 ZIP Code: Blanchardville, WI Map, Rent and Income](us-zip-code-53516.md) — source: <https://www.aptologia.com/us/zip-code/53516>
+- [541 Apartments for Rent in ZIP 30318 (Atlanta area) Under $2,000](us-rent-atlanta-ga-30318-under-2000.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/30318/under-2000>
 - [548 3-Bedroom Homes for Rent in Arlington, TX (from $1,596)](us-rent-arlington-tx-3-bedrooms.md) — source: <https://www.aptologia.com/us/rent/arlington-tx/3-bedrooms>
 - [54952 ZIP Code: Menasha, WI Map, Rent and Income](us-zip-code-54952.md) — source: <https://www.aptologia.com/us/zip-code/54952>
+- [55 2-Bedroom Apartments for Rent in Pinecrest, FL Under $3,000](us-rent-pinecrest-fl-2-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/pinecrest-fl/2-bedrooms-under-3000>
+- [55 3-Bedroom Apartments for Rent in Gainesville, GA Under $1,800](us-rent-gainesville-ga-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/gainesville-ga/3-bedrooms-under-1800>
+- [55 Apartments for Rent in ZIP 84120 (West Valley City area) Under $1,800](us-rent-west-valley-city-ut-84120-under-1800.md) — source: <https://www.aptologia.com/us/rent/west-valley-city-ut/84120/under-1800>
 - [55121 Apartments for Rent, Eagan, MN: 46 from $1,137](us-rent-eagan-mn-55121.md) — source: <https://www.aptologia.com/us/rent/eagan-mn/55121>
 - [5515 Lakewood Cir N, Margate, FL 33063: 10 Condo Units](us-home-5515-lakewood-cir-n-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/5515-lakewood-cir-n-margate-fl-33063>
 - [56 2-Bedroom Apartments for Rent in ZIP 32526 (Bellview area)](us-rent-bellview-fl-32526-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/bellview-fl/32526/2-bedrooms>
+- [56 Apartments for Rent in South Burlington, VT Under $1,800](us-rent-south-burlington-vt-under-1800.md) — source: <https://www.aptologia.com/us/rent/south-burlington-vt/under-1800>
 - [56 Apartments for Rent in ZIP 70471 (Mandeville area)](us-rent-mandeville-la-70471.md) — source: <https://www.aptologia.com/us/rent/mandeville-la/70471>
+- [56150 ZIP Code: Lakefield, MN Map, Rent and Income](us-zip-code-56150.md) — source: <https://www.aptologia.com/us/zip-code/56150>
+- [56376 ZIP Code: Saint Martin, MN Map, Rent and Income](us-zip-code-56376.md) — source: <https://www.aptologia.com/us/zip-code/56376>
 - [57 Studio Apartments for Rent in Cambridge, MA Under $2,500](us-rent-cambridge-ma-studios-under-2500.md) — source: <https://www.aptologia.com/us/rent/cambridge-ma/studios-under-2500>
+- [58 1-Bedroom Apartments for Rent in Pittsburg, CA (from $1,212)](us-rent-pittsburg-ca-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/pittsburg-ca/1-bedroom>
 - [5800 Margate Blvd #411-4, Margate, FL 33063: Home Value & Facts](us-home-5800-margate-blvd-unit-411-4-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/5800-margate-blvd-unit-411-4-margate-fl-33063>
+- [58357 ZIP Code: Oberon, ND Map, Rent and Income](us-zip-code-58357.md) — source: <https://www.aptologia.com/us/zip-code/58357>
 - [58486 ZIP Code: Sykeston, ND Map, Rent and Income](us-zip-code-58486.md) — source: <https://www.aptologia.com/us/zip-code/58486>
+- [59 Luxury Apartments for Rent in ZIP 90057 (Los Angeles area)](us-rent-los-angeles-ca-90057-luxury.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90057/luxury>
+- [5911 Briarwood Ave, Sarasota, FL 34231: Home Value & Facts](us-home-5911-briarwood-ave-sarasota-fl-34231.md) — source: <https://www.aptologia.com/us/home/5911-briarwood-ave-sarasota-fl-34231>
 - [5920 SW 109th Ave, Miami-Dade, FL 33173: Home Value & Facts](us-home-5920-sw-109th-ave-miami-dade-fl-33173.md) — source: <https://www.aptologia.com/us/home/5920-sw-109th-ave-miami-dade-fl-33173>
 - [6 Income-Restricted Apartment Buildings in Arlington Heights, IL](us-rent-arlington-heights-il-income-restricted.md) — source: <https://www.aptologia.com/us/rent/arlington-heights-il/income-restricted>
 - [6 Richest ZIP Codes in Sevier County, TN (2026)](us-richest-zip-codes-sevier-county-tn.md) — source: <https://www.aptologia.com/us/richest-zip-codes/sevier-county-tn>
 - [60426 Apartments for Rent, Harvey, IL: 14 from $965](us-rent-harvey-il-60426.md) — source: <https://www.aptologia.com/us/rent/harvey-il/60426>
+- [61 Homes for Rent in ZIP 63385 (Wentzville area) (from $1,235)](us-rent-wentzville-mo-63385.md) — source: <https://www.aptologia.com/us/rent/wentzville-mo/63385>
 - [61 Houses for Rent in Eustis, FL (from $950)](us-rent-eustis-fl-houses.md) — source: <https://www.aptologia.com/us/rent/eustis-fl/houses>
 - [6117 97th St, Sebastian, FL 32958: Home Value & Facts](us-home-6117-97th-st-sebastian-fl-32958.md) — source: <https://www.aptologia.com/us/home/6117-97th-st-sebastian-fl-32958>
 - [6176 NW 20th Ct, Margate, FL 33063: Home Value & Facts](us-home-6176-nw-20th-ct-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/6176-nw-20th-ct-margate-fl-33063>
+- [61810 ZIP Code: Allerton, IL Map, Rent and Income](us-zip-code-61810.md) — source: <https://www.aptologia.com/us/zip-code/61810>
 - [62 1-Bedroom Apartments for Rent in ZIP 32303 (Tallahassee area)](us-rent-tallahassee-fl-32303-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/tallahassee-fl/32303/1-bedroom>
 - [62 Apartments for Rent in Fontana, CA Under $2,000](us-rent-fontana-ca-under-2000.md) — source: <https://www.aptologia.com/us/rent/fontana-ca/under-2000>
+- [62207 ZIP Code: East Saint Louis, IL Map, Rent and Income](us-zip-code-62207.md) — source: <https://www.aptologia.com/us/zip-code/62207>
+- [62239 ZIP Code: Dupo, IL Map, Rent and Income](us-zip-code-62239.md) — source: <https://www.aptologia.com/us/zip-code/62239>
 - [6298 NW 15th St, Margate, FL 33063: Home Value & Facts](us-home-6298-nw-15th-st-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/6298-nw-15th-st-margate-fl-33063>
 - [63 2-Bedroom Apartments for Rent in ZIP 95628 (Fair Oaks area)](us-rent-fair-oaks-ca-95628-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/fair-oaks-ca/95628/2-bedrooms>
 - [63566 ZIP Code: Winigan, MO Map, Rent and Income](us-zip-code-63566.md) — source: <https://www.aptologia.com/us/zip-code/63566>
+- [64 Houses for Rent in Klamath Falls, OR Under $2,000](us-rent-klamath-falls-or-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/klamath-falls-or/houses-under-2000>
+- [64116 Apartments for Rent, Kansas City, MO: 100 from $998](us-rent-kansas-city-mo-64116.md) — source: <https://www.aptologia.com/us/rent/kansas-city-mo/64116>
 - [65 Glenview Dr, Southampton, NY 11968](us-home-65-glenview-dr-southampton-ny-11968.md) — source: <https://www.aptologia.com/us/home/65-glenview-dr-southampton-ny-11968>
+- [65 Knollwood Estates Dr, Ormond Beach, FL 32174](us-home-65-knollwood-estates-dr-ormond-beach-fl-32174.md) — source: <https://www.aptologia.com/us/home/65-knollwood-estates-dr-ormond-beach-fl-32174>
+- [65347 ZIP Code: Nelson, MO Map, Rent and Income](us-zip-code-65347.md) — source: <https://www.aptologia.com/us/zip-code/65347>
+- [66 1-Bedroom Apartments for Rent in ZIP 77072 (Houston area)](us-rent-houston-tx-77072-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/houston-tx/77072/1-bedroom>
 - [66 Apartments for Rent in ZIP 68144 (Omaha area) Under $1,500](us-rent-omaha-ne-68144-under-1500.md) — source: <https://www.aptologia.com/us/rent/omaha-ne/68144/under-1500>
+- [67 Apartments for Rent in Bemiss, GA Under $1,800](us-rent-bemiss-ga-under-1800.md) — source: <https://www.aptologia.com/us/rent/bemiss-ga/under-1800>
+- [67 Apartments for Rent in Interbay, Seattle, WA Under $3,000](us-rent-seattle-wa-interbay-under-3000.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/interbay/under-3000>
 - [67 Apartments for Rent in ZIP 32810 (Lockhart area) Under $1,500](us-rent-lockhart-fl-32810-under-1500.md) — source: <https://www.aptologia.com/us/rent/lockhart-fl/32810/under-1500>
 - [67 East Figurea Ave, Staten Island, NY 10308](us-home-67-east-figurea-ave-staten-island-ny-10308.md) — source: <https://www.aptologia.com/us/home/67-east-figurea-ave-staten-island-ny-10308>
+- [67 Homes for Rent in ZIP 33625 (Tampa area) (from $1,367)](us-rent-tampa-fl-33625.md) — source: <https://www.aptologia.com/us/rent/tampa-fl/33625>
+- [67 Luxury Apartments for Rent in ZIP 90007 (Los Angeles area)](us-rent-los-angeles-ca-90007-luxury.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/90007/luxury>
 - [68 Houses for Rent in ZIP 78572 (Mission area) (from $840)](us-rent-mission-tx-78572-houses.md) — source: <https://www.aptologia.com/us/rent/mission-tx/78572/houses>
+- [6808 19th Ave, Brooklyn, NY 11204](us-home-6808-19th-ave-brooklyn-ny-11204.md) — source: <https://www.aptologia.com/us/home/6808-19th-ave-brooklyn-ny-11204>
+- [68447 ZIP Code: Table Rock, NE Map, Rent and Income](us-zip-code-68447.md) — source: <https://www.aptologia.com/us/zip-code/68447>
 - [69 2-Bedroom Apartments for Rent in ZIP 32401 (Panama City area)](us-rent-panama-city-fl-32401-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/panama-city-fl/32401/2-bedrooms>
 - [69 Apartments for Rent in Daly City, CA Under $3,000](us-rent-daly-city-ca-under-3000.md) — source: <https://www.aptologia.com/us/rent/daly-city-ca/under-3000>
+- [69 Apartments for Rent in ZIP 82001 (Cheyenne area) Under $1,500](us-rent-cheyenne-wy-82001-under-1500.md) — source: <https://www.aptologia.com/us/rent/cheyenne-wy/82001/under-1500>
+- [6908 Spencer Cir, Tampa, FL 33610: Home Value & Facts](us-home-6908-spencer-cir-tampa-fl-33610.md) — source: <https://www.aptologia.com/us/home/6908-spencer-cir-tampa-fl-33610>
+- [70 1-Bedroom Apartments for Rent in Rapid City, SD Under $1,000](us-rent-rapid-city-sd-1-bedroom-under-1000.md) — source: <https://www.aptologia.com/us/rent/rapid-city-sd/1-bedroom-under-1000>
 - [7049 Victoria Rd, Lakeland, FL 33809: Home Value & Facts](us-home-7049-victoria-rd-lakeland-fl-33809.md) — source: <https://www.aptologia.com/us/home/7049-victoria-rd-lakeland-fl-33809>
+- [70810 ZIP Code: Baton Rouge, LA Map, Rent and Income](us-zip-code-70810.md) — source: <https://www.aptologia.com/us/zip-code/70810>
 - [7107 St Andrews Rd, Lake Worth, FL 33467: Home Value & Facts](us-home-7107-st-andrews-rd-lake-worth-fl-33467.md) — source: <https://www.aptologia.com/us/home/7107-st-andrews-rd-lake-worth-fl-33467>
 - [71659 ZIP Code: Moscow, AR Map, Rent and Income](us-zip-code-71659.md) — source: <https://www.aptologia.com/us/zip-code/71659>
 - [72522 ZIP Code: Charlotte, AR Map, Rent and Income](us-zip-code-72522.md) — source: <https://www.aptologia.com/us/zip-code/72522>
+- [73 1-Bedroom Apartments for Rent in Northgate, Seattle, WA](us-rent-seattle-wa-northgate-1-bedroom.md) — source: <https://www.aptologia.com/us/rent/seattle-wa/northgate/1-bedroom>
+- [73 Apartments for Rent in Cabbagetown, Atlanta, GA (from $1,453)](us-rent-atlanta-ga-cabbagetown.md) — source: <https://www.aptologia.com/us/rent/atlanta-ga/cabbagetown>
 - [74 Apartments for Rent in ZIP 28804 (Woodfin area) Under $2,500](us-rent-woodfin-nc-28804-under-2500.md) — source: <https://www.aptologia.com/us/rent/woodfin-nc/28804/under-2500>
+- [74 Apartments for Rent in ZIP 30157 (Dallas area) Under $1,800](us-rent-dallas-ga-30157-under-1800.md) — source: <https://www.aptologia.com/us/rent/dallas-ga/30157/under-1800>
 - [74452 ZIP Code: Peggs, OK Map, Rent and Income](us-zip-code-74452.md) — source: <https://www.aptologia.com/us/zip-code/74452>
 - [75 1-Bedroom Apartments for Rent in Avondale, AZ Under $2,000](us-rent-avondale-az-1-bedroom-under-2000.md) — source: <https://www.aptologia.com/us/rent/avondale-az/1-bedroom-under-2000>
+- [75 Apartments for Rent in Pottstown, PA Under $1,500](us-rent-pottstown-pa-under-1500.md) — source: <https://www.aptologia.com/us/rent/pottstown-pa/under-1500>
 - [75098 ZIP Code: Wylie, TX Map, Rent and Income](us-zip-code-75098.md) — source: <https://www.aptologia.com/us/zip-code/75098>
 - [75153 ZIP Code: Powell, TX Map, Rent and Income](us-zip-code-75153.md) — source: <https://www.aptologia.com/us/zip-code/75153>
+- [75785 ZIP Code: Rusk, TX Map, Rent and Income](us-zip-code-75785.md) — source: <https://www.aptologia.com/us/zip-code/75785>
+- [76 3-Bedroom Apartments for Rent in Texas City, TX Under $1,800](us-rent-texas-city-tx-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/texas-city-tx/3-bedrooms-under-1800>
 - [76 4+ Bedroom Homes for Rent in Cinco Ranch, Katy, TX](us-rent-katy-tx-cinco-ranch-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/katy-tx/cinco-ranch/4-bedrooms>
+- [76 Houses for Rent in Garfield Heights, OH Under $2,000](us-rent-garfield-heights-oh-houses-under-2000.md) — source: <https://www.aptologia.com/us/rent/garfield-heights-oh/houses-under-2000>
 - [77 2-Bedroom Apartments for Rent in Pinecrest, FL Under $4,000](us-rent-pinecrest-fl-2-bedrooms-under-4000.md) — source: <https://www.aptologia.com/us/rent/pinecrest-fl/2-bedrooms-under-4000>
 - [77 3-Bedroom Apartments for Rent in Durham, CA Under $3,000](us-rent-durham-ca-3-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/durham-ca/3-bedrooms-under-3000>
 - [77301 Homes for Rent, Conroe, TX: 333 from $913](us-rent-conroe-tx-77301.md) — source: <https://www.aptologia.com/us/rent/conroe-tx/77301>
 - [775 Apartments for Rent in Charlottesville, VA Under $3,000](us-rent-charlottesville-va-under-3000.md) — source: <https://www.aptologia.com/us/rent/charlottesville-va/under-3000>
+- [777 S Federal Hwy #104-F, Pompano Beach, FL 33062](us-home-777-s-federal-hwy-unit-104-f-pompano-beach-fl-33062.md) — source: <https://www.aptologia.com/us/home/777-s-federal-hwy-unit-104-f-pompano-beach-fl-33062>
+- [78 3-Bedroom Apartments for Rent in Dallas, GA Under $1,800](us-rent-dallas-ga-3-bedrooms-under-1800.md) — source: <https://www.aptologia.com/us/rent/dallas-ga/3-bedrooms-under-1800>
+- [78 Houses for Rent in Sacramento, CA Under $1,500](us-rent-sacramento-ca-houses-under-1500.md) — source: <https://www.aptologia.com/us/rent/sacramento-ca/houses-under-1500>
+- [7856 NW 1st Ct, Margate, FL 33063: Home Value & Facts](us-home-7856-nw-1st-ct-margate-fl-33063.md) — source: <https://www.aptologia.com/us/home/7856-nw-1st-ct-margate-fl-33063>
 - [79 Houses for Rent in Chesapeake, VA Under $3,000](us-rent-chesapeake-va-houses-under-3000.md) — source: <https://www.aptologia.com/us/rent/chesapeake-va/houses-under-3000>
+- [79 Leonard Rd, Rochester, NY 14616: Home Value & Facts](us-home-79-leonard-rd-rochester-ny-14616.md) — source: <https://www.aptologia.com/us/home/79-leonard-rd-rochester-ny-14616>
 - [79383 ZIP Code: New Home, TX Map, Rent and Income](us-zip-code-79383.md) — source: <https://www.aptologia.com/us/zip-code/79383>
 - [80 Apartments for Rent in Adams-Normandie, Los Angeles, CA Under $3,000](us-rent-los-angeles-ca-adams-normandie-under-3000.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/adams-normandie/under-3000>
 - [80 Apartments for Rent in ZIP 11221 (Brooklyn area) Under $2,500](us-rent-brooklyn-ny-11221-under-2500.md) — source: <https://www.aptologia.com/us/rent/brooklyn-ny/11221/under-2500>
+- [80902 ZIP Code: Colorado Springs, CO Map, Rent and Income](us-zip-code-80902.md) — source: <https://www.aptologia.com/us/zip-code/80902>
 - [81 2-Bedroom Apartments for Rent in ZIP 92069 (San Marcos area)](us-rent-san-marcos-ca-92069-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/san-marcos-ca/92069/2-bedrooms>
 - [81 Apartments for Rent in ZIP 23228 (Laurel area) Under $2,000](us-rent-laurel-va-23228-under-2000.md) — source: <https://www.aptologia.com/us/rent/laurel-va/23228/under-2000>
 - [82609 ZIP Code: Casper, WY Map, Rent and Income](us-zip-code-82609.md) — source: <https://www.aptologia.com/us/zip-code/82609>
@@ -259,108 +515,228 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [856 East 49th St, Brooklyn, NY 11203](us-home-856-east-49th-st-brooklyn-ny-11203.md) — source: <https://www.aptologia.com/us/home/856-east-49th-st-brooklyn-ny-11203>
 - [85942 ZIP Code: Woodruff, AZ Map, Rent and Income](us-zip-code-85942.md) — source: <https://www.aptologia.com/us/zip-code/85942>
 - [86 Apartments for Rent in ZIP 93101 (Santa Barbara area) Under $3,000](us-rent-santa-barbara-ca-93101-under-3000.md) — source: <https://www.aptologia.com/us/rent/santa-barbara-ca/93101/under-3000>
+- [87111 ZIP Code: Albuquerque, NM Map, Rent and Income](us-zip-code-87111.md) — source: <https://www.aptologia.com/us/zip-code/87111>
+- [87733 ZIP Code: Mosquero, NM Map, Rent and Income](us-zip-code-87733.md) — source: <https://www.aptologia.com/us/zip-code/87733>
+- [88350 ZIP Code: Timberon, NM Map, Rent and Income](us-zip-code-88350.md) — source: <https://www.aptologia.com/us/zip-code/88350>
+- [90 Lewis Ave, Atlantic Beach, NY 11509: Home Value & Facts](us-home-90-lewis-ave-atlantic-beach-ny-11509.md) — source: <https://www.aptologia.com/us/home/90-lewis-ave-atlantic-beach-ny-11509>
+- [90036 ZIP Code: Los Angeles, CA Map, Rent and Income](us-zip-code-90036.md) — source: <https://www.aptologia.com/us/zip-code/90036>
 - [90262 ZIP Code: Lynwood, CA Map, Rent and Income](us-zip-code-90262.md) — source: <https://www.aptologia.com/us/zip-code/90262>
+- [91 2-Bedroom Apartments for Rent in ZIP 97504 (Medford area)](us-rent-medford-or-97504-2-bedrooms.md) — source: <https://www.aptologia.com/us/rent/medford-or/97504/2-bedrooms>
+- [91 Houses for Rent in Largo, FL Under $4,000](us-rent-largo-fl-houses-under-4000.md) — source: <https://www.aptologia.com/us/rent/largo-fl/houses-under-4000>
+- [9110 SE Riverfront Ter #I, Jupiter, FL 33469](us-home-9110-se-riverfront-ter-unit-i-jupiter-fl-33469.md) — source: <https://www.aptologia.com/us/home/9110-se-riverfront-ter-unit-i-jupiter-fl-33469>
+- [9141 Fontainebleau Blvd #7, Doral, FL 33172: Home Value & Facts](us-home-9141-fontainebleau-blvd-unit-7-doral-fl-33172.md) — source: <https://www.aptologia.com/us/home/9141-fontainebleau-blvd-unit-7-doral-fl-33172>
 - [92 Luxury Apartments for Rent in Boulder, CO (from $4,595)](us-rent-boulder-co-luxury.md) — source: <https://www.aptologia.com/us/rent/boulder-co/luxury>
+- [92655 ZIP Code: Midway City, CA Map, Rent and Income](us-zip-code-92655.md) — source: <https://www.aptologia.com/us/zip-code/92655>
+- [92672 ZIP Code: San Clemente, CA Map, Rent and Income](us-zip-code-92672.md) — source: <https://www.aptologia.com/us/zip-code/92672>
+- [93 Oak Ridge Ln, Albertson, NY 11507: Home Value & Facts](us-home-93-oak-ridge-ln-albertson-ny-11507.md) — source: <https://www.aptologia.com/us/home/93-oak-ridge-ln-albertson-ny-11507>
+- [93543 Homes for Rent, Sun Village, CA: 16 from $1,600](us-rent-sun-village-ca-93543.md) — source: <https://www.aptologia.com/us/rent/sun-village-ca/93543>
 - [9473 SW 51st St, Cooper City, FL 33328: Home Value & Facts](us-home-9473-sw-51st-st-cooper-city-fl-33328.md) — source: <https://www.aptologia.com/us/home/9473-sw-51st-st-cooper-city-fl-33328>
+- [95 2-Bedroom Apartments for Rent in Wauwatosa, WI Under $3,000](us-rent-wauwatosa-wi-2-bedrooms-under-3000.md) — source: <https://www.aptologia.com/us/rent/wauwatosa-wi/2-bedrooms-under-3000>
 - [95003 ZIP Code: Aptos, CA Map, Rent and Income](us-zip-code-95003.md) — source: <https://www.aptologia.com/us/zip-code/95003>
 - [95053 ZIP Code: Santa Clara, CA Map, Rent and Income](us-zip-code-95053.md) — source: <https://www.aptologia.com/us/zip-code/95053>
+- [952 Bartlett Ln, Rockledge, FL 32955: Home Value & Facts](us-home-952-bartlett-ln-rockledge-fl-32955.md) — source: <https://www.aptologia.com/us/home/952-bartlett-ln-rockledge-fl-32955>
 - [96 4+ Bedroom Homes for Rent in ZIP 76537 (Jarrell area)](us-rent-jarrell-tx-76537-4-bedrooms.md) — source: <https://www.aptologia.com/us/rent/jarrell-tx/76537/4-bedrooms>
 - [96 Apartments for Rent in Plainfield, IL Under $4,000](us-rent-plainfield-il-under-4000.md) — source: <https://www.aptologia.com/us/rent/plainfield-il/under-4000>
 - [969 1-Bedroom Apartments for Rent in Colorado Springs, CO Under $2,500](us-rent-colorado-springs-co-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/colorado-springs-co/1-bedroom-under-2500>
+- [97604 ZIP Code: Crater Lake, OR Map, Rent and Income](us-zip-code-97604.md) — source: <https://www.aptologia.com/us/zip-code/97604>
 - [99 1-Bedroom Apartments for Rent in Torrance, CA Under $2,500](us-rent-torrance-ca-1-bedroom-under-2500.md) — source: <https://www.aptologia.com/us/rent/torrance-ca/1-bedroom-under-2500>
 - [99 Apartments for Rent in ZIP 97204 (Portland area) Under $1,800](us-rent-portland-or-97204-under-1800.md) — source: <https://www.aptologia.com/us/rent/portland-or/97204/under-1800>
 - [Adamstown, MD Property Search & Records (Free)](us-home-md-adamstown-property-search.md) — source: <https://www.aptologia.com/us/home/md/adamstown/property-search>
 - [Addison, IL Population 2025: 35,758](us-population-addison-il.md) — source: <https://www.aptologia.com/us/population/addison-il>
+- [Alamo Apartments for Rent: 47 Available](us-rent-alamo-tx.md) — source: <https://www.aptologia.com/us/rent/alamo-tx>
 - [Allaso High Desert Apartments - Sandia Heights, NM](us-building-allaso-high-desert-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/building/allaso-high-desert-sandia-heights-nm>
 - [Anderson County, KS ZIP Codes: Map and List of All 6](us-zip-codes-anderson-county-ks.md) — source: <https://www.aptologia.com/us/zip-codes/anderson-county-ks>
+- [Anna, OH ZIP Code: 45302 (Map)](us-zip-codes-anna-oh.md) — source: <https://www.aptologia.com/us/zip-codes/anna-oh>
 - [Antrim County, MI Housing Market & Home Prices (2026)](us-home-mi-antrim-county-housing-market.md) — source: <https://www.aptologia.com/us/home/mi/antrim-county/housing-market>
 - [Apartments for Rent Near Adventhealth Fish Memorial: 94](us-rent-near-adventhealth-fish-memorial-fl.md) — source: <https://www.aptologia.com/us/rent/near/adventhealth-fish-memorial-fl>
 - [Apartments for Rent Near Amtrak Station: 34](us-rent-near-amtrak-station-wi.md) — source: <https://www.aptologia.com/us/rent/near/amtrak-station-wi>
+- [Apartments for Rent Near Angora Station: 28](us-rent-near-angora-station-pa.md) — source: <https://www.aptologia.com/us/rent/near/angora-station-pa>
 - [Apartments for Rent Near Central Pointe Station: 64](us-rent-near-central-pointe-station-ut.md) — source: <https://www.aptologia.com/us/rent/near/central-pointe-station-ut>
 - [Apartments for Rent Near East Broadway Station: 85](us-rent-near-east-broadway-station-ny.md) — source: <https://www.aptologia.com/us/rent/near/east-broadway-station-ny>
 - [Apartments for Rent Near Geisinger Medical Center: 86](us-rent-near-geisinger-medical-center-pa.md) — source: <https://www.aptologia.com/us/rent/near/geisinger-medical-center-pa>
+- [Apartments for Rent Near Laureate Psychiatric Clinic and Hospital: 114](us-rent-near-laureate-psychiatric-clinic-and-hospital-ok.md) — source: <https://www.aptologia.com/us/rent/near/laureate-psychiatric-clinic-and-hospital-ok>
 - [Apartments for Rent Near Lead Station: 256](us-rent-near-lead-station-dc.md) — source: <https://www.aptologia.com/us/rent/near/lead-station-dc>
+- [Apartments for Rent Near Novant Health Matthews Medical Center: 132](us-rent-near-novant-health-matthews-medical-center-nc.md) — source: <https://www.aptologia.com/us/rent/near/novant-health-matthews-medical-center-nc>
+- [Apartments for Rent Near Regional Hospital of Scranton: 305](us-rent-near-regional-hospital-of-scranton-pa.md) — source: <https://www.aptologia.com/us/rent/near/regional-hospital-of-scranton-pa>
+- [Apartments for Rent Near Robbins Station: 9](us-rent-near-robbins-station-il.md) — source: <https://www.aptologia.com/us/rent/near/robbins-station-il>
 - [Apartments for Rent Near SE Holgate Blvd MAX Station: 64](us-rent-near-se-holgate-blvd-max-station-or.md) — source: <https://www.aptologia.com/us/rent/near/se-holgate-blvd-max-station-or>
+- [Apartments for Rent Near Saint Joseph Hospital: 177](us-rent-near-saint-joseph-hospital-ky.md) — source: <https://www.aptologia.com/us/rent/near/saint-joseph-hospital-ky>
+- [Apartments for Rent Near Saint Joseph Medical Center: 39](us-rent-near-saint-joseph-medical-center-il.md) — source: <https://www.aptologia.com/us/rent/near/saint-joseph-medical-center-il>
+- [Apartments for Rent Near Southern Nevada Adult Mental Health Services: 290](us-rent-near-southern-nevada-adult-mental-health-services-nv.md) — source: <https://www.aptologia.com/us/rent/near/southern-nevada-adult-mental-health-services-nv>
 - [Apartments for Rent Near Walnut Street Station: 36](us-rent-near-walnut-street-station-nj.md) — source: <https://www.aptologia.com/us/rent/near/walnut-street-station-nj>
 - [Apartments for Rent in Alafaya, FL: 469 from $1,315](us-rent-alafaya-fl.md) — source: <https://www.aptologia.com/us/rent/alafaya-fl>
+- [Apartments for Rent in Biddleville, Charlotte, NC Under $2,000](us-rent-charlotte-nc-biddleville-under-2000.md) — source: <https://www.aptologia.com/us/rent/charlotte-nc/biddleville/under-2000>
+- [Apartments for Rent in Bluefield, VA: 6 from $775](us-rent-bluefield-va.md) — source: <https://www.aptologia.com/us/rent/bluefield-va>
 - [Apartments for Rent in Covenant Blu Grand Center, St. Louis, MO Under $2,000](us-rent-st-louis-mo-covenant-blu-grand-center-under-2000.md) — source: <https://www.aptologia.com/us/rent/st-louis-mo/covenant-blu-grand-center/under-2000>
+- [Apartments for Rent in Featherstone, Woodbridge, VA Under $2,000](us-rent-woodbridge-va-featherstone-under-2000.md) — source: <https://www.aptologia.com/us/rent/woodbridge-va/featherstone/under-2000>
 - [Apartments for Rent in Ferndale, MI: 80 from $943](us-rent-ferndale-mi.md) — source: <https://www.aptologia.com/us/rent/ferndale-mi>
+- [Apartments for Rent in Harbor City, Los Angeles, CA Under $1,800](us-rent-los-angeles-ca-harbor-city-under-1800.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/harbor-city/under-1800>
+- [Apartments for Rent in New York, NY by Neighborhood: 28 Areas](us-rent-new-york-ny-neighborhoods.md) — source: <https://www.aptologia.com/us/rent/new-york-ny/neighborhoods>
+- [Apartments for Rent in Peach District, Columbus, OH Under $1,000](us-rent-columbus-oh-peach-district-under-1000.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/peach-district/under-1000>
+- [Apartments for Rent in Piqua-Caldwell Historic District, Piqua, OH…](us-rent-piqua-oh-piqua-caldwell-historic-district-under-1200.md) — source: <https://www.aptologia.com/us/rent/piqua-oh/piqua-caldwell-historic-district/under-1200>
+- [Apartments for Rent in Plainview, TX: 26 from $604](us-rent-plainview-tx.md) — source: <https://www.aptologia.com/us/rent/plainview-tx>
 - [Apartments for Rent in San Marco, Jacksonville, FL Under $1,800](us-rent-jacksonville-fl-san-marco-under-1800.md) — source: <https://www.aptologia.com/us/rent/jacksonville-fl/san-marco/under-1800>
 - [Apartments for Rent in South Wedge, Rochester, NY Under $2,500](us-rent-rochester-ny-south-wedge-under-2500.md) — source: <https://www.aptologia.com/us/rent/rochester-ny/south-wedge/under-2500>
 - [Apartments for Rent in Triangle, St. Louis Park, MN Under $1,500](us-rent-st-louis-park-mn-triangle-under-1500.md) — source: <https://www.aptologia.com/us/rent/st-louis-park-mn/triangle/under-1500>
+- [Apartments for Rent in ZIP 15217 (Pittsburgh area) Under $1,000](us-rent-pittsburgh-pa-15217-under-1000.md) — source: <https://www.aptologia.com/us/rent/pittsburgh-pa/15217/under-1000>
+- [Apartments for Rent in ZIP 15221 (Wilkinsburg area) Under $1,200](us-rent-wilkinsburg-pa-15221-under-1200.md) — source: <https://www.aptologia.com/us/rent/wilkinsburg-pa/15221/under-1200>
 - [Apartments for Rent in ZIP 19801 (Wilmington area) Under $2,000](us-rent-wilmington-de-19801-under-2000.md) — source: <https://www.aptologia.com/us/rent/wilmington-de/19801/under-2000>
+- [Apartments for Rent in ZIP 22191 (Woodbridge area) Under $1,200](us-rent-woodbridge-va-22191-under-1200.md) — source: <https://www.aptologia.com/us/rent/woodbridge-va/22191/under-1200>
+- [Apartments for Rent in ZIP 25313 (Cross Lanes area) Under $1,200](us-rent-cross-lanes-wv-25313-under-1200.md) — source: <https://www.aptologia.com/us/rent/cross-lanes-wv/25313/under-1200>
 - [Apartments for Rent in ZIP 27401 (Greensboro area) Under $1,500](us-rent-greensboro-nc-27401-under-1500.md) — source: <https://www.aptologia.com/us/rent/greensboro-nc/27401/under-1500>
+- [Apartments for Rent in ZIP 33036 (Islamorada, Village of Islands…](us-rent-islamorada-village-of-islands-fl-33036-under-3000.md) — source: <https://www.aptologia.com/us/rent/islamorada-village-of-islands-fl/33036/under-3000>
 - [Apartments for Rent in ZIP 33325 (Plantation area) Under $3,000](us-rent-plantation-fl-33325-under-3000.md) — source: <https://www.aptologia.com/us/rent/plantation-fl/33325/under-3000>
 - [Apartments for Rent in ZIP 55350 (Hutchinson area) Under $1,000](us-rent-hutchinson-mn-55350-under-1000.md) — source: <https://www.aptologia.com/us/rent/hutchinson-mn/55350/under-1000>
+- [Apartments for Rent in ZIP 60181 (Villa Park area) Under $2,000](us-rent-villa-park-il-60181-under-2000.md) — source: <https://www.aptologia.com/us/rent/villa-park-il/60181/under-2000>
 - [Apartments for Rent in ZIP 63114 (St. Louis area) Under $1,000](us-rent-st-louis-mo-63114-under-1000.md) — source: <https://www.aptologia.com/us/rent/st-louis-mo/63114/under-1000>
 - [Apartments for Rent in ZIP 76106 (Fort Worth area) Under $1,500](us-rent-fort-worth-tx-76106-under-1500.md) — source: <https://www.aptologia.com/us/rent/fort-worth-tx/76106/under-1500>
+- [Apartments for Rent in ZIP 80031 (Westminster area) Under $1,800](us-rent-westminster-co-80031-under-1800.md) — source: <https://www.aptologia.com/us/rent/westminster-co/80031/under-1800>
+- [Apartments for Rent in ZIP 91607 (Los Angeles area) Under $2,000](us-rent-los-angeles-ca-91607-under-2000.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/91607/under-2000>
 - [Apartments for Rent in ZIP 93422 (Atascadero area) Under $2,500](us-rent-atascadero-ca-93422-under-2500.md) — source: <https://www.aptologia.com/us/rent/atascadero-ca/93422/under-2500>
+- [Apex, NC Median Household Income: $144,135](us-median-income-apex-nc.md) — source: <https://www.aptologia.com/us/median-income/apex-nc>
 - [Appleton City, MO Population 2025: 1,096](us-population-appleton-city-mo.md) — source: <https://www.aptologia.com/us/population/appleton-city-mo>
 - [Ashdown, AR Rent Calculator: How Much Can I Afford?](us-rent-calculator-ashdown-ar.md) — source: <https://www.aptologia.com/us/rent-calculator/ashdown-ar>
+- [Astatula, FL ZIP Code: 34705 (Map)](us-zip-codes-astatula-fl.md) — source: <https://www.aptologia.com/us/zip-codes/astatula-fl>
+- [Atherton, CA Housing Market & Home Prices (2026)](us-home-ca-atherton-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/atherton/housing-market>
 - [Average Rent in Bellevue, PA: $999/mo (Dec 2026)](us-rent-bellevue-pa-average-rent.md) — source: <https://www.aptologia.com/us/rent/bellevue-pa/average-rent>
 - [Average Rent in Brooklyn, OH: $975/mo (Dec 2026)](us-rent-brooklyn-oh-average-rent.md) — source: <https://www.aptologia.com/us/rent/brooklyn-oh/average-rent>
+- [Average Rent in Gibson Springs (Henderson, NV): $1,701/mo (Dec 2026)](us-rent-henderson-nv-gibson-springs-average-rent.md) — source: <https://www.aptologia.com/us/rent/henderson-nv/gibson-springs/average-rent>
 - [Average Rent in Golden Triangle (Los Angeles, CA): $3,880/mo (Dec 2026)](us-rent-los-angeles-ca-golden-triangle-average-rent.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/golden-triangle/average-rent>
 - [Average Rent in Ludowici, GA: $1,900/mo (Dec 2026)](us-rent-ludowici-ga-average-rent.md) — source: <https://www.aptologia.com/us/rent/ludowici-ga/average-rent>
 - [Average Rent in Riverdale, UT: $1,299/mo (Dec 2026)](us-rent-riverdale-ut-average-rent.md) — source: <https://www.aptologia.com/us/rent/riverdale-ut/average-rent>
+- [Average Rent in Socastee, SC: $1,815/mo (Dec 2026)](us-rent-socastee-sc-average-rent.md) — source: <https://www.aptologia.com/us/rent/socastee-sc/average-rent>
 - [Average Rent in Toledo, OH: $985/mo (Dec 2026)](us-rent-toledo-oh-average-rent.md) — source: <https://www.aptologia.com/us/rent/toledo-oh/average-rent>
+- [Average Rent in Washington Avenue Corridor (Houston, TX): $1,964/mo (Dec 2026)](us-rent-houston-tx-washington-avenue-corridor-average-rent.md) — source: <https://www.aptologia.com/us/rent/houston-tx/washington-avenue-corridor/average-rent>
 - [Average Rent in ZIP 02215 (Boston, MA): $3,450/mo (Dec 2026)](us-rent-boston-ma-02215-average-rent.md) — source: <https://www.aptologia.com/us/rent/boston-ma/02215/average-rent>
 - [Average Rent in ZIP 02860 (Pawtucket, RI): $1,785/mo (Dec 2026)](us-rent-pawtucket-ri-02860-average-rent.md) — source: <https://www.aptologia.com/us/rent/pawtucket-ri/02860/average-rent>
+- [Average Rent in ZIP 11419 (Queens, NY): $3,000/mo (Dec 2026)](us-rent-queens-ny-11419-average-rent.md) — source: <https://www.aptologia.com/us/rent/queens-ny/11419/average-rent>
+- [Average Rent in ZIP 12572 (Rhinebeck, NY): $3,100/mo (Dec 2026)](us-rent-rhinebeck-ny-12572-average-rent.md) — source: <https://www.aptologia.com/us/rent/rhinebeck-ny/12572/average-rent>
+- [Average Rent in ZIP 23430 (Rushmere, VA): $1,810/mo (Dec 2026)](us-rent-rushmere-va-23430-average-rent.md) — source: <https://www.aptologia.com/us/rent/rushmere-va/23430/average-rent>
+- [Average Rent in ZIP 30161 (Rome, GA): $1,400/mo (Dec 2026)](us-rent-rome-ga-30161-average-rent.md) — source: <https://www.aptologia.com/us/rent/rome-ga/30161/average-rent>
+- [Average Rent in ZIP 30204 (Barnesville, GA): $1,100/mo (Dec 2026)](us-rent-barnesville-ga-30204-average-rent.md) — source: <https://www.aptologia.com/us/rent/barnesville-ga/30204/average-rent>
+- [Average Rent in ZIP 43206 (Columbus, OH): $1,400/mo (Dec 2026)](us-rent-columbus-oh-43206-average-rent.md) — source: <https://www.aptologia.com/us/rent/columbus-oh/43206/average-rent>
+- [Average Rent in ZIP 55347 (Eden Prairie, MN): $2,038/mo (Dec 2026)](us-rent-eden-prairie-mn-55347-average-rent.md) — source: <https://www.aptologia.com/us/rent/eden-prairie-mn/55347/average-rent>
+- [Average Rent in ZIP 72114 (North Little Rock, AR): $1,180/mo (Dec 2026)](us-rent-north-little-rock-ar-72114-average-rent.md) — source: <https://www.aptologia.com/us/rent/north-little-rock-ar/72114/average-rent>
+- [Average Rent in ZIP 78727 (Austin, TX): $1,550/mo (Dec 2026)](us-rent-austin-tx-78727-average-rent.md) — source: <https://www.aptologia.com/us/rent/austin-tx/78727/average-rent>
 - [Average Rent in ZIP 91024 (Sierra Madre, CA): $2,750/mo (Dec 2026)](us-rent-sierra-madre-ca-91024-average-rent.md) — source: <https://www.aptologia.com/us/rent/sierra-madre-ca/91024/average-rent>
+- [Average Rent in ZIP 95966 (Oroville East, CA): $1,248/mo (Dec 2026)](us-rent-oroville-east-ca-95966-average-rent.md) — source: <https://www.aptologia.com/us/rent/oroville-east-ca/95966/average-rent>
+- [Baker County, GA ZIP Code: 39870 (Map)](us-zip-codes-baker-county-ga.md) — source: <https://www.aptologia.com/us/zip-codes/baker-county-ga>
+- [Baltimore, MD ZIP Codes: Map and List of All 26](us-zip-codes-baltimore-md.md) — source: <https://www.aptologia.com/us/zip-codes/baltimore-md>
+- [Banks, OR Median Household Income: $86,087](us-median-income-banks-or.md) — source: <https://www.aptologia.com/us/median-income/banks-or>
+- [Bartley, NE Population 2025: 256](us-population-bartley-ne.md) — source: <https://www.aptologia.com/us/population/bartley-ne>
 - [Basile, LA Population 2025: 1,192](us-population-basile-la.md) — source: <https://www.aptologia.com/us/population/basile-la>
+- [Bayonne Dr, Hewitt, NJ 07421: Homes & Values](us-home-nj-07421-bayonne-dr.md) — source: <https://www.aptologia.com/us/home/nj/07421/bayonne-dr>
 - [Bee County, TX Rent Calculator: How Much Can I Afford?](us-rent-calculator-bee-county-tx.md) — source: <https://www.aptologia.com/us/rent-calculator/bee-county-tx>
 - [Bellefontaine, OH Median Household Income: $58,806](us-median-income-bellefontaine-oh.md) — source: <https://www.aptologia.com/us/median-income/bellefontaine-oh>
+- [Belvedere Ct, Punta Gorda, FL 33950: Homes & Values](us-home-fl-33950-belvedere-ct.md) — source: <https://www.aptologia.com/us/home/fl/33950/belvedere-ct>
 - [Benner, PA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-benner-pa.md) — source: <https://www.aptologia.com/us/mortgage-calculator/benner-pa>
 - [Benton County, MS ZIP Codes: Map and List of All 4](us-zip-codes-benton-county-ms.md) — source: <https://www.aptologia.com/us/zip-codes/benton-county-ms>
 - [Berkeley Lake, GA Population 2025: 2,034](us-population-berkeley-lake-ga.md) — source: <https://www.aptologia.com/us/population/berkeley-lake-ga>
 - [Berwyn Heights, MD Population 2025: 3,338](us-population-berwyn-heights-md.md) — source: <https://www.aptologia.com/us/population/berwyn-heights-md>
+- [Bethel, NC ZIP Code: 27812 (Map)](us-zip-codes-bethel-nc.md) — source: <https://www.aptologia.com/us/zip-codes/bethel-nc>
+- [Beverly, OH ZIP Code: 45715 (Map)](us-zip-codes-beverly-oh.md) — source: <https://www.aptologia.com/us/zip-codes/beverly-oh>
+- [Blacks Rd, Cooperstown, NY 13326: Homes & Values](us-home-ny-13326-blacks-rd.md) — source: <https://www.aptologia.com/us/home/ny/13326/blacks-rd>
 - [Bloomingdale, NJ ZIP Code: 07403 (Map)](us-zip-codes-bloomingdale-nj.md) — source: <https://www.aptologia.com/us/zip-codes/bloomingdale-nj>
+- [Bonnie Oaks Dr, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-bonnie-oaks-dr.md) — source: <https://www.aptologia.com/us/home/fl/32034/bonnie-oaks-dr>
+- [Bothell, WA Population 2025: 52,199](us-population-bothell-wa.md) — source: <https://www.aptologia.com/us/population/bothell-wa>
 - [Bowling Green, IN Property Search & Records (Free)](us-home-in-bowling-green-property-search.md) — source: <https://www.aptologia.com/us/home/in/bowling-green/property-search>
 - [Brighton, AL Housing Market & Home Prices (2026)](us-home-al-brighton-housing-market.md) — source: <https://www.aptologia.com/us/home/al/brighton/housing-market>
 - [Brighton, CO Median Household Income: $107,679](us-median-income-brighton-co.md) — source: <https://www.aptologia.com/us/median-income/brighton-co>
 - [Brookhaven, GA Rent Calculator: How Much Can I Afford?](us-rent-calculator-brookhaven-ga.md) — source: <https://www.aptologia.com/us/rent-calculator/brookhaven-ga>
+- [Brown County, OH Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-brown-county-oh.md) — source: <https://www.aptologia.com/us/mortgage-calculator/brown-county-oh>
 - [Brownsville, IN Population: 222](us-population-brownsville-in.md) — source: <https://www.aptologia.com/us/population/brownsville-in>
+- [Brownsville, LA ZIP Code: 71292 (Map)](us-zip-codes-brownsville-la.md) — source: <https://www.aptologia.com/us/zip-codes/brownsville-la>
+- [Caddo County, OK Population 2025: 26,130](us-population-caddo-county-ok.md) — source: <https://www.aptologia.com/us/population/caddo-county-ok>
+- [Calhoun County, GA Rent Calculator: How Much Can I Afford?](us-rent-calculator-calhoun-county-ga.md) — source: <https://www.aptologia.com/us/rent-calculator/calhoun-county-ga>
 - [Cameron, NC ZIP Code: 28326 (Map)](us-zip-codes-cameron-nc.md) — source: <https://www.aptologia.com/us/zip-codes/cameron-nc>
 - [Camino Cir, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-camino-cir.md) — source: <https://www.aptologia.com/us/home/fl/32174/camino-cir>
+- [Camp Hill, PA Housing Market & Home Prices (2026)](us-home-pa-camp-hill-housing-market.md) — source: <https://www.aptologia.com/us/home/pa/camp-hill/housing-market>
 - [Canton, NY Population 2025: 6,894](us-population-canton-ny.md) — source: <https://www.aptologia.com/us/population/canton-ny>
 - [Cape Honey Bee Ln, Lake Worth, FL 33467: Homes & Values](us-home-fl-33467-cape-honey-bee-ln.md) — source: <https://www.aptologia.com/us/home/fl/33467/cape-honey-bee-ln>
 - [Carencro, LA Rent Calculator: How Much Can I Afford?](us-rent-calculator-carencro-la.md) — source: <https://www.aptologia.com/us/rent-calculator/carencro-la>
+- [Carl Ct, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-carl-ct.md) — source: <https://www.aptologia.com/us/home/fl/32958/carl-ct>
 - [Carmichaels, PA Population 2025: 401](us-population-carmichaels-pa.md) — source: <https://www.aptologia.com/us/population/carmichaels-pa>
+- [Cascade Valley, WA ZIP Code: 98837 (Map)](us-zip-codes-cascade-valley-wa.md) — source: <https://www.aptologia.com/us/zip-codes/cascade-valley-wa>
+- [Cedar Key, FL Property Search & Records (Free)](us-home-fl-cedar-key-property-search.md) — source: <https://www.aptologia.com/us/home/fl/cedar-key/property-search>
 - [Central Square, NY ZIP Code: 13036 (Map)](us-zip-codes-central-square-ny.md) — source: <https://www.aptologia.com/us/zip-codes/central-square-ny>
+- [Charles St, Boonville, NY 13309: Homes & Values](us-home-ny-13309-charles-st.md) — source: <https://www.aptologia.com/us/home/ny/13309/charles-st>
 - [Charlotte, VT ZIP Code: 05445 (Map)](us-zip-codes-charlotte-vt.md) — source: <https://www.aptologia.com/us/zip-codes/charlotte-vt>
 - [Cheap Apartments for Rent in New Port Richey, FL Under $1,300](us-rent-new-port-richey-fl-cheap.md) — source: <https://www.aptologia.com/us/rent/new-port-richey-fl/cheap>
+- [Cheap Apartments for Rent in ZIP 74107 (Tulsa area) Under $850](us-rent-tulsa-ok-74107-cheap.md) — source: <https://www.aptologia.com/us/rent/tulsa-ok/74107/cheap>
 - [Chenoweth, OR Population: 1,445](us-population-chenoweth-or.md) — source: <https://www.aptologia.com/us/population/chenoweth-or>
+- [Cherry Hills Village, CO ZIP Code: 80113 (Map)](us-zip-codes-cherry-hills-village-co.md) — source: <https://www.aptologia.com/us/zip-codes/cherry-hills-village-co>
+- [Chestertown, MD Median Household Income: $54,346](us-median-income-chestertown-md.md) — source: <https://www.aptologia.com/us/median-income/chestertown-md>
+- [Chili, NY Median Household Income: $89,793](us-median-income-chili-ny.md) — source: <https://www.aptologia.com/us/median-income/chili-ny>
 - [Churchville, PA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-churchville-pa.md) — source: <https://www.aptologia.com/us/mortgage-calculator/churchville-pa>
+- [Cities in Callahan County, TX: List of 3 by Population](us-cities-callahan-county-tx.md) — source: <https://www.aptologia.com/us/cities/callahan-county-tx>
+- [Cities in Clark County, AR: List of 5 by Population](us-cities-clark-county-ar.md) — source: <https://www.aptologia.com/us/cities/clark-county-ar>
+- [Cities in Yell County, AR: List of 7 by Population](us-cities-yell-county-ar.md) — source: <https://www.aptologia.com/us/cities/yell-county-ar>
+- [Clatsop County, OR Housing Market & Home Prices (2026)](us-home-or-clatsop-county-housing-market.md) — source: <https://www.aptologia.com/us/home/or/clatsop-county/housing-market>
+- [Clementon, NJ Median Household Income: $62,979](us-median-income-clementon-nj.md) — source: <https://www.aptologia.com/us/median-income/clementon-nj>
+- [Clifton Ct, Titusville, FL 32796: Homes & Values](us-home-fl-32796-clifton-ct.md) — source: <https://www.aptologia.com/us/home/fl/32796/clifton-ct>
 - [Cobb, WI Population 2025: 481](us-population-cobb-wi.md) — source: <https://www.aptologia.com/us/population/cobb-wi>
 - [Colby, KS Housing Market & Home Prices (2026)](us-home-ks-colby-housing-market.md) — source: <https://www.aptologia.com/us/home/ks/colby/housing-market>
+- [Collinwood Dr, Patterson, NY 12563: Homes & Values](us-home-ny-12563-collinwood-dr.md) — source: <https://www.aptologia.com/us/home/ny/12563/collinwood-dr>
+- [Colonial Park, PA Median Household Income: $73,105](us-median-income-colonial-park-pa.md) — source: <https://www.aptologia.com/us/median-income/colonial-park-pa>
+- [Columbia, MS Median Household Income: $38,507](us-median-income-columbia-ms.md) — source: <https://www.aptologia.com/us/median-income/columbia-ms>
 - [Combee Rd N, Lakeland, FL 33805: Homes & Values](us-home-fl-33805-combee-rd-n.md) — source: <https://www.aptologia.com/us/home/fl/33805/combee-rd-n>
+- [Commerce City, CO Population 2025: 72,345](us-population-commerce-city-co.md) — source: <https://www.aptologia.com/us/population/commerce-city-co>
+- [Concerto Ct, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-concerto-ct.md) — source: <https://www.aptologia.com/us/home/ny/14127/concerto-ct>
 - [Contoocook, NH ZIP Code: 03229 (Map)](us-zip-codes-contoocook-nh.md) — source: <https://www.aptologia.com/us/zip-codes/contoocook-nh>
+- [Cooper, PA Rent Calculator: How Much Can I Afford?](us-rent-calculator-cooper-pa.md) — source: <https://www.aptologia.com/us/rent-calculator/cooper-pa>
+- [Coopertown, TN Rent Calculator: How Much Can I Afford?](us-rent-calculator-coopertown-tn.md) — source: <https://www.aptologia.com/us/rent-calculator/coopertown-tn>
 - [Copake Lake Homes for Rent: 9 Available](us-rent-copake-lake-ny.md) — source: <https://www.aptologia.com/us/rent/copake-lake-ny>
 - [Cortez, FL ZIP Code: 34215 (Map)](us-zip-codes-cortez-fl.md) — source: <https://www.aptologia.com/us/zip-codes/cortez-fl>
+- [Cost of Living in Akiak, AK: Rent, Income and Prices](us-cost-of-living-akiak-ak.md) — source: <https://www.aptologia.com/us/cost-of-living/akiak-ak>
 - [Cost of Living in Andrews, FL: Rent, Income and Prices](us-cost-of-living-andrews-fl.md) — source: <https://www.aptologia.com/us/cost-of-living/andrews-fl>
+- [Cost of Living in Barstow, CA: Rent, Income and Prices](us-cost-of-living-barstow-ca.md) — source: <https://www.aptologia.com/us/cost-of-living/barstow-ca>
+- [Cost of Living in Baton Rouge, LA: Rent, Income and Prices](us-cost-of-living-baton-rouge-la.md) — source: <https://www.aptologia.com/us/cost-of-living/baton-rouge-la>
+- [Cost of Living in Belle Haven, VA: Rent, Income and Prices](us-cost-of-living-belle-haven-accomack-county-va.md) — source: <https://www.aptologia.com/us/cost-of-living/belle-haven-accomack-county-va>
+- [Cost of Living in Boles, AR: Rent, Income and Prices](us-cost-of-living-boles-ar.md) — source: <https://www.aptologia.com/us/cost-of-living/boles-ar>
 - [Cost of Living in Bow, WA: Rent, Income and Prices](us-cost-of-living-bow-wa.md) — source: <https://www.aptologia.com/us/cost-of-living/bow-wa>
+- [Cost of Living in Bradbury, CA: Rent, Income and Prices](us-cost-of-living-bradbury-ca.md) — source: <https://www.aptologia.com/us/cost-of-living/bradbury-ca>
 - [Cost of Living in Buda, IL: Rent, Income and Prices](us-cost-of-living-buda-il.md) — source: <https://www.aptologia.com/us/cost-of-living/buda-il>
 - [Cost of Living in Buford, SC: Rent, Income and Prices](us-cost-of-living-buford-sc.md) — source: <https://www.aptologia.com/us/cost-of-living/buford-sc>
 - [Cost of Living in Campbellsburg, IN: Rent, Income and Prices](us-cost-of-living-campbellsburg-in.md) — source: <https://www.aptologia.com/us/cost-of-living/campbellsburg-in>
 - [Cost of Living in Claude, TX: Rent, Income and Prices](us-cost-of-living-claude-tx.md) — source: <https://www.aptologia.com/us/cost-of-living/claude-tx>
 - [Cost of Living in Dahlgren, VA: Rent, Income and Prices](us-cost-of-living-dahlgren-va.md) — source: <https://www.aptologia.com/us/cost-of-living/dahlgren-va>
+- [Cost of Living in Dearborn Heights, MI: Rent, Income and Prices](us-cost-of-living-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/cost-of-living/dearborn-heights-mi>
 - [Cost of Living in Doniphan, MO: Rent, Income and Prices](us-cost-of-living-doniphan-mo.md) — source: <https://www.aptologia.com/us/cost-of-living/doniphan-mo>
+- [Cost of Living in Eagle Crest, OR: Rent, Income and Prices](us-cost-of-living-eagle-crest-or.md) — source: <https://www.aptologia.com/us/cost-of-living/eagle-crest-or>
 - [Cost of Living in Elkhorn, WI: Rent, Income and Prices](us-cost-of-living-elkhorn-wi.md) — source: <https://www.aptologia.com/us/cost-of-living/elkhorn-wi>
 - [Cost of Living in Enoch, UT: Rent, Income and Prices](us-cost-of-living-enoch-ut.md) — source: <https://www.aptologia.com/us/cost-of-living/enoch-ut>
 - [Cost of Living in Forest Park, IL: Rent, Income and Prices](us-cost-of-living-forest-park-il.md) — source: <https://www.aptologia.com/us/cost-of-living/forest-park-il>
+- [Cost of Living in Fort Atkinson, WI: Rent, Income and Prices](us-cost-of-living-fort-atkinson-wi.md) — source: <https://www.aptologia.com/us/cost-of-living/fort-atkinson-wi>
 - [Cost of Living in Green Valley, IL: Rent, Income and Prices](us-cost-of-living-green-valley-il.md) — source: <https://www.aptologia.com/us/cost-of-living/green-valley-il>
 - [Cost of Living in Harney County, OR: Rent, Income and Prices](us-cost-of-living-harney-county-or.md) — source: <https://www.aptologia.com/us/cost-of-living/harney-county-or>
+- [Cost of Living in Harrison County, MO: Rent, Income and Prices](us-cost-of-living-harrison-county-mo.md) — source: <https://www.aptologia.com/us/cost-of-living/harrison-county-mo>
 - [Cost of Living in Hatton, ND: Rent, Income and Prices](us-cost-of-living-hatton-nd.md) — source: <https://www.aptologia.com/us/cost-of-living/hatton-nd>
+- [Cost of Living in Heidelberg, TX: Rent, Income and Prices](us-cost-of-living-heidelberg-tx.md) — source: <https://www.aptologia.com/us/cost-of-living/heidelberg-tx>
+- [Cost of Living in Horatio, AR: Rent, Income and Prices](us-cost-of-living-horatio-ar.md) — source: <https://www.aptologia.com/us/cost-of-living/horatio-ar>
+- [Cost of Living in Inyo County, CA: Rent, Income and Prices](us-cost-of-living-inyo-county-ca.md) — source: <https://www.aptologia.com/us/cost-of-living/inyo-county-ca>
 - [Cost of Living in Island, KY: Rent, Income and Prices](us-cost-of-living-island-ky.md) — source: <https://www.aptologia.com/us/cost-of-living/island-ky>
+- [Cost of Living in Jackson, KY: Rent, Income and Prices](us-cost-of-living-jackson-ky.md) — source: <https://www.aptologia.com/us/cost-of-living/jackson-ky>
+- [Cost of Living in La Marque, TX: Rent, Income and Prices](us-cost-of-living-la-marque-tx.md) — source: <https://www.aptologia.com/us/cost-of-living/la-marque-tx>
+- [Cost of Living in Lansdale, PA: Rent, Income and Prices](us-cost-of-living-lansdale-pa.md) — source: <https://www.aptologia.com/us/cost-of-living/lansdale-pa>
+- [Cost of Living in Linden, TX: Rent, Income and Prices](us-cost-of-living-linden-tx.md) — source: <https://www.aptologia.com/us/cost-of-living/linden-tx>
 - [Cost of Living in Marquette County, WI: Rent, Income and Prices](us-cost-of-living-marquette-county-wi.md) — source: <https://www.aptologia.com/us/cost-of-living/marquette-county-wi>
 - [Cost of Living in Maryhill Estates, KY: Rent, Income and Prices](us-cost-of-living-maryhill-estates-ky.md) — source: <https://www.aptologia.com/us/cost-of-living/maryhill-estates-ky>
 - [Cost of Living in Mayo, FL: Rent, Income and Prices](us-cost-of-living-mayo-fl.md) — source: <https://www.aptologia.com/us/cost-of-living/mayo-fl>
+- [Cost of Living in Nambe, NM: Rent, Income and Prices](us-cost-of-living-nambe-nm.md) — source: <https://www.aptologia.com/us/cost-of-living/nambe-nm>
+- [Cost of Living in New Lexington, OH: Rent, Income and Prices](us-cost-of-living-new-lexington-oh.md) — source: <https://www.aptologia.com/us/cost-of-living/new-lexington-oh>
+- [Cost of Living in Odell, NE: Rent, Income and Prices](us-cost-of-living-odell-ne.md) — source: <https://www.aptologia.com/us/cost-of-living/odell-ne>
 - [Cost of Living in Prescott, WA: Rent, Income and Prices](us-cost-of-living-prescott-wa.md) — source: <https://www.aptologia.com/us/cost-of-living/prescott-wa>
 - [Cost of Living in Prospect, OR: Rent, Income and Prices](us-cost-of-living-prospect-or.md) — source: <https://www.aptologia.com/us/cost-of-living/prospect-or>
 - [Cost of Living in Pueblo of Sandia Village, NM: Rent, Income and Prices](us-cost-of-living-pueblo-of-sandia-village-nm.md) — source: <https://www.aptologia.com/us/cost-of-living/pueblo-of-sandia-village-nm>
+- [Cost of Living in Riverwood, KY: Rent, Income and Prices](us-cost-of-living-riverwood-ky.md) — source: <https://www.aptologia.com/us/cost-of-living/riverwood-ky>
 - [Cost of Living in Ruscombmanor, PA: Rent, Income and Prices](us-cost-of-living-ruscombmanor-pa.md) — source: <https://www.aptologia.com/us/cost-of-living/ruscombmanor-pa>
 - [Cost of Living in Sadsbury, PA: Rent, Income and Prices](us-cost-of-living-sadsbury-pa.md) — source: <https://www.aptologia.com/us/cost-of-living/sadsbury-pa>
 - [Cost of Living in Snelling, SC: Rent, Income and Prices](us-cost-of-living-snelling-sc.md) — source: <https://www.aptologia.com/us/cost-of-living/snelling-sc>
+- [Cost of Living in St. Francis, AR: Rent, Income and Prices](us-cost-of-living-st-francis-ar.md) — source: <https://www.aptologia.com/us/cost-of-living/st-francis-ar>
 - [Cost of Living in Stone Ridge, VA: Rent, Income and Prices](us-cost-of-living-stone-ridge-va.md) — source: <https://www.aptologia.com/us/cost-of-living/stone-ridge-va>
+- [Cost of Living in Strasburg, OH: Rent, Income and Prices](us-cost-of-living-strasburg-oh.md) — source: <https://www.aptologia.com/us/cost-of-living/strasburg-oh>
+- [Cost of Living in Thornton, TX: Rent, Income and Prices](us-cost-of-living-thornton-tx.md) — source: <https://www.aptologia.com/us/cost-of-living/thornton-tx>
+- [Cost of Living in Tyngsborough, MA: Rent, Income and Prices](us-cost-of-living-tyngsborough-ma.md) — source: <https://www.aptologia.com/us/cost-of-living/tyngsborough-ma>
 - [Cost of Living in Vesper, WI: Rent, Income and Prices](us-cost-of-living-vesper-wi.md) — source: <https://www.aptologia.com/us/cost-of-living/vesper-wi>
 - [Cost of Living in Victor, NY: Rent, Income and Prices](us-cost-of-living-victor-ny.md) — source: <https://www.aptologia.com/us/cost-of-living/victor-ny>
 - [Cost of Living in Virden, IL: Rent, Income and Prices](us-cost-of-living-virden-il.md) — source: <https://www.aptologia.com/us/cost-of-living/virden-il>
@@ -370,104 +746,204 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Cost of Living in Wilton, ME: Rent, Income and Prices](us-cost-of-living-wilton-me.md) — source: <https://www.aptologia.com/us/cost-of-living/wilton-me>
 - [Cost of Living in Wolfeboro, NH: Rent, Income and Prices](us-cost-of-living-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/cost-of-living/wolfeboro-nh>
 - [Cost of Living in York County, NE: Rent, Income and Prices](us-cost-of-living-york-county-ne.md) — source: <https://www.aptologia.com/us/cost-of-living/york-county-ne>
+- [Cove Rd, Jupiter, FL 33469: Homes & Values](us-home-fl-33469-cove-rd.md) — source: <https://www.aptologia.com/us/home/fl/33469/cove-rd>
 - [Cranford, NJ ZIP Code: 07016 (Map)](us-zip-codes-cranford-nj.md) — source: <https://www.aptologia.com/us/zip-codes/cranford-nj>
 - [Creek County, OK Housing Market & Home Prices (2026)](us-home-ok-creek-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ok/creek-county/housing-market>
+- [Crestwood, MO Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-crestwood-mo.md) — source: <https://www.aptologia.com/us/mortgage-calculator/crestwood-mo>
+- [Cristine Ct, Niceville, FL 32578: Homes & Values](us-home-fl-32578-cristine-ct.md) — source: <https://www.aptologia.com/us/home/fl/32578/cristine-ct>
 - [Cutlerville, MI Housing Market & Home Prices (2026)](us-home-mi-cutlerville-housing-market.md) — source: <https://www.aptologia.com/us/home/mi/cutlerville/housing-market>
+- [Cypress, CA Property Search & Records (Free)](us-home-ca-cypress-property-search.md) — source: <https://www.aptologia.com/us/home/ca/cypress/property-search>
 - [D B Hicks Rd, Bryceville, FL 32009: Homes & Values](us-home-fl-32009-d-b-hicks-rd.md) — source: <https://www.aptologia.com/us/home/fl/32009/d-b-hicks-rd>
 - [Dassel, MN ZIP Code: 55325 (Map)](us-zip-codes-dassel-mn.md) — source: <https://www.aptologia.com/us/zip-codes/dassel-mn>
+- [DeKalb County, IL ZIP Codes: Map and List of All 13](us-zip-codes-dekalb-county-il.md) — source: <https://www.aptologia.com/us/zip-codes/dekalb-county-il>
 - [Decatur, AR Property Search & Records (Free)](us-home-ar-decatur-property-search.md) — source: <https://www.aptologia.com/us/home/ar/decatur/property-search>
 - [Denver, PA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-denver-pa.md) — source: <https://www.aptologia.com/us/mortgage-calculator/denver-pa>
+- [Derby, CO ZIP Code: 80024 (Map)](us-zip-codes-derby-co.md) — source: <https://www.aptologia.com/us/zip-codes/derby-co>
 - [Desha County, AR Housing Market & Home Prices (2026)](us-home-ar-desha-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ar/desha-county/housing-market>
+- [Dewey County, OK Housing Market & Home Prices (2026)](us-home-ok-dewey-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ok/dewey-county/housing-market>
 - [Dora, AL Median Household Income: $61,892](us-median-income-dora-al.md) — source: <https://www.aptologia.com/us/median-income/dora-al>
+- [Dorval Pl, Staten Island, NY 10312: Homes & Values](us-home-ny-10312-dorval-pl.md) — source: <https://www.aptologia.com/us/home/ny/10312/dorval-pl>
+- [Duncan St, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-duncan-st.md) — source: <https://www.aptologia.com/us/home/fl/32958/duncan-st>
 - [Duncannon, PA Median Household Income: $51,103](us-median-income-duncannon-pa.md) — source: <https://www.aptologia.com/us/median-income/duncannon-pa>
 - [Dunklin County, MO Median Household Income: $47,849](us-median-income-dunklin-county-mo.md) — source: <https://www.aptologia.com/us/median-income/dunklin-county-mo>
+- [Eagleton Village, TN Population: 5,598](us-population-eagleton-village-tn.md) — source: <https://www.aptologia.com/us/population/eagleton-village-tn>
+- [East Hazel Crest, IL Population 2025: 1,250](us-population-east-hazel-crest-il.md) — source: <https://www.aptologia.com/us/population/east-hazel-crest-il>
 - [East Tenafly Ave, Staten Island, NY 10312: Homes & Values](us-home-ny-10312-east-tenafly-ave.md) — source: <https://www.aptologia.com/us/home/ny/10312/east-tenafly-ave>
+- [Edmonson County, KY Housing Market & Home Prices (2026)](us-home-ky-edmonson-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ky/edmonson-county/housing-market>
 - [Ellington, MO Housing Market & Home Prices (2026)](us-home-mo-ellington-housing-market.md) — source: <https://www.aptologia.com/us/home/mo/ellington/housing-market>
 - [Elm St, Staten Island, NY 10310: Homes & Values](us-home-ny-10310-elm-st.md) — source: <https://www.aptologia.com/us/home/ny/10310/elm-st>
+- [Emory Homes for Rent: 14 Available](us-rent-emory-tx.md) — source: <https://www.aptologia.com/us/rent/emory-tx>
 - [English, IN Housing Market & Home Prices (2026)](us-home-in-english-housing-market.md) — source: <https://www.aptologia.com/us/home/in/english/housing-market>
+- [Erena Dr, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-erena-dr.md) — source: <https://www.aptologia.com/us/home/fl/32168/erena-dr>
 - [Estates at New Albany Apartments - Gahanna, OH](us-building-estates-at-new-albany-gahanna-oh.md) — source: <https://www.aptologia.com/us/building/estates-at-new-albany-gahanna-oh>
+- [Eunice Rd, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-eunice-rd.md) — source: <https://www.aptologia.com/us/home/fl/33803/eunice-rd>
 - [Evanston, WY Population 2025: 11,705](us-population-evanston-wy.md) — source: <https://www.aptologia.com/us/population/evanston-wy>
 - [Everson, WA ZIP Code: 98247 (Map)](us-zip-codes-everson-wa.md) — source: <https://www.aptologia.com/us/zip-codes/everson-wa>
 - [Fair Bluff, NC Population 2025: 737](us-population-fair-bluff-nc.md) — source: <https://www.aptologia.com/us/population/fair-bluff-nc>
 - [Fairfax County, VA ZIP Codes: Map and List of All 43](us-zip-codes-fairfax-county-va.md) — source: <https://www.aptologia.com/us/zip-codes/fairfax-county-va>
 - [Farmington, IA ZIP Code: 52626 (Map)](us-zip-codes-farmington-ia.md) — source: <https://www.aptologia.com/us/zip-codes/farmington-ia>
+- [Farragut, TN Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-farragut-tn.md) — source: <https://www.aptologia.com/us/mortgage-calculator/farragut-tn>
 - [Fawn Ter, Orchard Park, NY 14127: Homes & Values](us-home-ny-14127-fawn-ter.md) — source: <https://www.aptologia.com/us/home/ny/14127/fawn-ter>
+- [Ferncrest Dr, Altmar, NY 13302: Homes & Values](us-home-ny-13302-ferncrest-dr.md) — source: <https://www.aptologia.com/us/home/ny/13302/ferncrest-dr>
+- [Florence, AL Median Household Income: $52,174](us-median-income-florence-al.md) — source: <https://www.aptologia.com/us/median-income/florence-al>
 - [Flower City Park, Rochester, NY 14615: Homes & Values](us-home-ny-14615-flower-city-park.md) — source: <https://www.aptologia.com/us/home/ny/14615/flower-city-park>
 - [Fobes Hill, WA Median Household Income: $133,553](us-median-income-fobes-hill-wa.md) — source: <https://www.aptologia.com/us/median-income/fobes-hill-wa>
+- [Forsyth, GA Rent Calculator: How Much Can I Afford?](us-rent-calculator-forsyth-ga.md) — source: <https://www.aptologia.com/us/rent-calculator/forsyth-ga>
+- [Foster City, CA Median Household Income: $199,143](us-median-income-foster-city-ca.md) — source: <https://www.aptologia.com/us/median-income/foster-city-ca>
+- [Fox Hollow Rd, Mattituck, NY 11952: Homes & Values](us-home-ny-11952-fox-hollow-rd.md) — source: <https://www.aptologia.com/us/home/ny/11952/fox-hollow-rd>
+- [Frederica, DE ZIP Code: 19946 (Map)](us-zip-codes-frederica-de.md) — source: <https://www.aptologia.com/us/zip-codes/frederica-de>
+- [Froid, MT ZIP Code: 59226 (Map)](us-zip-codes-froid-mt.md) — source: <https://www.aptologia.com/us/zip-codes/froid-mt>
 - [Galilean Ln, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-galilean-ln.md) — source: <https://www.aptologia.com/us/home/fl/32958/galilean-ln>
+- [Gardendale, AL Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-gardendale-al.md) — source: <https://www.aptologia.com/us/mortgage-calculator/gardendale-al>
 - [Garrard County, KY Rent Calculator: How Much Can I Afford?](us-rent-calculator-garrard-county-ky.md) — source: <https://www.aptologia.com/us/rent-calculator/garrard-county-ky>
+- [Gem County, ID Population 2025: 21,773](us-population-gem-county-id.md) — source: <https://www.aptologia.com/us/population/gem-county-id>
+- [Geranium Trce, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-geranium-trce.md) — source: <https://www.aptologia.com/us/home/fl/32327/geranium-trce>
+- [Gilbert Creek, WV Population: 1,061](us-population-gilbert-creek-wv.md) — source: <https://www.aptologia.com/us/population/gilbert-creek-wv>
 - [Glencoe, OH ZIP Code: 43928 (Map)](us-zip-codes-glencoe-oh.md) — source: <https://www.aptologia.com/us/zip-codes/glencoe-oh>
 - [Glenns Ferry, ID Median Household Income: $51,840](us-median-income-glenns-ferry-id.md) — source: <https://www.aptologia.com/us/median-income/glenns-ferry-id>
+- [Godley, TX Rent Calculator: How Much Can I Afford?](us-rent-calculator-godley-tx.md) — source: <https://www.aptologia.com/us/rent-calculator/godley-tx>
 - [Golden Ct, Wallkill, NY 12589: Homes & Values](us-home-ny-12589-golden-ct.md) — source: <https://www.aptologia.com/us/home/ny/12589/golden-ct>
 - [Gooseberry Ct, Tallahassee, FL 32312: Homes & Values](us-home-fl-32312-gooseberry-ct.md) — source: <https://www.aptologia.com/us/home/fl/32312/gooseberry-ct>
 - [Gore, OK Housing Market & Home Prices (2026)](us-home-ok-gore-housing-market.md) — source: <https://www.aptologia.com/us/home/ok/gore/housing-market>
 - [Goshen, UT Housing Market & Home Prices (2026)](us-home-ut-goshen-housing-market.md) — source: <https://www.aptologia.com/us/home/ut/goshen/housing-market>
+- [Gottscheer Dr, Walden, NY 12586: Homes & Values](us-home-ny-12586-gottscheer-dr.md) — source: <https://www.aptologia.com/us/home/ny/12586/gottscheer-dr>
+- [Gowanda State Rd, North Collins, NY 14111: Homes & Values](us-home-ny-14111-gowanda-state-rd.md) — source: <https://www.aptologia.com/us/home/ny/14111/gowanda-state-rd>
+- [Grand Traverse County, MI Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-grand-traverse-county-mi.md) — source: <https://www.aptologia.com/us/mortgage-calculator/grand-traverse-county-mi>
+- [Grandview, OK Median Household Income: $73,688](us-median-income-grandview-ok.md) — source: <https://www.aptologia.com/us/median-income/grandview-ok>
+- [Grandview, TX Median Household Income: $77,000](us-median-income-grandview-tx.md) — source: <https://www.aptologia.com/us/median-income/grandview-tx>
+- [Grandview, WA Housing Market & Home Prices (2026)](us-home-wa-grandview-housing-market.md) — source: <https://www.aptologia.com/us/home/wa/grandview/housing-market>
+- [Greeley County, KS Population 2025: 380](us-population-greeley-county-ks.md) — source: <https://www.aptologia.com/us/population/greeley-county-ks>
 - [Green Cv Rd, Winter Park, FL 32789: Homes & Values](us-home-fl-32789-green-cv-rd.md) — source: <https://www.aptologia.com/us/home/fl/32789/green-cv-rd>
+- [Green Tree, PA Median Household Income: $92,422](us-median-income-green-tree-pa.md) — source: <https://www.aptologia.com/us/median-income/green-tree-pa>
+- [Grimm Pl, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-grimm-pl.md) — source: <https://www.aptologia.com/us/home/ny/11510/grimm-pl>
 - [Harker Heights, TX Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-harker-heights-tx.md) — source: <https://www.aptologia.com/us/mortgage-calculator/harker-heights-tx>
 - [Harmon County, OK Median Household Income: $43,333](us-median-income-harmon-county-ok.md) — source: <https://www.aptologia.com/us/median-income/harmon-county-ok>
+- [Harper County, OK Median Household Income: $64,053](us-median-income-harper-county-ok.md) — source: <https://www.aptologia.com/us/median-income/harper-county-ok>
+- [Harper St, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-harper-st.md) — source: <https://www.aptologia.com/us/home/fl/34608/harper-st>
+- [Harper, OR Population: 219](us-population-harper-or.md) — source: <https://www.aptologia.com/us/population/harper-or>
 - [Harrison Rd, Montauk, NY 11954: Homes & Values](us-home-ny-11954-harrison-rd.md) — source: <https://www.aptologia.com/us/home/ny/11954/harrison-rd>
+- [Harrisville, WV Median Household Income: $47,768](us-median-income-harrisville-wv.md) — source: <https://www.aptologia.com/us/median-income/harrisville-wv>
+- [Harvard, IL Median Household Income: $67,617](us-median-income-harvard-il.md) — source: <https://www.aptologia.com/us/median-income/harvard-il>
 - [Hastings, NE Population 2025: 25,121](us-population-hastings-ne.md) — source: <https://www.aptologia.com/us/population/hastings-ne>
+- [Hayneville, AL Population 2025: 751](us-population-hayneville-al.md) — source: <https://www.aptologia.com/us/population/hayneville-al>
+- [Heavener, OK Housing Market & Home Prices (2026)](us-home-ok-heavener-housing-market.md) — source: <https://www.aptologia.com/us/home/ok/heavener/housing-market>
+- [Herminie, PA Population: 700](us-population-herminie-pa.md) — source: <https://www.aptologia.com/us/population/herminie-pa>
+- [Hillcrest Ave, Butler, NJ 07405: Homes & Values](us-home-nj-07405-hillcrest-ave.md) — source: <https://www.aptologia.com/us/home/nj/07405/hillcrest-ave>
+- [Hilltop Rd, Beaver Falls, NY 13305: Homes & Values](us-home-ny-13305-hilltop-rd.md) — source: <https://www.aptologia.com/us/home/ny/13305/hilltop-rd>
 - [Hobart, OK Population 2025: 3,257](us-population-hobart-ok.md) — source: <https://www.aptologia.com/us/population/hobart-ok>
+- [Hollywood, FL Rent Calculator: How Much Can I Afford?](us-rent-calculator-hollywood-fl.md) — source: <https://www.aptologia.com/us/rent-calculator/hollywood-fl>
+- [Hollywood, SC ZIP Code: 29449 (Map)](us-zip-codes-hollywood-sc.md) — source: <https://www.aptologia.com/us/zip-codes/hollywood-sc>
+- [Homeacre-Lyndora, PA Population: 6,783](us-population-homeacre-lyndora-pa.md) — source: <https://www.aptologia.com/us/population/homeacre-lyndora-pa>
 - [Homeland, CA ZIP Code: 92548 (Map)](us-zip-codes-homeland-ca.md) — source: <https://www.aptologia.com/us/zip-codes/homeland-ca>
 - [Homer, NY Median Household Income: $72,472](us-median-income-homer-ny.md) — source: <https://www.aptologia.com/us/median-income/homer-ny>
+- [Homes for Rent in Agency, IA: 8 from $685](us-rent-agency-ia.md) — source: <https://www.aptologia.com/us/rent/agency-ia>
+- [Homes for Rent in Freeport, TX: 99 from $723](us-rent-freeport-tx.md) — source: <https://www.aptologia.com/us/rent/freeport-tx>
+- [Homes in 34762: Streets and Assessed Values](us-home-fl-34762.md) — source: <https://www.aptologia.com/us/home/fl/34762>
+- [Hoquiam, WA Population 2025: 8,710](us-population-hoquiam-wa.md) — source: <https://www.aptologia.com/us/population/hoquiam-wa>
+- [Hosston, LA ZIP Code: 71043 (Map)](us-zip-codes-hosston-la.md) — source: <https://www.aptologia.com/us/zip-codes/hosston-la>
+- [Ice Pond Rd, Patterson, NY 12563: Homes & Values](us-home-ny-12563-ice-pond-rd.md) — source: <https://www.aptologia.com/us/home/ny/12563/ice-pond-rd>
+- [Interlaken, CA Housing Market & Home Prices (2026)](us-home-ca-interlaken-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/interlaken/housing-market>
 - [Iroquois St, Merritt Island, FL 32952: Homes & Values](us-home-fl-32952-iroquois-st.md) — source: <https://www.aptologia.com/us/home/fl/32952/iroquois-st>
 - [Jackson County, TX Population 2025: 15,393](us-population-jackson-county-tx.md) — source: <https://www.aptologia.com/us/population/jackson-county-tx>
+- [Jarrettsville, MD Population: 2,560](us-population-jarrettsville-md.md) — source: <https://www.aptologia.com/us/population/jarrettsville-md>
+- [Jeannette Dr, Ormond Beach, FL 32174: Homes & Values](us-home-fl-32174-jeannette-dr.md) — source: <https://www.aptologia.com/us/home/fl/32174/jeannette-dr>
+- [Jefferson County, TN ZIP Codes: Map and List of All 5](us-zip-codes-jefferson-county-tn.md) — source: <https://www.aptologia.com/us/zip-codes/jefferson-county-tn>
 - [Kansas Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-kansas.md) — source: <https://www.aptologia.com/us/mortgage-calculator/kansas>
 - [Kelseyville, CA ZIP Code: 95451 (Map)](us-zip-codes-kelseyville-ca.md) — source: <https://www.aptologia.com/us/zip-codes/kelseyville-ca>
 - [Kernersville, NC Property Search & Records (Free)](us-home-nc-kernersville-property-search.md) — source: <https://www.aptologia.com/us/home/nc/kernersville/property-search>
 - [Kincora, VA Population: 1,008](us-population-kincora-va.md) — source: <https://www.aptologia.com/us/population/kincora-va>
 - [Kingsville, TX Rent Calculator: How Much Can I Afford?](us-rent-calculator-kingsville-tx.md) — source: <https://www.aptologia.com/us/rent-calculator/kingsville-tx>
 - [Kirkup Ln, Mattituck, NY 11952: Homes & Values](us-home-ny-11952-kirkup-ln.md) — source: <https://www.aptologia.com/us/home/ny/11952/kirkup-ln>
+- [Kissee Mills, MO Median Household Income: $67,460](us-median-income-kissee-mills-mo.md) — source: <https://www.aptologia.com/us/median-income/kissee-mills-mo>
 - [Kissimmee, FL ZIP Codes: Map and List of All 7](us-zip-codes-kissimmee-fl.md) — source: <https://www.aptologia.com/us/zip-codes/kissimmee-fl>
+- [Kotzebue, AK Population 2025: 2,876](us-population-kotzebue-ak.md) — source: <https://www.aptologia.com/us/population/kotzebue-ak>
+- [Krebs, OK Population 2025: 2,068](us-population-krebs-ok.md) — source: <https://www.aptologia.com/us/population/krebs-ok>
 - [Lafayette, VA Population: 628](us-population-lafayette-va.md) — source: <https://www.aptologia.com/us/population/lafayette-va>
 - [Lake Mohawk, NJ Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-lake-mohawk-nj.md) — source: <https://www.aptologia.com/us/mortgage-calculator/lake-mohawk-nj>
+- [Lakeside, CA Population: 22,447](us-population-lakeside-ca.md) — source: <https://www.aptologia.com/us/population/lakeside-ca>
 - [Lakeview Estates, GA Population: 3,596](us-population-lakeview-estates-ga.md) — source: <https://www.aptologia.com/us/population/lakeview-estates-ga>
+- [Lambert Dr, Rochester, NY 14616: Homes & Values](us-home-ny-14616-lambert-dr.md) — source: <https://www.aptologia.com/us/home/ny/14616/lambert-dr>
+- [Largest Cities in Louisiana by Population (2026 List of 463)](us-cities-louisiana.md) — source: <https://www.aptologia.com/us/cities/louisiana>
+- [Las Palmas Apartments - Altamonte Springs, FL | Rent from $1,275](us-building-las-palmas-altamonte-springs-fl.md) — source: <https://www.aptologia.com/us/building/las-palmas-altamonte-springs-fl>
+- [Leadville, CO Housing Market & Home Prices (2026)](us-home-co-leadville-housing-market.md) — source: <https://www.aptologia.com/us/home/co/leadville/housing-market>
+- [Lee St, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-lee-st.md) — source: <https://www.aptologia.com/us/home/fl/32327/lee-st>
+- [Leland, MS Median Household Income: $37,406](us-median-income-leland-ms.md) — source: <https://www.aptologia.com/us/median-income/leland-ms>
+- [Lena, IL Population 2025: 2,670](us-population-lena-il.md) — source: <https://www.aptologia.com/us/population/lena-il>
+- [Lewisville, TX Housing Market & Home Prices (2026)](us-home-tx-lewisville-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/lewisville/housing-market>
 - [Liberty, SC Population 2025: 3,344](us-population-liberty-sc.md) — source: <https://www.aptologia.com/us/population/liberty-sc>
 - [Lino Lakes, MN Housing Market & Home Prices (2026)](us-home-mn-lino-lakes-housing-market.md) — source: <https://www.aptologia.com/us/home/mn/lino-lakes/housing-market>
 - [Locust Trl, Denville, NJ 07834: Homes & Values](us-home-nj-07834-locust-trl.md) — source: <https://www.aptologia.com/us/home/nj/07834/locust-trl>
 - [Logan Elm Village, OH Housing Market & Home Prices (2026)](us-home-oh-logan-elm-village-housing-market.md) — source: <https://www.aptologia.com/us/home/oh/logan-elm-village/housing-market>
+- [Longbranch, WA Population: 4,638](us-population-longbranch-wa.md) — source: <https://www.aptologia.com/us/population/longbranch-wa>
 - [Lookout Mountain, GA Median Household Income: $158,000](us-median-income-lookout-mountain-ga.md) — source: <https://www.aptologia.com/us/median-income/lookout-mountain-ga>
+- [Louisville, KY Rent Calculator: How Much Can I Afford?](us-rent-calculator-louisville-ky.md) — source: <https://www.aptologia.com/us/rent-calculator/louisville-ky>
 - [Luckie Rd, Weston, FL 33331: Homes & Values](us-home-fl-33331-luckie-rd.md) — source: <https://www.aptologia.com/us/home/fl/33331/luckie-rd>
 - [Ludington Apartments for Rent: 15 Available](us-rent-ludington-mi.md) — source: <https://www.aptologia.com/us/rent/ludington-mi>
+- [Luxury Apartments for Rent in Venice Canal Historic District, Los Angeles, CA](us-rent-los-angeles-ca-venice-canal-historic-district-luxury.md) — source: <https://www.aptologia.com/us/rent/los-angeles-ca/venice-canal-historic-district/luxury>
+- [Madison County, FL Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-madison-county-fl.md) — source: <https://www.aptologia.com/us/mortgage-calculator/madison-county-fl>
+- [Madison, WI ZIP Codes: Map and List of All 14](us-zip-codes-madison-wi.md) — source: <https://www.aptologia.com/us/zip-codes/madison-wi>
 - [Maltby, WA ZIP Codes: Map and List of All 4](us-zip-codes-maltby-wa.md) — source: <https://www.aptologia.com/us/zip-codes/maltby-wa>
+- [Marblehead, MA Population: 20,413](us-population-marblehead-ma.md) — source: <https://www.aptologia.com/us/population/marblehead-ma>
 - [Marietta, OH Rent Calculator: How Much Can I Afford?](us-rent-calculator-marietta-oh.md) — source: <https://www.aptologia.com/us/rent-calculator/marietta-oh>
 - [Marion Dr, Lakeland, FL 33803: Homes & Values](us-home-fl-33803-marion-dr.md) — source: <https://www.aptologia.com/us/home/fl/33803/marion-dr>
 - [Marion, AR Median Household Income: $78,330](us-median-income-marion-ar.md) — source: <https://www.aptologia.com/us/median-income/marion-ar>
 - [Mason County, MI ZIP Codes: Map and List of All 6](us-zip-codes-mason-county-mi.md) — source: <https://www.aptologia.com/us/zip-codes/mason-county-mi>
 - [McDowell County, NC Median Household Income: $57,168](us-median-income-mcdowell-county-nc.md) — source: <https://www.aptologia.com/us/median-income/mcdowell-county-nc>
+- [McMurray, PA Population: 4,286](us-population-mcmurray-pa.md) — source: <https://www.aptologia.com/us/population/mcmurray-pa>
 - [Merriman Ave, Staten Island, NY 10314: Homes & Values](us-home-ny-10314-merriman-ave.md) — source: <https://www.aptologia.com/us/home/ny/10314/merriman-ave>
+- [Mexico, ME Population: 2,142](us-population-mexico-me.md) — source: <https://www.aptologia.com/us/population/mexico-me>
 - [Miami, IN Population: 409](us-population-miami-in.md) — source: <https://www.aptologia.com/us/population/miami-in>
 - [Mill Ave, Spring Hill, FL 34608: Homes & Values](us-home-fl-34608-mill-ave.md) — source: <https://www.aptologia.com/us/home/fl/34608/mill-ave>
 - [Miller Rd, Camden, NY 13316: Homes & Values](us-home-ny-13316-miller-rd.md) — source: <https://www.aptologia.com/us/home/ny/13316/miller-rd>
 - [Millville, NJ Population 2025: 28,098](us-population-millville-nj.md) — source: <https://www.aptologia.com/us/population/millville-nj>
 - [Milton-Freewater, OR ZIP Code: 97862 (Map)](us-zip-codes-milton-freewater-or.md) — source: <https://www.aptologia.com/us/zip-codes/milton-freewater-or>
+- [Mineral Wells, TX Property Search & Records (Free)](us-home-tx-mineral-wells-property-search.md) — source: <https://www.aptologia.com/us/home/tx/mineral-wells/property-search>
 - [Mission Grove Park Apartments, Riverside, CA: Rent & Availability](us-building-mission-grove-park-riverside-ca.md) — source: <https://www.aptologia.com/us/building/mission-grove-park-riverside-ca>
 - [Mitchell, SD Housing Market & Home Prices (2026)](us-home-sd-mitchell-housing-market.md) — source: <https://www.aptologia.com/us/home/sd/mitchell/housing-market>
+- [Montegut, LA ZIP Code: 70377 (Map)](us-zip-codes-montegut-la.md) — source: <https://www.aptologia.com/us/zip-codes/montegut-la>
 - [Montezuma, IN Population 2025: 929](us-population-montezuma-in.md) — source: <https://www.aptologia.com/us/population/montezuma-in>
+- [Montgomery County, IA Housing Market & Home Prices (2026)](us-home-ia-montgomery-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ia/montgomery-county/housing-market>
 - [Mooreville, MS Population: 2,154](us-population-mooreville-ms.md) — source: <https://www.aptologia.com/us/population/mooreville-ms>
 - [Mora, NM ZIP Code: 87732 (Map)](us-zip-codes-mora-nm.md) — source: <https://www.aptologia.com/us/zip-codes/mora-nm>
+- [Morton County, ND Housing Market & Home Prices (2026)](us-home-nd-morton-county-housing-market.md) — source: <https://www.aptologia.com/us/home/nd/morton-county/housing-market>
+- [Mortons Gap, KY Population 2025: 725](us-population-mortons-gap-ky.md) — source: <https://www.aptologia.com/us/population/mortons-gap-ky>
 - [Mount Orab, OH Rent Calculator: How Much Can I Afford?](us-rent-calculator-mount-orab-oh.md) — source: <https://www.aptologia.com/us/rent-calculator/mount-orab-oh>
 - [Mountain Village, CO Population 2025: 1,234](us-population-mountain-village-co.md) — source: <https://www.aptologia.com/us/population/mountain-village-co>
 - [Mukwa, WI Population 2025: 2,793](us-population-mukwa-wi.md) — source: <https://www.aptologia.com/us/population/mukwa-wi>
 - [Mullen Hill Ln, Southampton, NY 11968: Homes & Values](us-home-ny-11968-mullen-hill-ln.md) — source: <https://www.aptologia.com/us/home/ny/11968/mullen-hill-ln>
 - [Myra, TX Property Search & Records (Free)](us-home-tx-myra-property-search.md) — source: <https://www.aptologia.com/us/home/tx/myra/property-search>
+- [Mystic Island, NJ Population: 8,259](us-population-mystic-island-nj.md) — source: <https://www.aptologia.com/us/population/mystic-island-nj>
 - [N Mobile Estates Dr, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-n-mobile-estates-dr.md) — source: <https://www.aptologia.com/us/home/fl/34231/n-mobile-estates-dr>
 - [N Pollard St, Oakland, FL 34760: Homes & Values](us-home-fl-34760-n-pollard-st.md) — source: <https://www.aptologia.com/us/home/fl/34760/n-pollard-st>
 - [NW 45th St, Sunrise, FL 33351: Homes & Values](us-home-fl-33351-nw-45th-st.md) — source: <https://www.aptologia.com/us/home/fl/33351/nw-45th-st>
+- [Naches, WA Population 2025: 1,083](us-population-naches-wa.md) — source: <https://www.aptologia.com/us/population/naches-wa>
+- [Navaho Trl Dr, Franklin Lakes, NJ 07417: Homes & Values](us-home-nj-07417-navaho-trl-dr.md) — source: <https://www.aptologia.com/us/home/nj/07417/navaho-trl-dr>
+- [Neilton, WA Population: 299](us-population-neilton-wa.md) — source: <https://www.aptologia.com/us/population/neilton-wa>
 - [Nerstrand, MN Population 2025: 274](us-population-nerstrand-mn.md) — source: <https://www.aptologia.com/us/population/nerstrand-mn>
 - [New Milford, CT Rent Calculator: How Much Can I Afford?](us-rent-calculator-new-milford-ct.md) — source: <https://www.aptologia.com/us/rent-calculator/new-milford-ct>
 - [Newfield, NJ Housing Market & Home Prices (2026)](us-home-nj-newfield-housing-market.md) — source: <https://www.aptologia.com/us/home/nj/newfield/housing-market>
 - [Newton St, Silver Creek, NY 14136: Homes & Values](us-home-ny-14136-newton-st.md) — source: <https://www.aptologia.com/us/home/ny/14136/newton-st>
 - [Nicut, OK Population: 609](us-population-nicut-ok.md) — source: <https://www.aptologia.com/us/population/nicut-ok>
+- [Nora Springs, IA ZIP Code: 50458 (Map)](us-zip-codes-nora-springs-ia.md) — source: <https://www.aptologia.com/us/zip-codes/nora-springs-ia>
+- [Norfolk Ave, Jupiter, FL 33469: Homes & Values](us-home-fl-33469-norfolk-ave.md) — source: <https://www.aptologia.com/us/home/fl/33469/norfolk-ave>
 - [North Adams, MI Population 2025: 465](us-population-north-adams-mi.md) — source: <https://www.aptologia.com/us/population/north-adams-mi>
 - [North Cornwall, PA Population 2025: 9,661](us-population-north-cornwall-pa.md) — source: <https://www.aptologia.com/us/population/north-cornwall-pa>
 - [North Liberty, IN ZIP Code: 46554 (Map)](us-zip-codes-north-liberty-in.md) — source: <https://www.aptologia.com/us/zip-codes/north-liberty-in>
+- [North Potomac, MD ZIP Codes: Map and List of All 2](us-zip-codes-north-potomac-md.md) — source: <https://www.aptologia.com/us/zip-codes/north-potomac-md>
+- [Oak Trl Ln, Fleming Island, FL 32003: Homes & Values](us-home-fl-32003-oak-trl-ln.md) — source: <https://www.aptologia.com/us/home/fl/32003/oak-trl-ln>
+- [Oakesdale, WA ZIP Code: 99158 (Map)](us-zip-codes-oakesdale-wa.md) — source: <https://www.aptologia.com/us/zip-codes/oakesdale-wa>
+- [Off Campus Housing Near Barnes-Jewish College Goldfarb School of Nursing: 827 Apartments for Rent](us-rent-near-barnes-jewish-college-goldfarb-school-of-nursing-mo.md) — source: <https://www.aptologia.com/us/rent/near/barnes-jewish-college-goldfarb-school-of-nursing-mo>
 - [Off Campus Housing Near Barry University: 1,857 Apartments for Rent](us-rent-near-barry-university-fl.md) — source: <https://www.aptologia.com/us/rent/near/barry-university-fl>
+- [Off Campus Housing Near MUW: 46 Apartments for Rent](us-rent-near-mississippi-university-for-women-ms.md) — source: <https://www.aptologia.com/us/rent/near/mississippi-university-for-women-ms>
 - [Off Campus Housing Near Mayo Clinic College of Medicine and Science: 227 Apartments for Rent](us-rent-near-mayo-clinic-college-of-medicine-and-science-mn.md) — source: <https://www.aptologia.com/us/rent/near/mayo-clinic-college-of-medicine-and-science-mn>
+- [Off Campus Housing Near Pennsylvania State University Penn State Brandywine: 25 Apartments for Rent](us-rent-near-pennsylvania-state-university-penn-state-brandywine-pa.md) — source: <https://www.aptologia.com/us/rent/near/pennsylvania-state-university-penn-state-brandywine-pa>
 - [Off Campus Housing Near RACC: 159 Apartments for Rent](us-rent-near-reading-area-community-college-pa.md) — source: <https://www.aptologia.com/us/rent/near/reading-area-community-college-pa>
 - [Off Campus Housing Near WTAMU: 61 Apartments for Rent](us-rent-near-west-texas-a-m-university-tx.md) — source: <https://www.aptologia.com/us/rent/near/west-texas-a-m-university-tx>
+- [Oklahoma City, OK Population 2025: 719,849](us-population-oklahoma-city-ok.md) — source: <https://www.aptologia.com/us/population/oklahoma-city-ok>
 - [Oklee, MN ZIP Code: 56742 (Map)](us-zip-codes-oklee-mn.md) — source: <https://www.aptologia.com/us/zip-codes/oklee-mn>
 - [Oliver Springs, TN Housing Market & Home Prices (2026)](us-home-tn-oliver-springs-housing-market.md) — source: <https://www.aptologia.com/us/home/tn/oliver-springs/housing-market>
+- [Orlando, FL Population 2025: 333,888](us-population-orlando-fl.md) — source: <https://www.aptologia.com/us/population/orlando-fl>
+- [Orleans, IN ZIP Code: 47452 (Map)](us-zip-codes-orleans-in.md) — source: <https://www.aptologia.com/us/zip-codes/orleans-in>
 - [Orwell, OH Housing Market & Home Prices (2026)](us-home-oh-orwell-housing-market.md) — source: <https://www.aptologia.com/us/home/oh/orwell/housing-market>
 - [Osage County, OK Median Household Income: $62,847](us-median-income-osage-county-ok.md) — source: <https://www.aptologia.com/us/median-income/osage-county-ok>
 - [Osceola, MO Population 2025: 1,012](us-population-osceola-mo.md) — source: <https://www.aptologia.com/us/population/osceola-mo>
@@ -476,61 +952,123 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Panguitch, UT Population 2025: 1,779](us-population-panguitch-ut.md) — source: <https://www.aptologia.com/us/population/panguitch-ut>
 - [Paradiso Ct, New Smyrna Beach, FL 32168: Homes & Values](us-home-fl-32168-paradiso-ct.md) — source: <https://www.aptologia.com/us/home/fl/32168/paradiso-ct>
 - [Parkside Residences - Houston, TX | Rent from $2,156](us-building-parkside-residences-houston-tx.md) — source: <https://www.aptologia.com/us/building/parkside-residences-houston-tx>
+- [Perry Park, CO Housing Market & Home Prices (2026)](us-home-co-perry-park-housing-market.md) — source: <https://www.aptologia.com/us/home/co/perry-park/housing-market>
+- [Petersburg, IL Housing Market & Home Prices (2026)](us-home-il-petersburg-housing-market.md) — source: <https://www.aptologia.com/us/home/il/petersburg/housing-market>
 - [Pine Ridge CDP (Collier County), FL Housing Market & Home Prices (2026)](us-home-fl-pine-ridge-cdp-collier-county-housing-market.md) — source: <https://www.aptologia.com/us/home/fl/pine-ridge-cdp-collier-county/housing-market>
+- [Pirate Ln, Winter Park, FL 32792: Homes & Values](us-home-fl-32792-pirate-ln.md) — source: <https://www.aptologia.com/us/home/fl/32792/pirate-ln>
+- [Placitas, NM ZIP Code: 87043 (Map)](us-zip-codes-placitas-nm.md) — source: <https://www.aptologia.com/us/zip-codes/placitas-nm>
 - [Plainfield, NH Property Search & Records (Free)](us-home-nh-plainfield-property-search.md) — source: <https://www.aptologia.com/us/home/nh/plainfield/property-search>
 - [Pleasant View, UT Rent Calculator: How Much Can I Afford?](us-rent-calculator-pleasant-view-ut.md) — source: <https://www.aptologia.com/us/rent-calculator/pleasant-view-ut>
 - [Pontotoc County, OK ZIP Codes: Map and List of All 7](us-zip-codes-pontotoc-county-ok.md) — source: <https://www.aptologia.com/us/zip-codes/pontotoc-county-ok>
+- [Portersville, PA ZIP Code: 16051 (Map)](us-zip-codes-portersville-pa.md) — source: <https://www.aptologia.com/us/zip-codes/portersville-pa>
 - [Portsmouth, NH Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-portsmouth-nh.md) — source: <https://www.aptologia.com/us/mortgage-calculator/portsmouth-nh>
+- [Posey County, IN Housing Market & Home Prices (2026)](us-home-in-posey-county-housing-market.md) — source: <https://www.aptologia.com/us/home/in/posey-county/housing-market>
 - [Preservation Dr, Carrabelle, FL 32322: Homes & Values](us-home-fl-32322-preservation-dr.md) — source: <https://www.aptologia.com/us/home/fl/32322/preservation-dr>
+- [Property Taxes in Aberdeen, NJ: over $10,000 a Year](us-property-tax-aberdeen-nj.md) — source: <https://www.aptologia.com/us/property-tax/aberdeen-nj>
+- [Property Taxes in Anderson, AL: $685 a Year (0.23%)](us-property-tax-anderson-al.md) — source: <https://www.aptologia.com/us/property-tax/anderson-al>
+- [Property Taxes in Arcata, CA: $2,896 a Year (0.60%)](us-property-tax-arcata-ca.md) — source: <https://www.aptologia.com/us/property-tax/arcata-ca>
 - [Property Taxes in Bartonsville, MD: $5,568 a Year (0.90%)](us-property-tax-bartonsville-md.md) — source: <https://www.aptologia.com/us/property-tax/bartonsville-md>
+- [Property Taxes in Beatrice, AL: $199 a Year (0.25%)](us-property-tax-beatrice-al.md) — source: <https://www.aptologia.com/us/property-tax/beatrice-al>
 - [Property Taxes in Belfast, PA: $3,519 a Year (1.31%)](us-property-tax-belfast-pa.md) — source: <https://www.aptologia.com/us/property-tax/belfast-pa>
 - [Property Taxes in Benton Heights, MI: $1,383 a Year (1.42%)](us-property-tax-benton-heights-mi.md) — source: <https://www.aptologia.com/us/property-tax/benton-heights-mi>
+- [Property Taxes in Brandon, IA: $1,288 a Year (1.13%)](us-property-tax-brandon-ia.md) — source: <https://www.aptologia.com/us/property-tax/brandon-ia>
+- [Property Taxes in Brooksville, KY: $1,283 a Year (1.51%)](us-property-tax-brooksville-ky.md) — source: <https://www.aptologia.com/us/property-tax/brooksville-ky>
+- [Property Taxes in Buckingham, PA: $7,628 a Year (1.08%)](us-property-tax-buckingham-pa.md) — source: <https://www.aptologia.com/us/property-tax/buckingham-pa>
 - [Property Taxes in Candler-McAfee, GA: $2,174 a Year (0.84%)](us-property-tax-candler-mcafee-ga.md) — source: <https://www.aptologia.com/us/property-tax/candler-mcafee-ga>
 - [Property Taxes in Carlton, GA: $2,033 a Year (1.17%)](us-property-tax-carlton-ga.md) — source: <https://www.aptologia.com/us/property-tax/carlton-ga>
+- [Property Taxes in Carrollton, IL: $1,881 a Year (1.65%)](us-property-tax-carrollton-il.md) — source: <https://www.aptologia.com/us/property-tax/carrollton-il>
+- [Property Taxes in Chimayo, NM: $822 a Year (0.36%)](us-property-tax-chimayo-nm.md) — source: <https://www.aptologia.com/us/property-tax/chimayo-nm>
 - [Property Taxes in Coronado, CA: over $10,000 a Year](us-property-tax-coronado-ca.md) — source: <https://www.aptologia.com/us/property-tax/coronado-ca>
+- [Property Taxes in Delta, OH: $2,461 a Year (1.48%)](us-property-tax-delta-oh.md) — source: <https://www.aptologia.com/us/property-tax/delta-oh>
+- [Property Taxes in Diller, NE: $1,293 a Year (1.62%)](us-property-tax-diller-ne.md) — source: <https://www.aptologia.com/us/property-tax/diller-ne>
 - [Property Taxes in Dixfield, ME: $2,400 a Year (1.40%)](us-property-tax-dixfield-me.md) — source: <https://www.aptologia.com/us/property-tax/dixfield-me>
 - [Property Taxes in Fremont, CA: $9,190 a Year (0.65%)](us-property-tax-fremont-ca.md) — source: <https://www.aptologia.com/us/property-tax/fremont-ca>
 - [Property Taxes in Gladstone, MO: $2,477 a Year (1.07%)](us-property-tax-gladstone-mo.md) — source: <https://www.aptologia.com/us/property-tax/gladstone-mo>
+- [Property Taxes in Gonzales, CA: $3,890 a Year (0.63%)](us-property-tax-gonzales-ca.md) — source: <https://www.aptologia.com/us/property-tax/gonzales-ca>
+- [Property Taxes in Granville County, NC: $1,664 a Year (0.67%)](us-property-tax-granville-county-nc.md) — source: <https://www.aptologia.com/us/property-tax/granville-county-nc>
 - [Property Taxes in Harleysville, PA: $5,781 a Year (1.36%)](us-property-tax-harleysville-pa.md) — source: <https://www.aptologia.com/us/property-tax/harleysville-pa>
 - [Property Taxes in Hialeah Gardens, FL: $2,225 a Year (0.65%)](us-property-tax-hialeah-gardens-fl.md) — source: <https://www.aptologia.com/us/property-tax/hialeah-gardens-fl>
 - [Property Taxes in Jet, OK: $648 a Year (0.78%)](us-property-tax-jet-ok.md) — source: <https://www.aptologia.com/us/property-tax/jet-ok>
+- [Property Taxes in La Grange, KY: $2,707 a Year (0.96%)](us-property-tax-la-grange-ky.md) — source: <https://www.aptologia.com/us/property-tax/la-grange-ky>
 - [Property Taxes in La Palma, CA: $5,959 a Year (0.61%)](us-property-tax-la-palma-ca.md) — source: <https://www.aptologia.com/us/property-tax/la-palma-ca>
 - [Property Taxes in La Vista, NE: $4,419 a Year (1.69%)](us-property-tax-la-vista-ne.md) — source: <https://www.aptologia.com/us/property-tax/la-vista-ne>
 - [Property Taxes in Lake Camelot, WI: $4,735 a Year (1.52%)](us-property-tax-lake-camelot-wi.md) — source: <https://www.aptologia.com/us/property-tax/lake-camelot-wi>
+- [Property Taxes in Lake Grove, NY: over $10,000 a Year](us-property-tax-lake-grove-ny.md) — source: <https://www.aptologia.com/us/property-tax/lake-grove-ny>
+- [Property Taxes in Lake Royale, NC: $1,604 a Year (0.57%)](us-property-tax-lake-royale-nc.md) — source: <https://www.aptologia.com/us/property-tax/lake-royale-nc>
+- [Property Taxes in Lazy Y U, AZ: $1,750 a Year (0.35%)](us-property-tax-lazy-y-u-az.md) — source: <https://www.aptologia.com/us/property-tax/lazy-y-u-az>
+- [Property Taxes in Loyola, CA: over $10,000 a Year](us-property-tax-loyola-ca.md) — source: <https://www.aptologia.com/us/property-tax/loyola-ca>
+- [Property Taxes in Maria Stein, OH: $3,345 a Year (0.99%)](us-property-tax-maria-stein-oh.md) — source: <https://www.aptologia.com/us/property-tax/maria-stein-oh>
 - [Property Taxes in McCook, NE: $1,786 a Year (1.16%)](us-property-tax-mccook-ne.md) — source: <https://www.aptologia.com/us/property-tax/mccook-ne>
+- [Property Taxes in Miami, OK: $772 a Year (0.72%)](us-property-tax-miami-ok.md) — source: <https://www.aptologia.com/us/property-tax/miami-ok>
+- [Property Taxes in Mongo, IN: $486 a Year (0.50%)](us-property-tax-mongo-in.md) — source: <https://www.aptologia.com/us/property-tax/mongo-in>
+- [Property Taxes in Montrose-Ghent, OH: $7,400 a Year (1.36%)](us-property-tax-montrose-ghent-oh.md) — source: <https://www.aptologia.com/us/property-tax/montrose-ghent-oh>
 - [Property Taxes in Munhall, PA: $2,339 a Year (1.77%)](us-property-tax-munhall-pa.md) — source: <https://www.aptologia.com/us/property-tax/munhall-pa>
 - [Property Taxes in New Salisbury, IN: $975 a Year (0.54%)](us-property-tax-new-salisbury-in.md) — source: <https://www.aptologia.com/us/property-tax/new-salisbury-in>
+- [Property Taxes in North Hopewell, PA: $4,447 a Year (1.42%)](us-property-tax-north-hopewell-pa.md) — source: <https://www.aptologia.com/us/property-tax/north-hopewell-pa>
+- [Property Taxes in North La Junta, CO: $344 a Year (0.28%)](us-property-tax-north-la-junta-co.md) — source: <https://www.aptologia.com/us/property-tax/north-la-junta-co>
 - [Property Taxes in Ocala Estates, FL: $1,046 a Year (0.68%)](us-property-tax-ocala-estates-fl.md) — source: <https://www.aptologia.com/us/property-tax/ocala-estates-fl>
 - [Property Taxes in Orleans, NE: $1,103 a Year (1.71%)](us-property-tax-orleans-ne.md) — source: <https://www.aptologia.com/us/property-tax/orleans-ne>
+- [Property Taxes in Osyka, MS: $683 a Year (0.80%)](us-property-tax-osyka-ms.md) — source: <https://www.aptologia.com/us/property-tax/osyka-ms>
+- [Property Taxes in Park River, ND: $1,921 a Year (1.46%)](us-property-tax-park-river-nd.md) — source: <https://www.aptologia.com/us/property-tax/park-river-nd>
 - [Property Taxes in Pleasant Valley, OR: $3,480 a Year (0.71%)](us-property-tax-pleasant-valley-or.md) — source: <https://www.aptologia.com/us/property-tax/pleasant-valley-or>
+- [Property Taxes in Prosper, TX: over $10,000 a Year](us-property-tax-prosper-tx.md) — source: <https://www.aptologia.com/us/property-tax/prosper-tx>
+- [Property Taxes in Rensselaer, MO: $1,491 a Year (0.78%)](us-property-tax-rensselaer-mo.md) — source: <https://www.aptologia.com/us/property-tax/rensselaer-mo>
 - [Property Taxes in Richland County, MT: $1,934 a Year (0.74%)](us-property-tax-richland-county-mt.md) — source: <https://www.aptologia.com/us/property-tax/richland-county-mt>
 - [Property Taxes in Rio Rancho Estates, NM: $946 a Year (0.62%)](us-property-tax-rio-rancho-estates-nm.md) — source: <https://www.aptologia.com/us/property-tax/rio-rancho-estates-nm>
+- [Property Taxes in Schuylkill Haven, PA: $1,766 a Year (1.33%)](us-property-tax-schuylkill-haven-pa.md) — source: <https://www.aptologia.com/us/property-tax/schuylkill-haven-pa>
+- [Property Taxes in Shickshinny, PA: $1,361 a Year (1.60%)](us-property-tax-shickshinny-pa.md) — source: <https://www.aptologia.com/us/property-tax/shickshinny-pa>
+- [Property Taxes in Sienna, TX: over $10,000 a Year](us-property-tax-sienna-tx.md) — source: <https://www.aptologia.com/us/property-tax/sienna-tx>
+- [Property Taxes in Sugarmill Woods, FL: $2,220 a Year (0.67%)](us-property-tax-sugarmill-woods-fl.md) — source: <https://www.aptologia.com/us/property-tax/sugarmill-woods-fl>
+- [Property Taxes in Tainter, WI: $3,938 a Year (1.32%)](us-property-tax-tainter-wi.md) — source: <https://www.aptologia.com/us/property-tax/tainter-wi>
+- [Property Taxes in Thornapple, MI: $3,499 a Year (1.25%)](us-property-tax-thornapple-mi.md) — source: <https://www.aptologia.com/us/property-tax/thornapple-mi>
+- [Property Taxes in Tilden, TX: $350 a Year](us-property-tax-tilden-tx.md) — source: <https://www.aptologia.com/us/property-tax/tilden-tx>
 - [Property Taxes in Umatilla County, OR: $2,557 a Year (0.90%)](us-property-tax-umatilla-county-or.md) — source: <https://www.aptologia.com/us/property-tax/umatilla-county-or>
 - [Property Taxes in Verona, MS: $589 a Year (0.50%)](us-property-tax-verona-ms.md) — source: <https://www.aptologia.com/us/property-tax/verona-ms>
 - [Property Taxes in Westchester County, NY: over $10,000 a Year](us-property-tax-westchester-county-ny.md) — source: <https://www.aptologia.com/us/property-tax/westchester-county-ny>
 - [Property Taxes in Westport, OK: $1,486 a Year (0.59%)](us-property-tax-westport-ok.md) — source: <https://www.aptologia.com/us/property-tax/westport-ok>
+- [Property Taxes in Wheaton, MD: $4,254 a Year (0.85%)](us-property-tax-wheaton-md.md) — source: <https://www.aptologia.com/us/property-tax/wheaton-md>
 - [Property Taxes in Wildwood, MO: $6,164 a Year (1.24%)](us-property-tax-wildwood-mo.md) — source: <https://www.aptologia.com/us/property-tax/wildwood-mo>
+- [Property Taxes in Winthrop Town, MA: $6,355 a Year (0.98%)](us-property-tax-winthrop-town-ma.md) — source: <https://www.aptologia.com/us/property-tax/winthrop-town-ma>
+- [Quail Hollow Dr, Merritt Island, FL 32953: Homes & Values](us-home-fl-32953-quail-hollow-dr.md) — source: <https://www.aptologia.com/us/home/fl/32953/quail-hollow-dr>
+- [Rebadam Ln, Southampton, NY 11968: Homes & Values](us-home-ny-11968-rebadam-ln.md) — source: <https://www.aptologia.com/us/home/ny/11968/rebadam-ln>
 - [Red Wing, MN Rent Calculator: How Much Can I Afford?](us-rent-calculator-red-wing-mn.md) — source: <https://www.aptologia.com/us/rent-calculator/red-wing-mn>
+- [Reservoir Rd, Staatsburg, NY 12580: Homes & Values](us-home-ny-12580-reservoir-rd.md) — source: <https://www.aptologia.com/us/home/ny/12580/reservoir-rd>
 - [Riverside, NY Population 2025: 420](us-population-riverside-steuben-county-ny.md) — source: <https://www.aptologia.com/us/population/riverside-steuben-county-ny>
+- [Rock Hill, NY Median Household Income: $112,344](us-median-income-rock-hill-ny.md) — source: <https://www.aptologia.com/us/median-income/rock-hill-ny>
 - [Rockwall, TX Rent Calculator: How Much Can I Afford?](us-rent-calculator-rockwall-tx.md) — source: <https://www.aptologia.com/us/rent-calculator/rockwall-tx>
+- [Roseau County, MN ZIP Codes: Map and List of All 7](us-zip-codes-roseau-county-mn.md) — source: <https://www.aptologia.com/us/zip-codes/roseau-county-mn>
 - [Royston, GA Median Household Income: $34,435](us-median-income-royston-ga.md) — source: <https://www.aptologia.com/us/median-income/royston-ga>
+- [Rush County, KS Housing Market & Home Prices (2026)](us-home-ks-rush-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ks/rush-county/housing-market>
 - [S Fleming St, Sebastian, FL 32958: Homes & Values](us-home-fl-32958-s-fleming-st.md) — source: <https://www.aptologia.com/us/home/fl/32958/s-fleming-st>
+- [S Moody Ave, Tampa, FL 33609: Homes & Values](us-home-fl-33609-s-moody-ave.md) — source: <https://www.aptologia.com/us/home/fl/33609/s-moody-ave>
+- [S Ocean Ave, Freeport, NY 11520: Homes & Values](us-home-ny-11520-s-ocean-ave.md) — source: <https://www.aptologia.com/us/home/ny/11520/s-ocean-ave>
 - [SE Duane Ln, Lake City, FL 32025: Homes & Values](us-home-fl-32025-se-duane-ln.md) — source: <https://www.aptologia.com/us/home/fl/32025/se-duane-ln>
+- [SE Prestwick Ter, Jupiter, FL 33469: Homes & Values](us-home-fl-33469-se-prestwick-ter.md) — source: <https://www.aptologia.com/us/home/fl/33469/se-prestwick-ter>
 - [SR 200, Fernandina Beach, FL 32034: Homes & Values](us-home-fl-32034-sr-200.md) — source: <https://www.aptologia.com/us/home/fl/32034/sr-200>
 - [SW 127th Ave, Cooper City, FL 33330: Homes & Values](us-home-fl-33330-sw-127th-ave.md) — source: <https://www.aptologia.com/us/home/fl/33330/sw-127th-ave>
+- [SW Spruce Rd, Lake City, FL 32024: Homes & Values](us-home-fl-32024-sw-spruce-rd.md) — source: <https://www.aptologia.com/us/home/fl/32024/sw-spruce-rd>
 - [Sac County, IA ZIP Codes: Map and List of All 8](us-zip-codes-sac-county-ia.md) — source: <https://www.aptologia.com/us/zip-codes/sac-county-ia>
 - [Salem, NC Population: 2,377](us-population-salem-nc.md) — source: <https://www.aptologia.com/us/population/salem-nc>
 - [Salt Springville Rd, Cherry Valley, NY 13320: Homes & Values](us-home-ny-13320-salt-springville-rd.md) — source: <https://www.aptologia.com/us/home/ny/13320/salt-springville-rd>
 - [San Lorenzo, CA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-san-lorenzo-ca.md) — source: <https://www.aptologia.com/us/mortgage-calculator/san-lorenzo-ca>
+- [Sanpete County, UT Population 2025: 31,453](us-population-sanpete-county-ut.md) — source: <https://www.aptologia.com/us/population/sanpete-county-ut>
 - [Santa Barbara, CA Housing Market & Home Prices (2026)](us-home-ca-santa-barbara-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/santa-barbara/housing-market>
+- [Saranac, NY Rent Calculator: How Much Can I Afford?](us-rent-calculator-saranac-ny.md) — source: <https://www.aptologia.com/us/rent-calculator/saranac-ny>
+- [Schley County, GA Rent Calculator: How Much Can I Afford?](us-rent-calculator-schley-county-ga.md) — source: <https://www.aptologia.com/us/rent-calculator/schley-county-ga>
+- [Scranton, SC Population 2025: 653](us-population-scranton-sc.md) — source: <https://www.aptologia.com/us/population/scranton-sc>
 - [Severn, MD Median Household Income: $134,423](us-median-income-severn-md.md) — source: <https://www.aptologia.com/us/median-income/severn-md>
 - [Severn, MD Rent Calculator: How Much Can I Afford?](us-rent-calculator-severn-md.md) — source: <https://www.aptologia.com/us/rent-calculator/severn-md>
+- [Shady Cv Ln, Sag Harbor, NY 11963: Homes & Values](us-home-ny-11963-shady-cv-ln.md) — source: <https://www.aptologia.com/us/home/ny/11963/shady-cv-ln>
 - [Shawnee, KS Median Household Income: $109,940](us-median-income-shawnee-ks.md) — source: <https://www.aptologia.com/us/median-income/shawnee-ks>
 - [Sheldon, SC Property Tax Rate & Calculator (2026)](us-home-sc-sheldon-property-tax.md) — source: <https://www.aptologia.com/us/home/sc/sheldon/property-tax>
 - [Simpson County, KY Population 2025: 20,788](us-population-simpson-county-ky.md) — source: <https://www.aptologia.com/us/population/simpson-county-ky>
+- [Smyrna, DE Rent Calculator: How Much Can I Afford?](us-rent-calculator-smyrna-de.md) — source: <https://www.aptologia.com/us/rent-calculator/smyrna-de>
+- [South El Monte, CA Property Search & Records (Free)](us-home-ca-south-el-monte-property-search.md) — source: <https://www.aptologia.com/us/home/ca/south-el-monte/property-search>
 - [South Plainfield, NJ Housing Market & Home Prices (2026)](us-home-nj-south-plainfield-housing-market.md) — source: <https://www.aptologia.com/us/home/nj/south-plainfield/housing-market>
 - [South Williamsport, PA ZIP Code: 17702 (Map)](us-zip-codes-south-williamsport-pa.md) — source: <https://www.aptologia.com/us/zip-codes/south-williamsport-pa>
+- [South Windsor, CT Rent Calculator: How Much Can I Afford?](us-rent-calculator-south-windsor-ct.md) — source: <https://www.aptologia.com/us/rent-calculator/south-windsor-ct>
 - [Sparta, NC Housing Market & Home Prices (2026)](us-home-nc-sparta-housing-market.md) — source: <https://www.aptologia.com/us/home/nc/sparta/housing-market>
+- [Spokane, LA Population: 442](us-population-spokane-la.md) — source: <https://www.aptologia.com/us/population/spokane-la>
 - [Spring City, UT ZIP Code: 84662 (Map)](us-zip-codes-spring-city-ut.md) — source: <https://www.aptologia.com/us/zip-codes/spring-city-ut>
 - [St. Charles Parish, LA Median Household Income: $80,897](us-median-income-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/median-income/st-charles-parish-la>
 - [St. Helen, MI Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-st-helen-mi.md) — source: <https://www.aptologia.com/us/mortgage-calculator/st-helen-mi>
@@ -539,66 +1077,128 @@ Open US housing, income, tax and demographic data briefs from Aptologia (CC BY 4
 - [Steep Falls, ME Population: 1,861](us-population-steep-falls-me.md) — source: <https://www.aptologia.com/us/population/steep-falls-me>
 - [Sturgis, SD ZIP Code: 57785 (Map)](us-zip-codes-sturgis-sd.md) — source: <https://www.aptologia.com/us/zip-codes/sturgis-sd>
 - [Suburbs of Fairview, TX: 45 Cities by Distance and Rent](us-suburbs-fairview-tx.md) — source: <https://www.aptologia.com/us/suburbs/fairview-tx>
+- [Suburbs of Lantana, FL: 39 Cities by Distance and Rent](us-suburbs-lantana-fl.md) — source: <https://www.aptologia.com/us/suburbs/lantana-fl>
 - [Suburbs of Niskayuna, NY: 35 Cities by Distance and Rent](us-suburbs-niskayuna-ny.md) — source: <https://www.aptologia.com/us/suburbs/niskayuna-ny>
 - [Suburbs of Ottawa, KS: 14 Cities by Distance and Rent](us-suburbs-ottawa-ks.md) — source: <https://www.aptologia.com/us/suburbs/ottawa-ks>
+- [Suburbs of West Little River, FL: 45 Cities by Distance and Rent](us-suburbs-west-little-river-fl.md) — source: <https://www.aptologia.com/us/suburbs/west-little-river-fl>
 - [Sullivan, IL Population 2025: 4,310](us-population-sullivan-il.md) — source: <https://www.aptologia.com/us/population/sullivan-il>
 - [Sunnyside, WA Median Household Income: $60,923](us-median-income-sunnyside-wa.md) — source: <https://www.aptologia.com/us/median-income/sunnyside-wa>
 - [Sutton, MA Rent Calculator: How Much Can I Afford?](us-rent-calculator-sutton-ma.md) — source: <https://www.aptologia.com/us/rent-calculator/sutton-ma>
+- [Talladega, AL Housing Market & Home Prices (2026)](us-home-al-talladega-housing-market.md) — source: <https://www.aptologia.com/us/home/al/talladega/housing-market>
 - [Tamarind Dr, Pace, FL 32571: Homes & Values](us-home-fl-32571-tamarind-dr.md) — source: <https://www.aptologia.com/us/home/fl/32571/tamarind-dr>
 - [Taylors, SC ZIP Code: 29687 (Map)](us-zip-codes-taylors-sc.md) — source: <https://www.aptologia.com/us/zip-codes/taylors-sc>
 - [The Dawson Apartments, Houston, TX: Rent & Availability](us-building-the-dawson-houston-tx.md) — source: <https://www.aptologia.com/us/building/the-dawson-houston-tx>
 - [Thruston, KY Population: 2,581](us-population-thruston-ky.md) — source: <https://www.aptologia.com/us/population/thruston-ky>
+- [Titusville, PA Housing Market & Home Prices (2026)](us-home-pa-titusville-housing-market.md) — source: <https://www.aptologia.com/us/home/pa/titusville/housing-market>
 - [Toftrees, PA ZIP Code: 16803 (Map)](us-zip-codes-toftrees-pa.md) — source: <https://www.aptologia.com/us/zip-codes/toftrees-pa>
+- [Toms Brook, VA Population 2025: 285](us-population-toms-brook-va.md) — source: <https://www.aptologia.com/us/population/toms-brook-va>
 - [Tonganoxie, KS Population 2025: 6,208](us-population-tonganoxie-ks.md) — source: <https://www.aptologia.com/us/population/tonganoxie-ks>
+- [Tower St, Titusville, FL 32796: Homes & Values](us-home-fl-32796-tower-st.md) — source: <https://www.aptologia.com/us/home/fl/32796/tower-st>
 - [Towns County, GA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-towns-county-ga.md) — source: <https://www.aptologia.com/us/mortgage-calculator/towns-county-ga>
 - [Treehaven Dr, Spring Hill, FL 34606: Homes & Values](us-home-fl-34606-treehaven-dr.md) — source: <https://www.aptologia.com/us/home/fl/34606/treehaven-dr>
+- [Trillium Blvd, Brooksville, FL 34604: Homes & Values](us-home-fl-34604-trillium-blvd.md) — source: <https://www.aptologia.com/us/home/fl/34604/trillium-blvd>
 - [Tunnelton, WV Population 2025: 296](us-population-tunnelton-wv.md) — source: <https://www.aptologia.com/us/population/tunnelton-wv>
 - [Union County, SD Rent Calculator: How Much Can I Afford?](us-rent-calculator-union-county-sd.md) — source: <https://www.aptologia.com/us/rent-calculator/union-county-sd>
 - [Unionville, NC ZIP Code: 28110 (Map)](us-zip-codes-unionville-nc.md) — source: <https://www.aptologia.com/us/zip-codes/unionville-nc>
+- [Upper Providence, PA Median Household Income: $150,563](us-median-income-upper-providence-pa.md) — source: <https://www.aptologia.com/us/median-income/upper-providence-pa>
+- [Vail, AZ Median Household Income: $130,904](us-median-income-vail-az.md) — source: <https://www.aptologia.com/us/median-income/vail-az>
 - [Vails Gate, NY Median Household Income: $70,688](us-median-income-vails-gate-ny.md) — source: <https://www.aptologia.com/us/median-income/vails-gate-ny>
+- [Valley View, PA ZIP Code: 17983 (Map)](us-zip-codes-valley-view-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/zip-codes/valley-view-schuylkill-county-pa>
 - [Van Dyne, WI Property Search & Records (Free)](us-home-wi-van-dyne-property-search.md) — source: <https://www.aptologia.com/us/home/wi/van-dyne/property-search>
 - [Velva, ND Housing Market & Home Prices (2026)](us-home-nd-velva-housing-market.md) — source: <https://www.aptologia.com/us/home/nd/velva/housing-market>
 - [Vernon, NY Housing Market & Home Prices (2026)](us-home-ny-vernon-housing-market.md) — source: <https://www.aptologia.com/us/home/ny/vernon/housing-market>
+- [Vernon, WI Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-vernon-wi.md) — source: <https://www.aptologia.com/us/mortgage-calculator/vernon-wi>
+- [Vetter Ln, Pine Bush, NY 12566: Homes & Values](us-home-ny-12566-vetter-ln.md) — source: <https://www.aptologia.com/us/home/ny/12566/vetter-ln>
+- [Villa Angelo Blvd, Saint Cloud, FL 34769: Homes & Values](us-home-fl-34769-villa-angelo-blvd.md) — source: <https://www.aptologia.com/us/home/fl/34769/villa-angelo-blvd>
 - [Volney, NY Median Household Income: $74,848](us-median-income-volney-ny.md) — source: <https://www.aptologia.com/us/median-income/volney-ny>
 - [W Ames Rd, Canajoharie, NY 13317: Homes & Values](us-home-ny-13317-w-ames-rd.md) — source: <https://www.aptologia.com/us/home/ny/13317/w-ames-rd>
+- [W Marjory Ave, Tampa, FL 33606: Homes & Values](us-home-fl-33606-w-marjory-ave.md) — source: <https://www.aptologia.com/us/home/fl/33606/w-marjory-ave>
+- [Wade, MS Population: 1,183](us-population-wade-ms.md) — source: <https://www.aptologia.com/us/population/wade-ms>
+- [Wadena, MN ZIP Code: 56482 (Map)](us-zip-codes-wadena-mn.md) — source: <https://www.aptologia.com/us/zip-codes/wadena-mn>
 - [Wahneta, FL Median Household Income: $46,598](us-median-income-wahneta-fl.md) — source: <https://www.aptologia.com/us/median-income/wahneta-fl>
 - [Walton County, FL Median Household Income: $81,986](us-median-income-walton-county-fl.md) — source: <https://www.aptologia.com/us/median-income/walton-county-fl>
 - [Warren Ln, Great Meadows, NJ 07838: Homes & Values](us-home-nj-07838-warren-ln.md) — source: <https://www.aptologia.com/us/home/nj/07838/warren-ln>
+- [Washington County, IA Housing Market & Home Prices (2026)](us-home-ia-washington-county-housing-market.md) — source: <https://www.aptologia.com/us/home/ia/washington-county/housing-market>
+- [Wayne, NJ Median Household Income: $153,056](us-median-income-wayne-nj.md) — source: <https://www.aptologia.com/us/median-income/wayne-nj>
+- [Webster, SD Housing Market & Home Prices (2026)](us-home-sd-webster-housing-market.md) — source: <https://www.aptologia.com/us/home/sd/webster/housing-market>
+- [Weddington, NC Housing Market & Home Prices (2026)](us-home-nc-weddington-housing-market.md) — source: <https://www.aptologia.com/us/home/nc/weddington/housing-market>
+- [Wellston, MI Population: 353](us-population-wellston-mi.md) — source: <https://www.aptologia.com/us/population/wellston-mi>
+- [West Brookfield, MA ZIP Code: 01585 (Map)](us-zip-codes-west-brookfield-ma.md) — source: <https://www.aptologia.com/us/zip-codes/west-brookfield-ma>
 - [West Freehold, NJ Rent Calculator: How Much Can I Afford?](us-rent-calculator-west-freehold-nj.md) — source: <https://www.aptologia.com/us/rent-calculator/west-freehold-nj>
 - [West Vincent, PA Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-west-vincent-pa.md) — source: <https://www.aptologia.com/us/mortgage-calculator/west-vincent-pa>
+- [Westport, IN ZIP Code: 47283 (Map)](us-zip-codes-westport-in.md) — source: <https://www.aptologia.com/us/zip-codes/westport-in>
+- [Whiteville, NC Population 2025: 4,765](us-population-whiteville-nc.md) — source: <https://www.aptologia.com/us/population/whiteville-nc>
+- [Wilbur Rd, Pleasant Valley, NY 12569: Homes & Values](us-home-ny-12569-wilbur-rd.md) — source: <https://www.aptologia.com/us/home/ny/12569/wilbur-rd>
+- [Wildflower Ln, Crawfordville, FL 32327: Homes & Values](us-home-fl-32327-wildflower-ln.md) — source: <https://www.aptologia.com/us/home/fl/32327/wildflower-ln>
+- [Williams Rd, Tampa, FL 33610: Homes & Values](us-home-fl-33610-williams-rd.md) — source: <https://www.aptologia.com/us/home/fl/33610/williams-rd>
+- [Willowbrook, IL Property Search & Records (Free)](us-home-il-willowbrook-property-search.md) — source: <https://www.aptologia.com/us/home/il/willowbrook/property-search>
+- [Windy Hills, KY Population 2025: 2,476](us-population-windy-hills-ky.md) — source: <https://www.aptologia.com/us/population/windy-hills-ky>
 - [Winsom Ave, Port Charlotte, FL 33948: Homes & Values](us-home-fl-33948-winsom-ave.md) — source: <https://www.aptologia.com/us/home/fl/33948/winsom-ave>
+- [Woodlawn, VA ZIP Code: 24381 (Map)](us-zip-codes-woodlawn-va.md) — source: <https://www.aptologia.com/us/zip-codes/woodlawn-va>
 - [Woodoak Dr, Baldwin, NY 11510: Homes & Values](us-home-ny-11510-woodoak-dr.md) — source: <https://www.aptologia.com/us/home/ny/11510/woodoak-dr>
+- [Woodpine Ln, Sarasota, FL 34231: Homes & Values](us-home-fl-34231-woodpine-ln.md) — source: <https://www.aptologia.com/us/home/fl/34231/woodpine-ln>
 - [Woodson, IL ZIP Code: 62695 (Map)](us-zip-codes-woodson-il.md) — source: <https://www.aptologia.com/us/zip-codes/woodson-il>
 - [Wylie, TX Property Search & Records (Free)](us-home-tx-wylie-property-search.md) — source: <https://www.aptologia.com/us/home/tx/wylie/property-search>
+- [ZIP 06712 (CT) Housing Market & Home Prices (2026)](us-home-ct-06712-housing-market.md) — source: <https://www.aptologia.com/us/home/ct/06712/housing-market>
+- [ZIP 07079 (NJ) Housing Market & Home Prices (2026)](us-home-nj-07079-housing-market.md) — source: <https://www.aptologia.com/us/home/nj/07079/housing-market>
 - [ZIP 10990 (Warwick, NY) Housing Market & Home Prices (2026)](us-home-ny-10990-housing-market.md) — source: <https://www.aptologia.com/us/home/ny/10990/housing-market>
+- [ZIP 12150 (NY) Housing Market & Home Prices (2026)](us-home-ny-12150-housing-market.md) — source: <https://www.aptologia.com/us/home/ny/12150/housing-market>
+- [ZIP 12566 (Walker Valley, NY) Housing Market & Home Prices (2026)](us-home-ny-12566-housing-market.md) — source: <https://www.aptologia.com/us/home/ny/12566/housing-market>
 - [ZIP 15484 (PA) Property Tax Rate & Calculator (2026)](us-home-pa-15484-property-tax.md) — source: <https://www.aptologia.com/us/home/pa/15484/property-tax>
+- [ZIP 18452 (Blakely, PA) Housing Market & Home Prices (2026)](us-home-pa-18452-housing-market.md) — source: <https://www.aptologia.com/us/home/pa/18452/housing-market>
 - [ZIP 19904 (Dover, DE) Housing Market & Home Prices (2026)](us-home-de-19904-housing-market.md) — source: <https://www.aptologia.com/us/home/de/19904/housing-market>
+- [ZIP 20009 (Washington, DC) Housing Market & Home Prices (2026)](us-home-dc-20009-housing-market.md) — source: <https://www.aptologia.com/us/home/dc/20009/housing-market>
 - [ZIP 23071 (VA) Housing Market & Home Prices (2026)](us-home-va-23071-housing-market.md) — source: <https://www.aptologia.com/us/home/va/23071/housing-market>
+- [ZIP 24019 (Hollins, VA) Housing Market & Home Prices (2026)](us-home-va-24019-housing-market.md) — source: <https://www.aptologia.com/us/home/va/24019/housing-market>
+- [ZIP 24151 (Rocky Mount, VA) Housing Market & Home Prices (2026)](us-home-va-24151-housing-market.md) — source: <https://www.aptologia.com/us/home/va/24151/housing-market>
 - [ZIP 25286 (WV) Housing Market & Home Prices (2026)](us-home-wv-25286-housing-market.md) — source: <https://www.aptologia.com/us/home/wv/25286/housing-market>
 - [ZIP 26133 (WV) Housing Market & Home Prices (2026)](us-home-wv-26133-housing-market.md) — source: <https://www.aptologia.com/us/home/wv/26133/housing-market>
+- [ZIP 27587 (Wake Forest, NC) Housing Market & Home Prices (2026)](us-home-nc-27587-housing-market.md) — source: <https://www.aptologia.com/us/home/nc/27587/housing-market>
+- [ZIP 28585 (Trenton, NC) Housing Market & Home Prices (2026)](us-home-nc-28585-housing-market.md) — source: <https://www.aptologia.com/us/home/nc/28585/housing-market>
 - [ZIP 31321 (Pembroke, GA) Housing Market & Home Prices (2026)](us-home-ga-31321-housing-market.md) — source: <https://www.aptologia.com/us/home/ga/31321/housing-market>
 - [ZIP 35079 (Hayden, AL) Housing Market & Home Prices (2026)](us-home-al-35079-housing-market.md) — source: <https://www.aptologia.com/us/home/al/35079/housing-market>
 - [ZIP 37419 (Chattanooga, TN) Housing Market & Home Prices (2026)](us-home-tn-37419-housing-market.md) — source: <https://www.aptologia.com/us/home/tn/37419/housing-market>
+- [ZIP 38558 (Fairfield Glade, TN) Housing Market & Home Prices (2026)](us-home-tn-38558-housing-market.md) — source: <https://www.aptologia.com/us/home/tn/38558/housing-market>
 - [ZIP 38833 (Burnsville, MS) Housing Market & Home Prices (2026)](us-home-ms-38833-housing-market.md) — source: <https://www.aptologia.com/us/home/ms/38833/housing-market>
+- [ZIP 40737 (KY) Housing Market & Home Prices (2026)](us-home-ky-40737-housing-market.md) — source: <https://www.aptologia.com/us/home/ky/40737/housing-market>
+- [ZIP 42049 (Hazel, KY) Housing Market & Home Prices (2026)](us-home-ky-42049-housing-market.md) — source: <https://www.aptologia.com/us/home/ky/42049/housing-market>
 - [ZIP 43787 (Stockport, OH) Housing Market & Home Prices (2026)](us-home-oh-43787-housing-market.md) — source: <https://www.aptologia.com/us/home/oh/43787/housing-market>
 - [ZIP 45011 (Hamilton, OH) Housing Market & Home Prices (2026)](us-home-oh-45011-housing-market.md) — source: <https://www.aptologia.com/us/home/oh/45011/housing-market>
 - [ZIP 46815 (Fort Wayne, IN) Housing Market & Home Prices (2026)](us-home-in-46815-housing-market.md) — source: <https://www.aptologia.com/us/home/in/46815/housing-market>
 - [ZIP 48042 (MI) Housing Market & Home Prices (2026)](us-home-mi-48042-housing-market.md) — source: <https://www.aptologia.com/us/home/mi/48042/housing-market>
+- [ZIP 49635 (Frankfort, MI) Housing Market & Home Prices (2026)](us-home-mi-49635-housing-market.md) — source: <https://www.aptologia.com/us/home/mi/49635/housing-market>
+- [ZIP 49665 (Marion, MI) Housing Market & Home Prices (2026)](us-home-mi-49665-housing-market.md) — source: <https://www.aptologia.com/us/home/mi/49665/housing-market>
+- [ZIP 52594 (Unionville, IA) Housing Market & Home Prices (2026)](us-home-ia-52594-housing-market.md) — source: <https://www.aptologia.com/us/home/ia/52594/housing-market>
 - [ZIP 54854 (WI) Housing Market & Home Prices (2026)](us-home-wi-54854-housing-market.md) — source: <https://www.aptologia.com/us/home/wi/54854/housing-market>
+- [ZIP 56296 (Wheaton, MN) Housing Market & Home Prices (2026)](us-home-mn-56296-housing-market.md) — source: <https://www.aptologia.com/us/home/mn/56296/housing-market>
+- [ZIP 59425 (Conrad, MT) Housing Market & Home Prices (2026)](us-home-mt-59425-housing-market.md) — source: <https://www.aptologia.com/us/home/mt/59425/housing-market>
 - [ZIP 60918 (Buckley, IL) Housing Market & Home Prices (2026)](us-home-il-60918-housing-market.md) — source: <https://www.aptologia.com/us/home/il/60918/housing-market>
+- [ZIP 61615 (Peoria, IL) Housing Market & Home Prices (2026)](us-home-il-61615-housing-market.md) — source: <https://www.aptologia.com/us/home/il/61615/housing-market>
 - [ZIP 63103 (St. Louis, MO) Housing Market & Home Prices (2026)](us-home-mo-63103-housing-market.md) — source: <https://www.aptologia.com/us/home/mo/63103/housing-market>
 - [ZIP 64130 (Kansas City, MO) Housing Market & Home Prices (2026)](us-home-mo-64130-housing-market.md) — source: <https://www.aptologia.com/us/home/mo/64130/housing-market>
+- [ZIP 65739 (MO) Housing Market & Home Prices (2026)](us-home-mo-65739-housing-market.md) — source: <https://www.aptologia.com/us/home/mo/65739/housing-market>
 - [ZIP 66608 (Topeka, KS) Housing Market & Home Prices (2026)](us-home-ks-66608-housing-market.md) — source: <https://www.aptologia.com/us/home/ks/66608/housing-market>
 - [ZIP 69334 (Bayard, NE) Housing Market & Home Prices (2026)](us-home-ne-69334-housing-market.md) — source: <https://www.aptologia.com/us/home/ne/69334/housing-market>
 - [ZIP 75218 (Dallas, TX) Housing Market & Home Prices (2026)](us-home-tx-75218-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/75218/housing-market>
+- [ZIP 76431 (Chico, TX) Housing Market & Home Prices (2026)](us-home-tx-76431-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/76431/housing-market>
+- [ZIP 76621 (Abbott, TX) Housing Market & Home Prices (2026)](us-home-tx-76621-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/76621/housing-market>
 - [ZIP 77038 (Houston, TX) Housing Market & Home Prices (2026)](us-home-tx-77038-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/77038/housing-market>
 - [ZIP 77084 (Houston, TX) Housing Market & Home Prices (2026)](us-home-tx-77084-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/77084/housing-market>
 - [ZIP 77437 (El Campo, TX) Housing Market & Home Prices (2026)](us-home-tx-77437-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/77437/housing-market>
+- [ZIP 78045 (Laredo, TX) Housing Market & Home Prices (2026)](us-home-tx-78045-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/78045/housing-market>
 - [ZIP 79014 (Canadian, TX) Housing Market & Home Prices (2026)](us-home-tx-79014-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/79014/housing-market>
 - [ZIP 79739 (Garden City, TX) Housing Market & Home Prices (2026)](us-home-tx-79739-housing-market.md) — source: <https://www.aptologia.com/us/home/tx/79739/housing-market>
+- [ZIP 83810 (ID) Housing Market & Home Prices (2026)](us-home-id-83810-housing-market.md) — source: <https://www.aptologia.com/us/home/id/83810/housing-market>
 - [ZIP 85349 (San Luis, AZ) Housing Market & Home Prices (2026)](us-home-az-85349-housing-market.md) — source: <https://www.aptologia.com/us/home/az/85349/housing-market>
+- [ZIP 85706 (Tucson, AZ) Housing Market & Home Prices (2026)](us-home-az-85706-housing-market.md) — source: <https://www.aptologia.com/us/home/az/85706/housing-market>
+- [ZIP 86015 (Bellemont, AZ) Housing Market & Home Prices (2026)](us-home-az-86015-housing-market.md) — source: <https://www.aptologia.com/us/home/az/86015/housing-market>
+- [ZIP 87072 (Cochiti, NM) Housing Market & Home Prices (2026)](us-home-nm-87072-housing-market.md) — source: <https://www.aptologia.com/us/home/nm/87072/housing-market>
 - [ZIP 90701 (Artesia, CA) Housing Market & Home Prices (2026)](us-home-ca-90701-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/90701/housing-market>
 - [ZIP 91008 (Bradbury, CA) Housing Market & Home Prices (2026)](us-home-ca-91008-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/91008/housing-market>
+- [ZIP 92595 (Wildomar, CA) Housing Market & Home Prices (2026)](us-home-ca-92595-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/92595/housing-market>
+- [ZIP 95367 (Riverbank, CA) Housing Market & Home Prices (2026)](us-home-ca-95367-housing-market.md) — source: <https://www.aptologia.com/us/home/ca/95367/housing-market>
+- [ZIP 97438 (Jasper, OR) Housing Market & Home Prices (2026)](us-home-or-97438-housing-market.md) — source: <https://www.aptologia.com/us/home/or/97438/housing-market>
 - [ZIP 97633 (Merrill, OR) Housing Market & Home Prices (2026)](us-home-or-97633-housing-market.md) — source: <https://www.aptologia.com/us/home/or/97633/housing-market>
 - [ZIP 98229 (Bellingham, WA) Housing Market & Home Prices (2026)](us-home-wa-98229-housing-market.md) — source: <https://www.aptologia.com/us/home/wa/98229/housing-market>
+- [Zavala County, TX Mortgage Calculator with Taxes & Insurance](us-mortgage-calculator-zavala-county-tx.md) — source: <https://www.aptologia.com/us/mortgage-calculator/zavala-county-tx>
 - [Zionsville, IN Property Search & Records (Free)](us-home-in-zionsville-property-search.md) — source: <https://www.aptologia.com/us/home/in/zionsville/property-search>
